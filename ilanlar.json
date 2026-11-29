@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-11-28T02:49:06+00:00",
- "son_kontrol": "2026-11-29T00:15:18+00:00",
+ "guncelleme": "2026-11-29T07:42:55+00:00",
+ "son_kontrol": "2026-11-29T07:42:55+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-11-29T00:15:14+00:00",
+   "son_basari": "2026-11-29T07:42:51+00:00",
    "sayi": 196
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-11-29T00:15:15+00:00",
-   "sayi": 42
+   "yeni": 1,
+   "son_basari": "2026-11-29T07:42:52+00:00",
+   "sayi": 43
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-11-29T00:15:18+00:00",
+   "son_basari": "2026-11-29T07:42:54+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   }
@@ -4606,6 +4606,27 @@
    "description": "KARABAĞLAR BELEDİYE BAŞKANLIĞI 2 SÖZLEŞMELİ PERSONEL ALACAK ( 30 Kasım - 4 Aralık)",
    "checked_at": "2026-11-19T09:21:28+00:00",
    "kontrol_gerekli": true,
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
+   "id": 2857113651,
+   "institution": "HAKİMLER VE SAVCILAR KURULU BAŞKANLIĞI",
+   "title": "8 PERSONEL ALIMI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-14",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Memur",
+   "description": "HAKİMLER VE SAVCILAR KURULU BAŞKANLIĞI - 8 PERSONEL ALIMI (B Grubu Memur)",
+   "checked_at": "2026-11-29T07:42:52+00:00",
    "akademik": false,
    "puanlar": {}
   },

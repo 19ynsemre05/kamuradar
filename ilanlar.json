@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-01T05:53:48+00:00",
- "son_kontrol": "2026-12-01T05:53:48+00:00",
+ "guncelleme": "2026-12-02T01:30:22+00:00",
+ "son_kontrol": "2026-12-02T01:30:22+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 2,
-   "son_basari": "2026-12-01T05:53:43+00:00",
-   "sayi": 233
+   "yeni": 7,
+   "son_basari": "2026-12-02T01:30:17+00:00",
+   "sayi": 239
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-01T05:53:45+00:00",
-   "sayi": 45
+   "yeni": 1,
+   "son_basari": "2026-12-02T01:30:19+00:00",
+   "sayi": 46
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-01T05:53:48+00:00",
+   "son_basari": "2026-12-02T01:30:22+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   }
@@ -667,6 +667,27 @@
    "checked_at": "2026-11-19T09:19:11+00:00",
    "akademik": true,
    "puanlar": {}
+  },
+  {
+   "id": 302850552,
+   "institution": "MİLLİ EĞİTİM BAKANLIĞI",
+   "title": "Milli Eğitim Bakanlığı Sözleşmeli Eğitim Personeli Alım İlanı",
+   "city": "ANKARA",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": "2026-12-11",
+   "application_start": "2026-12-04",
+   "link": "https://www.ilan.gov.tr/ilan/2309334/kamu-akademik-personel-akademik-personel-alimlari-milli-egitim-bakanligi-sozlesmeli-egitim-personeli-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2309334/kamu-akademik-personel-akademik-personel-alimlari-milli-egitim-bakanligi-sozlesmeli-egitim-personeli-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Sözleşmeli personel",
+   "description": "Millî Eğitim Bakanlığından: SÖZLEŞMELİ EĞİTİM PERSONELİ İSTİHDAMINA İLİŞKİN İLAN Millî Eğitim Bakanlığında (MEB) Millî Eğitim Akademisi Sözleşmeli Eğitim Personeli Yönetmeliği hükümleri çerçevesinde; a) 2914 sayılı Yükseköğretim Personel Kanunu’na tabi öğretim üyesi kadrolarında görev yapıyor olmak kaydıyla profesör, doçent veya doktor öğretim üyesi olanlardan, b) MEB kadrolarında görev yapan, doktora veya daha üst akademik ünvana sahip olanlardan, c) MEB’de öğretmen olarak görev yapıyor olmak kaydıyla uzman öğretmen/başöğretmen ünvanına sahip olanlardan 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi kapsamında 450(dört yüz elli) sözleşmeli eğitim personeli istihdam edilecektir. Öğretim üyesi kadrolarından başvuran adaylar Millî Eğitim Akademisi Akademik Kurulun teklif ettikleri arasından Bakan onayı ile belirlenecektir. MEB kadrolarından başvuran adaylardan, Yönetmelik eki Ek-1 Eğitim Personeli Değerlendirme Formu üzerinden yapılan değerlendirme sonucuna göre belirlenen kontenjanın 3 (üç) katı aday 04-14 Ocak 2027 tarihleri arasında sözlü sınava alınacaktır. Sözlü sınav sonucunda oluşacak başarı sırasına göre sözleşmeli eğitim personeli alınacaktır. Yapılacak olan istihdama ilişkin kılavuz www.meb.gov.tr / www.akademi.meb.gov.tr / www.personel.meb.gov.tr adreslerinde yayımlanacaktır. POZİSYON EĞİTİM VE UYGULAMA MERKEZİ KİŞİ SAYISI SÖZLEŞMELİ EĞİTİM PERSONELİ AKSARAY EĞİTİM VE UYGULAMA MERKEZİ 35 ERZURUM EĞİTİM VE UYGULAMA MERKEZİ 27 GAZİANTEP EĞİTİM VE UYGULAMA MERKEZİ 61 KAYSERİ EĞİTİM VE UYGULAMA MERKEZİ 46 SİVAS EĞİTİM VE UYGULAMA MERKEZİ 24 ANKARA EĞİTİM VE UYGULAMA MERKEZİ 7 ANKARA YUNUS EMRE EĞİTİM VE UYGULAMA MERKEZİ 34 ANKARA BAŞÖĞRETMEN ATATÜRK EĞİTİM VE UYGULAMA MERKEZİ 51 ANKARA NURETTİN TOPÇU EĞİTİM VE UYGULAMA MERKEZİ 61 İSTANBUL ZÜBEYDE HANIM EĞİTİM VE UYGULAMA MERKEZİ 22 İSTANBUL SULTANAHMET EĞİTİM VE UYGULAMA MERKEZİ 51 İSTANBUL HAYDARPAŞA EĞİTİM VE UYGULAMA MERKEZİ 31 TOPLAM 450 TAKVİM Başvuru Tarihi 01-04 Aralık 2026 MEB Kadrolarından Başvuruda Bulunanların Değerlendirilmesi 07-11 Aralık 2026 Sözlü Sınava Katılmaya Hak Kazanan Adayların İlanı 24 Aralık 2026 Sözlü Sınav Tarihi 04-14 Ocak 2027 Öğretim Üyesi Kadrolarından Başvuruda Bulunanların Yerleştirme Sonuçları 01 Şubat 2027 MEB Kadrolarından Başvuruda Bulunanların Yerleştirme Sonuçları 01 Şubat 2027 İletişim Bilgileri: Millî Eğitim Akademisi Başkanlığı (Yönetim Hizmetleri Daire Başkanlığı) Telefon: 0 (312) 413 26 08 - 413 26 17 – 413 41 43 www.meb.gov.tr http://akademi.meb.gov.tr ",
+   "checked_at": "2026-12-02T01:30:00+00:00",
+   "puanlar": {},
+   "akademik": true
   },
   {
    "id": 304455022,
@@ -4463,6 +4484,27 @@
    "puanlar": {}
   },
   {
+   "id": 2460775250,
+   "institution": "TÜRKİYE BİLİMLER AKADEMİSİ BŞK. (TÜBA)",
+   "title": "Türkiye Bilimler Akademisi Başkanlığı 2026 Yılı TÜBA Uzmanı Alım İlanı",
+   "city": "ANKARA",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": "2026-12-14",
+   "application_start": "2026-12-04",
+   "link": "https://www.ilan.gov.tr/ilan/2309357/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turkiye-bilimler-akademisi-baskanligi-2026-yili-tuba-uzmani-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2309357/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turkiye-bilimler-akademisi-baskanligi-2026-yili-tuba-uzmani-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Memur",
+   "description": "Türkiye Bilimler Akademisi Başkanlığından: 2026 YILI TÜBA UZMANI ALIM İLANI Türkiye Bilimler Akademisi (TÜBA), 15/7/2018 tarihli ve 30479 sayılı Resmî Gazete’de yayımlanan 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 580 inci maddesinin ikinci fıkrası ile 27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararnamenin ek 28 inci maddesinin dördüncü fıkrası hükümlerine dayanılarak hazırlanan ve 16 Mart 2022 tarihli ve 31780 sayılı Resmî Gazete’de yayımlanan Türkiye Bilimler Akademisi Personel Yönetmeliği hükümleri çerçevesinde, TÜBA’nın 4 No’lu Cumhurbaşkanlığı Kararnamesi’nin 567 nci maddesinde yer alan görevlerin yerine getirilmesini sağlamak üzere, aşağıda unvanı, sayısı ve nitelikleri belirtilen toplam 5 (beş) TÜBA Uzmanı pozisyonu için personel alımı gerçekleştirilecektir. TÜBA’nın merkezi Ankara ili olup İstanbul’da çalışma ofisleri bulunmaktadır. Adaylar başvurularını, çalışmayı talep ettikleri il ve alana ilişkin başvuru kodunu (TU1A – Ankara, TU2A – Ankara/Mali hizmetler, TU3A – İstanbul) seçerek yapacaklardır. Her aday yalnızca bir başvuru kodu için başvurabilir. Başvuru ve Sınav Takvimi Başvuru Tarihleri 4/12/2026 – 14/12/2026 Başvurular, e-Devlet Kapısı üzerinden Kariyer Kapısı Kamu İşe Alım Platformu ( https://kariyerkapisi.gov.tr/isealim ) üzerinden alınacaktır. Son başvuru tarihi olan 14/12/2026 tarihinde saat 23.59’dan sonra herhangi bir başvuru kabul edilmeyecektir. Başvuru Adresi e-Devlet Kapısı üzerinden Kariyer Kapısı Kamu İşe Alım Platformu ( https://kariyerkapisi.gov.tr/isealim ) Şahsen, elden, posta veya e-posta yoluyla yapılan başvurular kabul edilmeyecektir. Sözlü Sınava Katılacakların İlan Tarihi 25/12/2026 (Daha önce de ilan edilebilir.) Sözlü Sınav Tarihleri Daha sonra Türkiye Bilimler Akademisi internet sitesi üzerinden duyurulacaktır. Sınav Yeri Türkiye Bilimler Akademisi Bayraktar Mah. Vedat Dalokay Cad. No: 112 Çankaya – Ankara Tel: (0 312) 442 29 03 İlan ve Sınav Sonuçlarının Duyurulacağı Adres www.tuba.gov.tr ve Kariyer Kapısı Sorularınız İçin ik@tuba.gov.tr Bu e-posta adresi haricinde herhangi bir kanaldan bilgi verilmeyecektir. 1. İŞE ALINMADA ARANAN GENEL ŞARTLAR Başvuran tüm adayların öncelikle 16/03/2022 tarihinde Resmî Gazete’de yayımlanan Türkiye Bilimler Akademisi Personel Yönetmeliği’ne göre 14/07/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinde yer alan genel şartları sağlamaları gerekmekted",
+   "checked_at": "2026-12-02T01:29:55+00:00",
+   "puanlar": {},
+   "akademik": false
+  },
+  {
    "id": 2461774953,
    "institution": "T.C. İÇİŞLERİ BAKANLIĞI AFET VE ACİL DURUM YÖNETİMİ BAŞKANLIĞI",
    "title": "Afet ve Acil Durum Yönetimi Başkanlığı Uzman Yardımcısı Giriş Sınavı İlanı",
@@ -4630,6 +4672,28 @@
    "checked_at": "2026-11-19T09:17:27+00:00",
    "akademik": false,
    "puanlar": {},
+   "iptal": true
+  },
+  {
+   "id": 2565422317,
+   "institution": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Düzeltme İlanı ( İstanbul Nişantaşı Üniversitesi Rektörlüğü )",
+   "city": "İSTANBUL",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.ilan.gov.tr/ilan/2309335/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-istanbul-nisantasi-universitesi-rektorlugu-",
+   "source_url": "https://www.ilan.gov.tr/ilan/2309335/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-istanbul-nisantasi-universitesi-rektorlugu-",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Diğer",
+   "description": "İstanbul Nişantaşı Üniversitesi Rektörlüğünden: DÜZELTME İLANI 24/11/2026 tarihli ve 33440 sayılı Resmî Gazete’de aslına uygun olarak yayımlanan öğretim elemanı alımı ilanında yer alan; Tıp Fakültesi Radyoloji Anabilim Dalına ait kadro bilgisi sehven hatalı belirtilmiş olup, söz konusu kadro ünvanı “Doktor Öğretim Üyesi” yerine “Doçent” olarak güncellenmiştir. İlgili kadroya ilişkin ilan bilgisi düzeltilmiş olup güncel tablo aşağıda sunulmuştur. FAKÜLTE/ YO/MYO BÖLÜM/ ANABİLİM DALI/ PROGRAM KADRO ÜNVANI ALES Puanı Yabancı Dil Puanı ARANAN NİTELİKLER Profesör Doçent Doktor Öğretim Üyesi Öğretim Görevlisi Araştırma Görevlisi Tıp Fakültesi Radyoloji 1 Son beş yıl içerisinde Web of Science (WoS) veya Scopus veri tabanlarında taranan dergilerde en az beş bilimsel yayınının bulunması. İlan olunur. 12345/1-1",
+   "checked_at": "2026-12-02T01:29:59+00:00",
+   "puanlar": {},
+   "akademik": true,
    "iptal": true
   },
   {
@@ -5152,6 +5216,27 @@
    "employment_type": "Memur",
    "description": "HAKİMLER VE SAVCILAR KURULU BAŞKANLIĞI - 8 PERSONEL ALIMI (B Grubu Memur)",
    "checked_at": "2026-11-29T07:42:52+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
+   "id": 2865681075,
+   "institution": "YÜKSEKÖĞRETİM KALİTE KURULU BAŞKANLIĞI",
+   "title": "5 Adet Yükseköğretim Kalite Kurulu Uzman Yardımcısı Alımı",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-01",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Memur",
+   "description": "YÜKSEKÖĞRETİM KALİTE KURULU BAŞKANLIĞI - 5 Adet Yükseköğretim Kalite Kurulu Uzman Yardımcısı Alımı (A Grubu Memur (Kariyer Meslek))",
+   "checked_at": "2026-12-02T01:30:19+00:00",
    "akademik": false,
    "puanlar": {}
   },
@@ -7114,6 +7199,27 @@
    "akademik": true
   },
   {
+   "id": 3928169889,
+   "institution": "İSTANBUL BİLGİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "İstanbul Bilgi Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "city": "İSTANBUL",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": "2026-12-18",
+   "application_start": "2026-12-16",
+   "link": "https://www.ilan.gov.tr/ilan/2309338/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2309338/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Diğer",
+   "description": "İstanbul Bilgi Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen kadrolarına, 2547 sayılı Yükseköğretim Kanunu’nun ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’in ilgili maddeleri uyarınca Öğretim Elemanı alınacaktır. Sıra No Fakülte /Yüksekokul Bölüm/Program / Anabilim Dalı Ünvan Kadro Sayısı Aranan Kriterler İlan Takvimi ALES (İngilizce) YDS / Eşdeğeri 1 Meslek Yüksekokulu Sivil Havacılık Kabin Hizmetleri Önlisans Programı Öğretim Görevlisi 1 Havacılık Yönetimi veya İşletme (Yönetim-Organizasyon) alanlarından birinden lisans veya yüksek lisans mezunu olmak, lisans veya yüksek lisans eğitimi sonrasında sivil havacılık kabin hizmetleri alanında en az 10 yıl mesleki deneyime sahip olmak. Duyuru Başlama Tarihi : 01.12.2026 Son Başvuru Tarihi : 16.12.2026 Ön Değerlendirme Tarihi : 18.12.2026 Yazılı Sınav Giriş Tarihi : 22.12.2026 Sonuç Açıklama Tarihi : 25.12.2026 - - 2 Sağlık Hizmetleri Meslek Yüksekokulu Diyaliz Önlisans Programı Öğretim Görevlisi 1 Hemşirelik alanında lisans ve tezli yüksek lisans yapmış olmak, hemodiyaliz alanında sertifika sahibi olmak veya lisans mezuniyeti sonrasında diyaliz alanında en az iki yıl mesleki (klinik) deneyime sahip olmak. Duyuru Başlama Tarihi : 01.12.2026 Son Başvuru Tarihi : 30.12.2026 Ön Değerlendirme Tarihi : 07.01.2027 Yazılı Sınav Giriş Tarihi : 12.01.2027 Sonuç Açıklama Tarihi : 15.01.2027 SAY - 3 Sağlık Hizmetleri Meslek Yüksekokulu Anestezi Önlisans Programı Öğretim Görevlisi 1 Hemşirelik lisans mezunu olup sağlık alanında tezli yüksek lisans yapmış olmak, lisans eğitimi sonrasında anestezi alanında en az 2 yıl mesleki (yoğun bakım, ameliyathane) deneyime sahip olmak. Duyuru Başlama Tarihi : 01.12.2026 Son Başvuru Tarihi : 30.12.2026 Ön Değerlendirme Tarihi : 06.01.2027 Yazılı Sınav Giriş Tarihi : 08.01.2027 Sonuç Açıklama Tarihi : 12.01.2027 SAY - GENEL ŞARTLAR 1-657 sayılı Kanunun 48 inci maddesinde belirtilen şartları taşımak. 2-Ögretim üyesi dışındaki öğretim elemanı kadrolarına yapılacak atamalarda ALES’in ilgili puan türünde en az 70 puan almış olmak. (Sivil Havacılık Kabin Hizmetleri Önlisans Programı ALES muafiyeti tanınan uzmanlık alanları arasında yer aldığından, adaylar ALES muafiyetinden faydalanabilmektedir.) 3-Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması gerekir. 4-Ön değerlendirme ve değerlendirme aşamalarında lis",
+   "checked_at": "2026-12-02T01:29:56+00:00",
+   "puanlar": {},
+   "akademik": true
+  },
+  {
    "id": 3928778421,
    "institution": "TÜRMOB TÜRKİYE SERBEST MUHASEBECİ MALİ MÜŞAVİRLER VE YEMİNLİ MALİ  MÜŞAVİRLER ODALARI BİRLİĞİ",
    "title": "TÜRMOB'dan Yeminli Mali Müşavirlik Sınav Duyurusu",
@@ -7587,6 +7693,27 @@
    "akademik": true
   },
   {
+   "id": 4136455553,
+   "institution": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ",
+   "title": "Bireysel Danışmanlık Hizmeti Alım İlanı",
+   "city": "ANKARA",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": "2026-12-29",
+   "application_start": null,
+   "link": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Diğer",
+   "description": "table { border:1px solid #B96F00; margin-top:10px; margin-bottom:10px; background-color:white; } td { border:1px solid #B96F00; font-size: 12pt; padding:1 3 1 5; } T.C. SANAYİ VE TEKNOLOJİ BAKANLIĞI Proje Adı: Türkiye Küçük Sanayi Sitelerinin Yeniden İnşası ve Bölgesel Ekonomik İyileştirme Projesi İşin Adı: Bireysel Danışmanlık Hizmeti Alımı İLGİ BİLDİRİMİNE DAVET İhale Referans No: SIE-C2-CS-INDV-53 / Elektrik Mühendisi SIE-C2-CS-INDV-77 / İletişim ve Paydaş Katılım Uzmanı SIE-C2-CS-INDV-79 / Sosyal Uzman SIE-C2-CS-INDV-80 / İş Sağlığı ve Güvenliği Uzmanı SIE-C2-CS-INDV-81 / İzleme ve Değerlendirme Uzmanı SIE-C2-CS-INDV-82 / İzleme ve Değerlendirme Uzmanı Dünya Bankası finansmanlı Türkiye Küçük Sanayi Sitelerinin Yeniden İnşası ve Bölgesel Ekonomik İyileştirme Projesi, T.C. Sanayi ve Teknoloji Bakanlığı (STB) Sanayi Bölgeleri Genel Müdürlüğü (SBGM) tarafından Türkiye Küçük Sanayi Sitelerinin Yeniden İnşası ve Bölgesel Ekonomik İyileştirme amacıyla uygulanmakta olup SBGM bünyesinde oluşturulan Proje Uygulama Birimine teknik destek sağlanması için tam zamanlı Bireysel Danışmanlık Hizmeti alımı yapılacaktır.Bahse konu proje kapsamında yapılacak olan alıma ilişkin ayrıntılı İlgi Bildirimine Davet ve İş Tanımları aşağıda yazan web sayfasında yayınlanmış olup ilgililer başvuru yapmaya davet edilmektedir. Başvurulan pozisyona dair pozisyon adı ve referans numarasının açıkça belirtildiği Türkçe ve İngilizce Özgeçmişlerin (İhale Duyuruları sayfasında belirtilen CV formatına uygun olarak) en geç 29/12/2026 tarihi saat 16:00’ya (yerel saat) kadar aşağıda belirtilen adrese elektronik posta yoluyla PDF formatında ulaştırılması gerekmektedir. Geç iletilen başvurular dikkate alınmayacaktır. e-posta: ihaledb.osb@sanayi.gov.tr website: https://yesilosb.sanayi.gov.tr/ihale-duyurulari .ilan-baslik { text-align:center; font-size:16pt !important; column-span:all; font-weight:bold; }",
+   "checked_at": "2026-12-02T01:29:54+00:00",
+   "puanlar": {},
+   "akademik": false
+  },
+  {
    "id": 4137251901,
    "institution": "SARIİDRİS BELEDİYE BAŞKANLIĞI",
    "title": "Sarıidris Belediye Başkanlığı Zabıta Memuru Alım İlanı",
@@ -7724,6 +7851,27 @@
    "checked_at": "2026-11-23T00:26:26+00:00",
    "akademik": false,
    "puanlar": {}
+  },
+  {
+   "id": 4194076521,
+   "institution": "İSTANBUL BİLGİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "İstanbul Bilgi Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "city": "İSTANBUL",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": "2026-12-16",
+   "application_start": null,
+   "link": "https://www.ilan.gov.tr/ilan/2309337/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2309337/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Diğer",
+   "description": "İstanbul Bilgi Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen kadrolarına, 2547 sayılı Yükseköğretim Kanunu’nun ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği’nin ilgili maddeleri uyarınca Öğretim Üyesi alınacaktır. Sıra No Fakülte Bölüm/Program/ Anabilim Dalı Ünvan Kadro Sayısı Aranan Kriterler İlan Takvimi (İngilizce) YDS / Eşdeğeri 1 Sağlık Bilimleri Fakültesi Çocuk Gelişimi Lisans Programı Profesör 1 Çocuk Gelişimi veya Ruh Sağlığı ve Hastalıkları alanında doçentliğini almış olmak, gelişim psikolojisi ve travma alanında bilimsel yayınları bulunmak, bu alanlarda yükseköğretim kurumlarında ders vermiş olmak. Duyuru Başlama Tarihi: 01.12.2026 Son Başvuru Tarihi: 16.12.2026 (İngilizce) YDS / Eşdeğeri: Asgari 70 2 Sağlık Bilimleri Fakültesi Hemşirelik Lisans Programı Dr. Öğr. Üyesi 1 Hemşirelik Esasları alanında yüksek lisans ve doktora yapmış olmak. Duyuru Başlama Tarihi: 01.12.2026 Son Başvuru Tarihi: 16.12.2026 (İngilizce) YDS / Eşdeğeri: Asgari 60 3 İşletme Fakültesi Uluslararası Ticaret ve İşletmecilik Lisans Programı Dr. Öğr. Üyesi 1 İşletme, Uluslararası İşletmecilik, İşletme Mühendisliği, Yönetim Bilişim Sistemleri veya Teknoloji Yönetimi alanlarından birinde doktora derecesine sahip olmak; veri odaklı karar verme, yapay zekânın işletme uygulamaları, iş analitiği, dijital dönüşüm yanı sıra teknoloji yönetimi ve uluslararası işletmecilik alanlarından bir veya birkaçında çalışmaları bulunmak. Duyuru Başlama Tarihi: 01.12.2026 Son Başvuru Tarihi: 16.12.2026 (İngilizce) YDS / Eşdeğeri: Asgari 85 4 Mühendislik ve Doğa Bilimleri Fakültesi Mekatronik Mühendisliği Lisans Programı Doçent 1 Mekatronik Mühendisliği alanında doçentlik unvanını almış olmak; kontrol teorisi ve uygulamaları ile akıllı kontrol yöntemleri konularında bilimsel yayınları bulunmak ve yükseköğretim kurumlarında lisans düzeyinde İngilizce ders verme deneyimine sahip olmak. Duyuru Başlama Tarihi: 01.12.2026 Son Başvuru Tarihi: 16.12.2026 (İngilizce) YDS / Eşdeğeri: Asgari 85 5 Mimarlık Fakültesi İç Mimarlık Lisans Programı Dr. Öğr. Üyesi 1 İç Mimarlık veya İç Mimarlık ve Çevre Tasarımı alanında doktora derecesine sahip olmak. Duyuru Başlama Tarihi: 01.12.2026 Son Başvuru Tarihi: 30.12.2026 (İngilizce) YDS / Eşdeğeri: Asgari 85 6 Sosyal ve Beşeri Bilimler Fakültesi Psikoloji Lisans Programı Doçent 1 Öğrenme-Bilişsel-Biyo-Deneysel Psikoloji alanında doçentliğini almış olmak. Duyuru Başlama Tarihi: 01.12.2026 Son Başvuru Tarihi: 30.12.2026 (İ",
+   "checked_at": "2026-12-02T01:29:57+00:00",
+   "puanlar": {},
+   "akademik": true
   },
   {
    "id": 4197308808,

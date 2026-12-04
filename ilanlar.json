@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-04T11:06:42+00:00",
- "son_kontrol": "2026-12-04T11:06:42+00:00",
+ "guncelleme": "2026-12-04T19:43:20+00:00",
+ "son_kontrol": "2026-12-04T19:43:20+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 15,
-   "son_basari": "2026-12-04T11:06:36+00:00",
+   "yeni": 3,
+   "son_basari": "2026-12-04T19:43:15+00:00",
    "sayi": 279
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 3,
-   "son_basari": "2026-12-04T11:06:38+00:00",
-   "sayi": 52
+   "yeni": 1,
+   "son_basari": "2026-12-04T19:43:17+00:00",
+   "sayi": 53
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-04T11:06:41+00:00",
+   "son_basari": "2026-12-04T19:43:19+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   }
@@ -442,6 +442,27 @@
    "akademik": true,
    "puanlar": {},
    "iptal": true
+  },
+  {
+   "id": 201563701,
+   "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "title": "SÖZLEŞMELİ PİLOT (UÇAK) ALIM İLANI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-14",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "EMNİYET GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PİLOT (UÇAK) ALIM İLANI (Sözleşmeli Personel İlanları)",
+   "checked_at": "2026-12-04T19:43:17+00:00",
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 201832388,

@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-05T02:06:56+00:00",
- "son_kontrol": "2026-12-05T02:06:56+00:00",
+ "guncelleme": "2026-12-05T10:41:02+00:00",
+ "son_kontrol": "2026-12-05T10:41:02+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 3,
-   "son_basari": "2026-12-05T02:06:50+00:00",
+   "son_basari": "2026-12-05T10:40:51+00:00",
    "sayi": 279
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-05T02:06:54+00:00",
-   "sayi": 53
+   "yeni": 1,
+   "son_basari": "2026-12-05T10:40:56+00:00",
+   "sayi": 54
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -21,8 +21,8 @@
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
-   "yeni": 2,
-   "son_basari": "2026-12-05T02:06:56+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-05T10:41:02+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   }
@@ -6304,6 +6304,27 @@
    "checked_at": "2026-11-20T07:50:05+00:00",
    "puanlar": {},
    "akademik": true
+  },
+  {
+   "id": 2980361040,
+   "institution": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ",
+   "title": "SÖZLEŞMELİ PERSONEL ALIM İLANI (5 ARALIK 2026)",
+   "city": "İstanbul",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-05",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (5 ARALIK 2026) (Sözleşmeli Personel İlanları)",
+   "checked_at": "2026-12-05T10:40:56+00:00",
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 2986274911,

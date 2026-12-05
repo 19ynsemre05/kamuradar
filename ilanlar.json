@@ -1,17 +1,17 @@
 {
- "guncelleme": "2026-12-05T10:41:02+00:00",
- "son_kontrol": "2026-12-05T10:41:02+00:00",
+ "guncelleme": "2026-12-05T18:59:09+00:00",
+ "son_kontrol": "2026-12-05T18:59:09+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 3,
-   "son_basari": "2026-12-05T10:40:51+00:00",
+   "son_basari": "2026-12-05T18:59:05+00:00",
    "sayi": 279
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 1,
-   "son_basari": "2026-12-05T10:40:56+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-05T18:59:06+00:00",
    "sayi": 54
   },
   "Kamu İlan (SBB)": {
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-05T10:41:02+00:00",
+   "son_basari": "2026-12-05T18:59:09+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   }

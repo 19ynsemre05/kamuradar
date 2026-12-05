@@ -1,17 +1,17 @@
 {
- "guncelleme": "2026-12-04T19:43:20+00:00",
- "son_kontrol": "2026-12-04T19:43:20+00:00",
+ "guncelleme": "2026-12-05T02:06:56+00:00",
+ "son_kontrol": "2026-12-05T02:06:56+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 3,
-   "son_basari": "2026-12-04T19:43:15+00:00",
+   "son_basari": "2026-12-05T02:06:50+00:00",
    "sayi": 279
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 1,
-   "son_basari": "2026-12-04T19:43:17+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-05T02:06:54+00:00",
    "sayi": 53
   },
   "Kamu İlan (SBB)": {
@@ -21,10 +21,10 @@
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-04T19:43:19+00:00",
+   "yeni": 2,
+   "son_basari": "2026-12-05T02:06:56+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
+   "sayi": 2
   }
  },
  "ilanlar": [
@@ -2010,6 +2010,28 @@
    "belge_deneme": 2,
    "puanlar": {},
    "iptal": true
+  },
+  {
+   "id": 900794437,
+   "institution": "Resmî Gazete İlanlar",
+   "title": "–– Türkiye Bilimler Akademisi Tarafından Tertiplenecek Uluslararası Organizasyonlar ve Toplantılardan Cumhurbaşkanı Tarafından Belirlenenlerin Yürütülmesine Yönelik 4734 Sayılı Kamu İhale Kanununun 3 üncü Maddesinin (z) Bendi Kapsamında Yapılacak Alımlara İlişkin Usul ve Esaslar (Karar Sayısı: 12092)",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-6.pdf",
+   "source_url": "https://www.resmigazete.gov.tr/ilanlar",
+   "source_name": "Resmî Gazete İlanlar",
+   "employment_type": "Diğer",
+   "description": "–– Türkiye Bilimler Akademisi Tarafından Tertiplenecek Uluslararası Organizasyonlar ve Toplantılardan Cumhurbaşkanı Tarafından Belirlenenlerin Yürütülmesine Yönelik 4734 Sayılı Kamu İhale Kanununun 3 üncü Maddesinin (z) Bendi Kapsamında Yapılacak Alımlara İlişkin Usul ve Esaslar (Karar Sayısı: 12092)",
+   "checked_at": "2026-12-05T02:06:56+00:00",
+   "kontrol_gerekli": true,
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 901492004,
@@ -7395,6 +7417,28 @@
    "checked_at": "2026-11-30T15:13:02+00:00",
    "puanlar": {},
    "akademik": true
+  },
+  {
+   "id": 3541056173,
+   "institution": "–– Bayburt-Gümüşhane Havalimanı Üstyapı Tesisleri ve Müteferrik İşler İnşaatı İşi Kapsamında, Havalimanı girişinin D052 Bayburt-Erzincan Devlet Yolu Üzerinden Sağlanabilmesi İçin Devlet Yolu ile Havalimanı Yerleşkesi Arasında Bağlantı Yolu Yapılması Amacıyla Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı",
+   "title": "–– Bayburt-Gümüşhane Havalimanı Üstyapı Tesisleri ve Müteferrik İşler İnşaatı İşi Kapsamında, Havalimanı girişinin D052 Bayburt-Erzincan Devlet Yolu Üzerinden Sağlanabilmesi İçin Devlet Yolu ile Havalimanı Yerleşkesi Arasında Bağlantı Yolu Yapılması Amacıyla Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı (Altyapı Yatırımları Genel Müdürlüğü) Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12091)",
+   "city": "Bayburt",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-5.pdf",
+   "source_url": "https://www.resmigazete.gov.tr/ilanlar",
+   "source_name": "Resmî Gazete İlanlar",
+   "employment_type": "Diğer",
+   "description": "–– Bayburt-Gümüşhane Havalimanı Üstyapı Tesisleri ve Müteferrik İşler İnşaatı İşi Kapsamında, Havalimanı girişinin D052 Bayburt-Erzincan Devlet Yolu Üzerinden Sağlanabilmesi İçin Devlet Yolu ile Havalimanı Yerleşkesi Arasında Bağlantı Yolu Yapılması Amacıyla Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı (Altyapı Yatırımları Genel Müdürlüğü) Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12091)",
+   "checked_at": "2026-12-05T02:06:56+00:00",
+   "kontrol_gerekli": true,
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 3554684416,

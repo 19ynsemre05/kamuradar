@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-09T02:30:27+00:00",
- "son_kontrol": "2026-12-09T02:30:27+00:00",
+ "guncelleme": "2026-12-09T15:26:47+00:00",
+ "son_kontrol": "2026-12-09T15:26:47+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 2,
-   "son_basari": "2026-12-09T02:30:23+00:00",
-   "sayi": 308
+   "yeni": 9,
+   "son_basari": "2026-12-09T15:26:34+00:00",
+   "sayi": 315
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-09T02:30:24+00:00",
-   "sayi": 61
+   "yeni": 1,
+   "son_basari": "2026-12-09T15:26:39+00:00",
+   "sayi": 62
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T02:30:27+00:00",
+   "son_basari": "2026-12-09T15:26:46+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   }
@@ -1508,6 +1508,27 @@
    "puanlar": {}
   },
   {
+   "id": 655043081,
+   "institution": "T.C. DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ KURUMSAL İLETİŞİM DAİRE BAŞKANLIĞI",
+   "title": "Müfettiş Yardımcılığı Giriş Sınavı Duyurusu",
+   "city": "ANKARA",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": 70.0,
+   "quota": null,
+   "deadline": "2027-01-18",
+   "application_start": "2027-01-12",
+   "link": "https://www.ilan.gov.tr/ilan/2318538/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
+   "source_url": "https://www.ilan.gov.tr/ilan/2318538/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Memur",
+   "description": "T.C DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU TCDD Genel Müdürlüğü Teftiş Kurulu Başkanlığında görevlendirilmek üzere 3 Müfettiş Yardımcısı alınacaktır. Giriş sınavı ile ilgili hususlar aşağıda belirtilmiştir. A) Sınav Tarihi ve Saati : Yazılı sınav 24 Ocak 2027 (Pazar) tarihinde 10.00-12.15 saatleri arasında yapılacaktır. B) Sınav Yeri : TCDD Genel Müdürlüğü Hacı Bayram Mahallesi, Hipodrom Caddesi, No:3, 06050 Altındağ/Ankara Kafeterya Salonudur. C) Sınava Katılma Şartları : 1) Devlet Memurları Kanununun 48’inci maddesinde yazılı niteliklere haiz olmak, 2) 01.01.2027 tarihi itibarıyla otuz beş (35) yaşını doldurmamış olmak (01.01.1992 ve daha sonraki tarihlerde doğanlar), 3) Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile en az 4 yıl eğitim veren ve bunlara denkliği yetkili makamlarca kabul edilen yurt içi ya da yurt dışındaki öğrenim kurumlarından birini bitirmiş olmak, 4) Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavı (KPSS) A Grubu KPSSP48 puan türünden asgari 70 (Yetmiş) ve daha üzeri puan almış olmak, Adaylar arasından yapılacak başvurularda; en yüksek puan sıralamasına göre ilk 60 (Altmış) aday içerisinde bulunmak, (Sınava katılma şartlarını taşıyan ve usulüne uygun şekilde başvuranların sayısının 60 adaydan fazla olması halinde, puanı en yüksek olan adaydan başlanarak sıralanması neticesinde belirlenecek ilk 60 aday giriş sınavına alınacak olup, 60’ıncı aday ile eşit puana sahip aday/adaylar da sınava çağrılacaktır.) 5) Yapılacak soruşturma sonunda sicil ve karakter bakımından Müfettişliğe engel olacak bir hali bulunmamak (Bu koşul sadece yazılı sınavı kazanan adaylar yönünden söz konusu olup, sözlü sınavdan önce Teftiş Kurulu Başkanlığınca yapılacak inceleme ile belirlenir), 6) Sağlık durumu bakımından, yurdun her tarafına giderek görev yapmaya elverişli olmak, görevini devamlı yapmasına engel olabilecek vücut veya akıl hastalığı veya vücut sakatlığı ile engeli bulunmamak, 7) Temsil niteliği itibariyle, Müfettişliğin gerektirdiği yeterlikte bulunmak, 8) Yapılacak olan sınava ilk veya ikinci defa giriyor olmak, D) Sınav Başvurusu ve Sınav Giriş Belgesi : Sınav başvuruları, sınav duyurusunun yayımlanmasını takip eden günden başlayarak 08.01.2027 Cuma günü mesai saati sonuna kadar TCDD Genel Müdürlüğü Teftiş Kurulu Başkanlığı Hacı Bayram Mahallesi, Hipodrom Caddesi, No:3, 06050 Altındağ/Ankara adresine şahse",
+   "checked_at": "2026-12-09T15:26:08+00:00",
+   "puanlar": {},
+   "akademik": false
+  },
+  {
    "id": 689532636,
    "institution": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Boğaziçi Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
@@ -2854,6 +2875,27 @@
    "puanlar": {}
   },
   {
+   "id": 1167930426,
+   "institution": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "4-B SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-09",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4-B SÖZLEŞMELİ PERSONEL ALIM İLANI (Sözleşmeli Personel İlanları)",
+   "checked_at": "2026-12-09T15:26:39+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
    "id": 1170020802,
    "institution": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "İstanbul Kültür Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
@@ -3567,6 +3609,27 @@
    "checked_at": "2026-11-19T09:20:07+00:00",
    "akademik": false,
    "puanlar": {}
+  },
+  {
+   "id": 1522235698,
+   "institution": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "İnönü Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "city": "MALATYA",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": "2026-12-23",
+   "application_start": "2026-12-09",
+   "link": "https://www.ilan.gov.tr/ilan/2319318/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2319318/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Memur",
+   "description": "İnönü Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine; Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca öğretim görevlisi kadrosuna başvuranlar 2547 sayılı Yükseköğretim Kanunu’nun 31. maddesi, araştırma görevlisi kadrosuna başvuranlar ise aynı Kanunun 50/d maddesi kapsamında ve 657 sayılı Devlet Memurları Kanunu'nun 48. maddesi hükümleri uyarınca alınacaktır. Başvuru için gerekli belgeler ve ayrıntılı bilgi https://www.inonu.edu.tr/personeldb/ adresinde mevcuttur. S.NO BİRİMİ BÖLÜMÜ ANA BİLİM DALI UNVANI ADET DRC YDS, YÖKDİL veya EŞDEĞERİ ALES AÇIKLAMA 1 Malatya Meslek Yüksekokulu Hukuk Ceza İnfaz ve Güvenlik Hizmetleri Pr. Öğretim Görevlisi 1 2 70 (EA) Hukuk fakültesi lisans mezunu olmak. Özel hukuk alanında tezli yüksek lisans yapmış olup en az beş yıl mesleki tecrübeye sahip olmak. 2 Malatya OSB Meslek Yüksekokulu Elektrik ve Enerji Bölümü Elektrik Programı Öğretim Görevlisi 1 3 70 (Say) Elektrik-elektronik mühendisliği lisans ve tezli yüksek lisans mezunu olmak. Yükseköğretim kurumlarında en az dört yıl ders verme deneyimine sahip olup elektrik makinaları alanında çalışmaları olmak. 3 Malatya OSB Meslek Yüksekokulu Makine ve Metal Teknolojileri Kaynak Teknolojisi Pr. Öğretim Görevlisi 1 3 70 (Say) Makine Mühendisliği lisans mezunu olmak. Enerji alanında tezli yüksek lisans yapmış olup alanında en az üç yıl mesleki deneyime sahip olmak. 4 Sağlık Bilimleri Fakültesi Dil ve Konuşma Terapisi Bölümü Dil ve Konuşma Terapisi Öğretim Görevlisi 1 2 50 (İngilizce) 70 (Say) Dil ve konuşma terapisi lisans mezunu olup dil ve konuşma terapisinde tezli yüksek lisans yapmış olmak. BAŞVURU/ÖN DEĞERLENDİRME/SINAV TARİHLERİ VE BAŞVURU YERİ Duyuru Başlama Tarihi : 09.12.2026 Son Başvuru Tarihi : 23.12.2026 Ön Değerlendirme Tarihi : 25.12.2026 Sınav Giriş Tarihi : 28.12.2026 Sonuç Açıklama Tarihi : 29.12.2026 Kabul Edilecek Başvuru Şekli : Şahsen veya Posta ile Başvuru Adresi : Kadronun bulunduğu ilgili birimlere yapılacaktır. Sonuçların Açıklanacağı İnternet Adresi : www.inonu.edu.tr GENEL ŞARTLAR 1- 657 Sayılı Kanunun 48 inci maddesinde belirtilen şartları taşımak. 2- ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiye",
+   "checked_at": "2026-12-09T15:26:12+00:00",
+   "puanlar": {},
+   "akademik": true
   },
   {
    "id": 1535315569,
@@ -4637,6 +4700,27 @@
    "iptal": true
   },
   {
+   "id": 2138948473,
+   "institution": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI",
+   "title": "İstanbul İli Zeytinburnu Belediye Başkanlığından Zabıta Memuru Alım İlanı",
+   "city": "İSTANBUL",
+   "department": "Herhangi",
+   "education_level": "Ön Lisans",
+   "kpss_type": "P93",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": "2027-01-13",
+   "application_start": "2027-01-11",
+   "link": "https://www.ilan.gov.tr/ilan/2319321/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-istanbul-ili-zeytinburnu-belediye-baskanligindan-zabita-memuru-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2319321/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-istanbul-ili-zeytinburnu-belediye-baskanligindan-zabita-memuru-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Memur",
+   "description": "İstanbul İli Zeytinburnu Belediye Başkanlığından İLK DEFA ATANMAK ÜZERE ZABITA MEMURU ALIM İLANI İstanbul ili Zeytinburnu Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Belediye Zabıta Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPSS puan türü, KPSS taban puanı ve diğer şartları taşımak kaydıyla belirtilen boş kadrolara açıktan atama yoluyla zabıta memuru alımı yapılacaktır. Sıra No Kadro Unvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Zabıta Memuru GİH 8 27 -Herhangi bir önlisans programından mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek P93 70 2 Zabıta Memuru GİH 8 3 -Herhangi bir önlisans programından mezun olmak. Kadın P93 70 BAŞVURU GENEL VE ÖZEL ŞARTLARI Belediyemizin yukarıda belirtilen boş zabıta memuru kadroları için yapılacak başvurularda aranan genel ve özel şartlar aşağıda belirtilmiştir. 1. BAŞVURU GENEL ŞARTLARI: İlan edilen boş zabıta memuru kadrolarına atanmak için başvuracak adayların, 657 sayılı Devlet Memurları Kanununun 40 ıncı maddesi ile 48 inci maddesinin birinci fıkrasının (A) bendinde belirtilen aşağıdaki genel şartlara sahip olmaları gerekmektedir; a) Türk vatandaşı olmak, b) Kamu haklarından mahrum bulunmamak, c) Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak, d) Erkek adaylar için askerlik durumu itibariyle; askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak, e) Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak, f) İlan edilen kadrolar için aranan diğer başvuru şartlarını taşımak. 2. BAŞVURU ÖZEL ŞARTLARI: a) İlan edilen kadrolar için, mezun olunan okul itibarıyla öğrenim şartını taşımak ve bu öğrenimle ilgili olarak 2026 yılı Kamu Personel Seçme Sınavından (KPSS (B) grubu) alım yapılacak kadroların karşısındaki puan türünden, belirtil",
+   "checked_at": "2026-12-09T15:26:11+00:00",
+   "puanlar": {},
+   "akademik": false
+  },
+  {
    "id": 2139189223,
    "institution": "SAKARYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Sakarya Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
@@ -5458,6 +5542,27 @@
    "akademik": true
   },
   {
+   "id": 2445956824,
+   "institution": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Munzur Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "city": "TUNCELİ",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": 60.0,
+   "quota": null,
+   "deadline": "2026-12-09",
+   "application_start": "2026-12-09",
+   "link": "https://www.ilan.gov.tr/ilan/2319341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-munzur-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2319341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-munzur-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Sözleşmeli personel",
+   "description": "Munzur Üniversitesi Rektörlüğünden: 657 / 4-B SÖZLEŞMELİ PERSONEL ALIM İLANI - Üniversitemizde 657 sayılı Devlet Memurları Kanunu’nun 4 üncü maddesinin (B) fıkrasına göre Sözleşmeli Personel olarak istihdam edilmek üzere 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların Ek 2 nci maddesinin (b) fıkrasına göre 2026 KPSS (B) grubu puan sırası esas alınmak suretiyle sözleşmeli personel alınacaktır. 1-GENEL ŞARTLAR (Tüm Unvanlar İçin): 1- Türk vatandaşı olmak. 2- 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinde belirtilen şartları taşımak zorunludur. 3- 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak. 4- Tüm pozisyonlar için haftalık çalışma süresi (40) saati aşmayacak şekilde ilgili birimin yönetimi tarafından belirlenecek saatlerde görev yapma (gece dahil) şartını kabul etmek, vardiyalı çalışmasına engel durumu bulunmamak. 5- 2026 KPSS (B) Sınavına girmiş olmak. (Lisans mezunları için 2026 KPSS (B) grubu KPSS (P3) puanı, Önlisans mezunları için 2026 KPSS (B) grubu KPSS (P93) puanı, Ortaöğretim mezunları için 2026 KPSS (B) grubu KPSS (P94) puanı esas alınacaktır) 6- Tüm unvanlara başvuran adayların yükseköğretim kurumlarında (açık ve uzaktan öğretim dışında) herhangi bir kademede aktif öğrenci olmamak. 7- Adayların başvurularının kabul edilebilmesi için Kariyer Kapısı Platformu üzerinden başvuru tarihleri arasında yapacakları başvuru sonrasında, Kariyer Kapısı Platformu ( https://kariyerkapisi.gov.tr/isealim ) “Başvurularım” sayfasında “Bilgiler” butonu üzerinden indirebilecekleri “Aday Başvuru Bilgileri” dokümanını en geç 25.12.2026 tarihi mesai bitimine (saat 17:00) kadar Üniversitemiz Personel Daire Başkanlığına şahsen teslim etmeleri gerekmektedir. Aday Başvuru Bilgileri dokümanını Üniversitemiz Personel Daire Başkanlığına teslim etmeyen adayların başvuruları değerlendirilmeye alınmayacaktır. 8- Erkek adaylar için muvazzaf askerlik çağına gelmemiş veya askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış veya muaf veya erteletmiş olmak, 9- Adaylarla hizmet sözleşmesi yapılacak olup, sözleşmede belirtilen şartları yerine getirmeyen adayların sözleşmeleri 1 (bir) ay içerisinde feshedilecektir. 10- Başvuracak adayların durumunun; 657 sayılı Devlet Memurları Kanunun 4/B maddesi gereğince, “Bu şekilde istihdam edilenler, hizmet sözleşmesi esaslarına aykırı hareket etmesi nedeniyle",
+   "checked_at": "2026-12-09T15:26:05+00:00",
+   "puanlar": {},
+   "akademik": false
+  },
+  {
    "id": 2448076826,
    "institution": "BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Bartın Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
@@ -5687,6 +5792,27 @@
    "checked_at": "2026-11-19T09:17:58+00:00",
    "akademik": false,
    "puanlar": {}
+  },
+  {
+   "id": 2537671126,
+   "institution": "BİRUNİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Biruni Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "city": "İSTANBUL",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": "2026-12-23",
+   "application_start": "2026-12-09",
+   "link": "https://www.ilan.gov.tr/ilan/2319340/kamu-akademik-personel-akademik-personel-alimlari-biruni-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2319340/kamu-akademik-personel-akademik-personel-alimlari-biruni-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Diğer",
+   "description": "Biruni Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 sayılı Yükseköğretim Kanunu'nun ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri uyarınca “Öğretim Üyesi”' alınacaktır. Başvurular, belirtilen süreler içerisinde, Üniversitemiz İnsan Kaynakları Direktörlüğü'ne şahsen/posta yolu ile yapılabilir. Postadaki gecikmeler, eksik belge ile yapılan veya süresi içinde yapılmayan başvurular dikkate alınmayacaktır. İlan Başlama Tarihi : 09.12.2026 İlan Bitiş Tarihi : 23.12.2026 FAKÜLTE BÖLÜM/ PROGRAM ANABİLİM DALI/ BİLİMDALI UZMANLIK ALANI/ARANILAN ŞARTLAR KADRO ÜNVANI KADRO SAYISI ECZACILIK FAKÜLTESİ Eczacılık Meslek Bilimleri Farmakognozi Eczacılık Fakültesi mezunu olmak ve Farmakognozi alanında doktorasını yapmış olmak. Doktor Öğretim Üyesi 1 ECZACILIK FAKÜLTESİ (İNGİLİZCE) Eczacılık Meslek Bilimleri Farmakognozi Eczacılık Fakültesi mezunu olmak ve Farmakognozi alanında doktorasını yapmış olmak. Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarının birinden 85 ve üzeri puana sahip olmak. Doktor Öğretim Üyesi 1 ECZACILIK FAKÜLTESİ (İNGİLİZCE) Eczacılık Meslek Bilimleri Farmakoloji Eczacılık Fakültesi mezunu olmak ve Farmakoloji alanında doktorasını yapmış olmak. Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarının birinden 85 ve üzeri puana sahip olmak. Doktor Öğretim Üyesi 1 ECZACILIK FAKÜLTESİ (İNGİLİZCE) Eczacılık Meslek Bilimleri Farmasötik Kimya Eczacılık Fakültesi mezunu olmak ve Farmasötik Kimya alanında doktorasını yapmış olmak. Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarının birinden 85 ve üzeri puana sahip olmak. Doktor Öğretim Üyesi 2 ECZACILIK FAKÜLTESİ (İNGİLİZCE) Eczacılık Meslek Bilimleri Farmasötik Toksikoloji Eczacılık Fakültesi mezunu olmak ve Farmasötik Toksikoloji alanında doktorasını yapmış olmak. Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarının birinden 85 ve üzeri puana sahip olmak. Doktor Öğretim Üyesi 1 ECZACILIK FAKÜLTESİ (İNGİLİZCE) Eczacılık Teknolojisi Farmasötik Teknoloji Eczacılık Fakültesi mezunu olmak ve Farmasötik Teknoloji alanında doktorasını yapmış olmak. Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı di",
+   "checked_at": "2026-12-09T15:26:07+00:00",
+   "puanlar": {},
+   "akademik": true
   },
   {
    "id": 2545219581,
@@ -6235,6 +6361,27 @@
    "akademik": true,
    "puanlar": {},
    "iptal": true
+  },
+  {
+   "id": 2785258093,
+   "institution": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "city": "ANKARA",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.ilan.gov.tr/ilan/2319323/kamu-akademik-personel-akademik-personel-alimlari-ankara-haci-bayram-veli-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2319323/kamu-akademik-personel-akademik-personel-alimlari-ankara-haci-bayram-veli-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Memur",
+   "description": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemiz akademik birimlerine 657 sayılı Devlet Memurları Kanunu’nun 48. maddesi, 2547 sayılı Yükseköğretim Kanunu’nun 23. 24. ve 26. maddeleri, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği’nin ilgili maddeleri ve Ankara Hacı Bayram Veli Üniversitesi Akademik Yükseltilme ve Atanma Kriterleri Yönergesi hükümleri çerçevesinde öğretim üyesi alınacaktır. Başvurular https://ilan.hacibayram.edu.tr adresinden elektronik ortamda alınacak olup, şahsen veya posta yoluyla yapılacak başvurular kabul edilmeyecektir. GENEL BAŞVURU ŞEKLİ 1. Başvuruda istenen aşağıda belirtilen belgelerin https://ilan.hacibayram.edu.tr adresi üzerinden elektronik olarak sisteme yüklenmesi gerekmektedir. 2. Başvuruların ilan başvuru sistemi üzerinden elektronik ortamda tamamlanması zorunludur. 3. Başvuru süresi ilanın Resmî Gazete’de yayım tarihi itibariyle 15 gündür. (Son başvuru günü saat: 17:30’da ilan başvuru sistemi kapanacaktır.) PROFESÖR Kadrolarına Başvuracak Adaylar için İstenen Belgeler: • Başvuru formunu eksiksiz ve imzalı olarak sisteme yükleyiniz. • Fotoğraf, • T.C. Kimlik Kartı fotokopisi veya e-Devlet üzerinden alınan Nüfus Kayıt Örneği, • Adliyeden veya e-Devlet üzerinden alınan, arşiv kaydını da içeren Adli Sicil Belgesi, • e-Devlet sisteminde bulunan HİTAP Hizmet Dökümü uygulamasından alınacak Hizmet Belgesi, • Doçent ünvanını aldıktan sonra alanında en az beş yıl çalışmış ve bu süre içerisinde yükseköğretim kurumlarında en az iki yıl/dört yarıyıl kadrolu (tam zamanlı) olarak ders vermiş olduklarını gösterir belge, • Lisans, Yüksek Lisans, Doktora/Sanatta Yeterlik ve Doçentlik Belgeleri. Yurtdışından alınan diplomaların YÖK tarafından verilen onaylı denklik belgeleri (e-Devlet üzerinden alınan belgeler geçerlidir.) • Yabancı Dil Belgesi, • Yüksek Lisans ve Doktora/Sanatta Yeterlik çalışmalarının ilk sayfalarından Türkçe/İngilizce özetleri içine alan kısımlar, • Özgeçmiş ve Yayın Listesinin (Başlıca araştırma eseri belirtilecek.) eksiksiz bir şekilde doldurularak, Bilimsel ve Akademik Faaliyetler Beyan Tablosunda puan alınan tüm çalışmaların ispatlayıcı belgeleri ile yüklenmesi gerekmektedir. DOÇENT Kadrolarına Başvuracak Adaylar için İstenen Belgeler: • Başvuru formu eksiksiz ve imzalı olarak sisteme yükleyiniz. • Fotoğraf, • T.C. Kimlik Kartı fotokopisi veya e-Devlet üzerinden alınan Nüfus Kayıt Örneği, • Adliyeden veya e-Devlet üzerinden alınan, arşiv kaydını da içeren Adli Sicil Be",
+   "checked_at": "2026-12-09T15:26:09+00:00",
+   "puanlar": {},
+   "akademik": true
   },
   {
    "id": 2798123800,
@@ -7467,6 +7614,27 @@
    "puanlar": {},
    "akademik": true,
    "iptal": true
+  },
+  {
+   "id": 3288457319,
+   "institution": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "İnönü Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "city": "MALATYA",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": "2026-12-23",
+   "application_start": "2026-12-09",
+   "link": "https://www.ilan.gov.tr/ilan/2319316/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2319316/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Diğer",
+   "description": "İnönü Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Kanun ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili maddeleri uyarınca, Üniversitemiz web sayfasında yayımlanan Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi (2026) kriterlerini sağlamış olmak koşuluyla öğretim üyeleri alınacaktır. İlanımız Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı Kamu Personeli Alım İlanları sayfasında ve Üniversitemiz web sayfasında ilan süresince yayımlanmaktadır. Başvurular ilanın yayım tarihinden itibaren 15 gün içinde https://akademi.inonu.edu.tr/login adresi üzerinden çevrim içi olarak yapılacaktır. İlan başvuru tarihi : 09.12.2026 İlan son başvuru tarihi : 23.12.2026 İlan olunur. BAŞVURUDA İSTENEN BELGELER İlan edilen kadro pozisyonuna başvuracak adaylar aşağıdaki belgeleri; 1. Öğrenim Belgeleri: Lisans, yüksek lisans ve doktora belgeleri e-Devlet üzerinden alınacak karekodlu belgeleri ve Sağlık Bakanlığı tarafından verilen uzmanlık mezuniyet belgeleri ise ilgili kurumlarca veya noter tarafından onaylanmış nüshası, 2. Doçentlik Belgesi: e-Devlet üzerinden alınacak karekodlu belgeyi (Sadece doçent ve profesör kadrosuna başvuracak adaylar), 3. Yabancı Dil Belgesi: ÖSYM tarafından eşdeğerliği kabul edilmiş karekodlu yabancı dil sonuç belgesini, 4. Hizmet Belgesi: Kamu kuruluşunda daha önce çalışıp herhangi bir nedenle ayrılanlar için en son çalıştığı kurumca düzenlenmiş ıslak imzalı veya elektronik imzalı hizmet belgesini, 5. Fotoğraf: Son altı ay içerisinde çekilmiş olması kaydıyla, dijital ortamda bulunan biyometrik bir adet fotoğrafı, 6. Adaylar İnönü Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi (2026) dikkate alınarak başvuruya esas olacak tüm belgeleri https://akademi.inonu.edu.tr/login adresindeki başvuru sistemine yükleyeceklerdir. NOT: 1- Öğrenim belgesini yurt dışından almış olanların Üniversitelerarası Kurulca denkliğinin onaylanmış olması gerekmektedir. 2- Adaylar sadece bir ana bilim dalına müracaat edebilirler. Birden fazla kadroya başvuru yapan adayların tüm başvuruları geçersiz sayılacaktır. 3- Başvuru süresi ilanın Resmî Gazete ’de yayın tarihi itibariyle 15 gündür. (Son başvuru günü saat:17:00’de ilan başvuru sistem i kapanacaktır.) 4- Başvurular çevrim içi yapılacak olup e-posta veya şahsen yapılan başvurular geçersiz sayılacaktır. 5- Yükseköğretim Kurumlarına karşı mecburi hizmeti bulunan adaylar başvuruda bulunamaz. 6- Başvuruda istenen, belirtilen tü",
+   "checked_at": "2026-12-09T15:26:13+00:00",
+   "puanlar": {},
+   "akademik": true
   },
   {
    "id": 3317399724,

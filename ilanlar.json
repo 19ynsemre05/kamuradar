@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-09T15:26:47+00:00",
- "son_kontrol": "2026-12-09T15:26:47+00:00",
+ "guncelleme": "2026-12-10T05:54:55+00:00",
+ "son_kontrol": "2026-12-10T05:54:55+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 9,
-   "son_basari": "2026-12-09T15:26:34+00:00",
+   "yeni": 2,
+   "son_basari": "2026-12-10T05:54:51+00:00",
    "sayi": 315
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-09T15:26:39+00:00",
-   "sayi": 62
+   "son_basari": "2026-12-10T05:54:53+00:00",
+   "sayi": 63
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T15:26:46+00:00",
+   "son_basari": "2026-12-10T05:54:55+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   }
@@ -5729,6 +5729,27 @@
    "checked_at": "2026-11-20T07:50:11+00:00",
    "puanlar": {},
    "akademik": false
+  },
+  {
+   "id": 2504455744,
+   "institution": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "2 SÖZLEŞMELİ DESTEK PERSONELİ ALIMI",
+   "city": "Bursa",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-10",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ - 2 SÖZLEŞMELİ DESTEK PERSONELİ ALIMI (Sözleşmeli Personel İlanları)",
+   "checked_at": "2026-12-10T05:54:53+00:00",
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 2506215253,

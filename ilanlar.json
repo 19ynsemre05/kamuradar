@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-11T11:38:04+00:00",
- "son_kontrol": "2026-12-11T11:38:04+00:00",
+ "guncelleme": "2026-12-12T04:31:53+00:00",
+ "son_kontrol": "2026-12-12T04:31:53+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 12,
-   "son_basari": "2026-12-11T11:37:59+00:00",
+   "yeni": 2,
+   "son_basari": "2026-12-12T04:31:49+00:00",
    "sayi": 338
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 3,
-   "son_basari": "2026-12-11T11:38:01+00:00",
-   "sayi": 69
+   "yeni": 2,
+   "son_basari": "2026-12-12T04:31:51+00:00",
+   "sayi": 71
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-11T11:38:03+00:00",
+   "son_basari": "2026-12-12T04:31:53+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 3
   }
@@ -3153,6 +3153,27 @@
    "akademik": true
   },
   {
+   "id": 1239283469,
+   "institution": "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI",
+   "title": "NÜKLEER DÜZENLEME KURUMU PERSONEL ALIMI GİRİŞ SINAVI İLANI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-21",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Memur",
+   "description": "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI - NÜKLEER DÜZENLEME KURUMU PERSONEL ALIMI GİRİŞ SINAVI İLANI (B Grubu Memur)",
+   "checked_at": "2026-12-12T04:31:51+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
    "id": 1244569759,
    "institution": "T.C. ANTALYA BELEK ÜNİVERSİTESİ",
    "title": "Antalya Belek Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
@@ -5901,6 +5922,27 @@
    "checked_at": "2026-12-03T22:13:02+00:00",
    "puanlar": {},
    "akademik": true
+  },
+  {
+   "id": 2445657601,
+   "institution": "TARIM VE ORMAN BAKANLIĞI",
+   "title": "128 SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-14",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "TARIM VE ORMAN BAKANLIĞI - 128 SÖZLEŞMELİ PERSONEL ALIM İLANI (Sözleşmeli Personel İlanları)",
+   "checked_at": "2026-12-12T04:31:51+00:00",
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 2445956824,

@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-12T20:03:02+00:00",
- "son_kontrol": "2026-12-13T08:32:21+00:00",
+ "guncelleme": "2026-12-14T00:07:25+00:00",
+ "son_kontrol": "2026-12-14T00:07:25+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 2,
-   "son_basari": "2026-12-13T08:32:14+00:00",
+   "son_basari": "2026-12-14T00:07:21+00:00",
    "sayi": 338
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-13T08:32:15+00:00",
-   "sayi": 71
+   "yeni": 2,
+   "son_basari": "2026-12-14T00:07:22+00:00",
+   "sayi": 73
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T08:32:21+00:00",
+   "son_basari": "2026-12-14T00:07:25+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 3
   }
@@ -2669,6 +2669,27 @@
    "checked_at": "2026-12-03T22:13:03+00:00",
    "puanlar": {},
    "akademik": false
+  },
+  {
+   "id": 1022151199,
+   "institution": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+   "title": "47 ENGELLİ - 20 ESKİ HÜKÜMLÜ/TMY ALIMI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-14",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "İşçi",
+   "description": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 47 ENGELLİ - 20 ESKİ HÜKÜMLÜ/TMY ALIMI (Engelli İşçi,Eski Hükümlü İşçi)",
+   "checked_at": "2026-12-14T00:07:22+00:00",
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 1024568078,
@@ -9115,6 +9136,27 @@
    "employment_type": "Sözleşmeli personel",
    "description": "GELİR İDARESİ BAŞKANLIĞI - SÖZLEŞMELİ DESTEK PERSONELİ (ŞOFÖR) GİRİŞ SINAVI (Sözleşmeli Personel İlanları)",
    "checked_at": "2026-11-27T20:15:47+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
+   "id": 3659368960,
+   "institution": "SİBER GÜVENLİK BAŞKANLIĞI",
+   "title": "2026 YILI SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-14",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "SİBER GÜVENLİK BAŞKANLIĞI - 2026 YILI SÖZLEŞMELİ PERSONEL ALIM İLANI (Sözleşmeli Personel İlanları)",
+   "checked_at": "2026-12-14T00:07:22+00:00",
    "akademik": false,
    "puanlar": {}
   },

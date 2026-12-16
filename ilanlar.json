@@ -1,17 +1,17 @@
 {
- "guncelleme": "2026-12-15T11:23:30+00:00",
- "son_kontrol": "2026-12-15T11:23:30+00:00",
+ "guncelleme": "2026-12-16T05:09:49+00:00",
+ "son_kontrol": "2026-12-16T05:09:49+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 17,
-   "son_basari": "2026-12-15T11:23:25+00:00",
-   "sayi": 370
+   "yeni": 2,
+   "son_basari": "2026-12-16T05:09:45+00:00",
+   "sayi": 369
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 4,
-   "son_basari": "2026-12-15T11:23:27+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-16T05:09:46+00:00",
    "sayi": 82
   },
   "Kamu İlan (SBB)": {
@@ -21,10 +21,10 @@
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T11:23:30+00:00",
+   "yeni": 1,
+   "son_basari": "2026-12-16T05:09:48+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 3
+   "sayi": 4
   }
  },
  "ilanlar": [
@@ -4373,6 +4373,28 @@
    "puanlar": {}
   },
   {
+   "id": 1594479491,
+   "institution": "Resmî Gazete İlanlar",
+   "title": "–– 2521 Sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanunun Uygulanmasına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-12.htm",
+   "source_url": "https://www.resmigazete.gov.tr/ilanlar",
+   "source_name": "Resmî Gazete İlanlar",
+   "employment_type": "Diğer",
+   "description": "–– 2521 Sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanunun Uygulanmasına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "checked_at": "2026-12-16T05:09:48+00:00",
+   "kontrol_gerekli": true,
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
    "id": 1600099011,
    "institution": "T.C.CUMHURBAŞKANLIĞI SAVUNMA SANAYİİ BAŞKANLIĞI",
    "title": "Cumhurbaşkanlığı Savunma Sanayii Başkanlığından Sözleşmeli Personel Alım İlanı",
@@ -5692,27 +5714,6 @@
    "puanlar": {},
    "akademik": true,
    "iptal": true
-  },
-  {
-   "id": 2184190905,
-   "institution": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ",
-   "title": "Türkiye Şeker Fabrikaları Sözleşmeli Mühendis ve Tekniker Giriş Sınav İlanı",
-   "city": "ANKARA",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-15",
-   "application_start": "2026-11-09",
-   "link": "https://www.ilan.gov.tr/ilan/2279285/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turkiye-seker-fabrikalari-sozlesmeli-muhendis-ve-tekniker-giris-sinav-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2279285/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turkiye-seker-fabrikalari-sozlesmeli-muhendis-ve-tekniker-giris-sinav-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Sözleşmeli personel",
-   "description": "Türkiye Şeker Fabrikaları A.Ş. Genel Müdürlüğünden TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE SÖZLEŞMELİ MÜHENDİS VE TEKNİKER GİRİŞ SINAV İLANI Türkiye Şeker Fabrikaları Anonim Şirketi Genel Müdürlüğü Taşra Teşkilatında İstihdam Edilecek Sözleşmeli Mühendis, Mimar, Tekniker ve Teknisyenler Hakkında Sınav ve Atama Yönetmeliği çerçevesinde, taşra teşkilatında istihdam edilmek üzere 399 sayılı Kanun Hükmünde Kararname kapsamında sözleşmeli statüde mühendis ve tekniker alımı yapılacaktır. 1.SINAVA GİRİŞ ŞARTLARI: 1.1-399 sayılı Kanun Hükmünde Kararnamenin 7 nci maddesinde belirtilen genel şartları taşımak. 1.2-Aşağıda yer alan tabloda belirtilen öğrenim dallarından veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak. 1.3-ÖSYM tarafından 2026 yılında yapılan Kamu Personeli Seçme Sınavında aşağıdaki tabloda puan türleri başlığı altında belirlenen puan türünden taban puanı almış olmak. Duyuruda belirtilen atama yapılacak pozisyon sayısının 5 katı kadar aday (adaylar en yüksek puandan sıralanacak olup son sıradaki aday ile eşit puana sahip olanlar dahil) “yazılı sınava” katılacaktır. Öğrenim Şartları Atama Yapılacak Pozisyon Sayısı Yazılı Sınava Katılacak Aday Sayısı KPSS 2026 Puan Türleri KPSS Taban Puan Atanacağı İl/İlçe Bilgisayar Mühendisliği, Bilgisayar Birimleri Mühendisliği,Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Kontrol ve Bilgisayar Mühendisliği lisans programlarının birinden mezun olmak 2 2026 KPSSP3 puanı en yüksek olandan başlamak üzere atama yapılacak her bir pozisyon adedinin 5 (beş) katına kadar (son sıradaki adayla eşit puan alanlar dahil) P3 70 Ankara (2) Elektrik ve Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektrik Mühendisliği lisans programlarının birinden mezun olmak 6 P3 70 Afyon (1) Ankara (2) Kastamonu (1) Tokat/Turhal (1) Yozgat/Sorgun (1) Gıda Mühendisliği, Gıda İşleme Mühendisliği lisans programlarının birinden mezun olmak. 4 P3 70 Balıkesir/Susurluk (1) Eskişehir (1) Konya/Ereğli (1) Konya/Ilgın (1) İnşaat Mühendisliği lisans programından mezun olmak 1 P3 70 Ankara (1) Kimya Mühendisliği, Kimya ve Süreç Mühendisliği, Kimya Mühendisliği ve Uygulamalı Kimya lisans programlarının birinden mezun olmak 8 P3 70 Burdur (1) Kars (1) Konya/Ereğli (2) Konya/Ilgın (1) Malatya (2) Van/Erciş (1) Makine Mühendisliği lisans programından mezun olmak. 11 2026 KPSSP3 puanı en ",
-   "checked_at": "2026-11-19T09:19:23+00:00",
-   "akademik": false,
-   "puanlar": {}
   },
   {
    "id": 2188483295,

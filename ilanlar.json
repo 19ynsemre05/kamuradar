@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-17T10:01:00+00:00",
- "son_kontrol": "2026-12-17T10:01:00+00:00",
+ "guncelleme": "2026-12-17T16:29:49+00:00",
+ "son_kontrol": "2026-12-17T16:29:49+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 10,
-   "son_basari": "2026-12-17T10:00:55+00:00",
-   "sayi": 392
+   "yeni": 4,
+   "son_basari": "2026-12-17T16:29:45+00:00",
+   "sayi": 394
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 7,
-   "son_basari": "2026-12-17T10:00:57+00:00",
-   "sayi": 90
+   "yeni": 6,
+   "son_basari": "2026-12-17T16:29:47+00:00",
+   "sayi": 96
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-17T10:00:59+00:00",
+   "son_basari": "2026-12-17T16:29:49+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   }
@@ -1775,6 +1775,27 @@
    "puanlar": {}
   },
   {
+   "id": 578950225,
+   "institution": "BİNGÖL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
+   "city": "Bingöl",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-17",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Diğer",
+   "description": "BİNGÖL ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (Merkezi Yerleştirme (ÖSYM))",
+   "checked_at": "2026-12-17T16:29:47+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
    "id": 595424095,
    "institution": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ",
    "title": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK ( 6 Kasım - 21 Kasım)",
@@ -2124,6 +2145,27 @@
    "akademik": true
   },
   {
+   "id": 722933279,
+   "institution": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Samsun Üniversitesi Öğretim Üyesi Alım İlanı",
+   "city": "SAMSUN",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.ilan.gov.tr/ilan/2329458/kamu-akademik-personel-akademik-personel-alimlari-samsun-universitesi-ogretim-uyesi-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2329458/kamu-akademik-personel-akademik-personel-alimlari-samsun-universitesi-ogretim-uyesi-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Memur",
+   "description": "Samsun Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemiz akademik birimlerine 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesi, 2547 sayılı Yükseköğretim Kanunu ve bu kanuna dayalı olarak çıkartılan ilgili Yönetmelik ile Samsun Üniversitesi Akademik Yükseltme ve Atama Ölçütleri Yönergesi hükümleri çerçevesinde öğretim üyesi alınacaktır. Doçent ve Doktor Öğretim Üyesi Adaylarından; • Başvuru Formu (http://www.samsun.edu.tr internet adresinden yapılacak duyurudan temin edilecektir.) • Asgari Koşulların Sağlandığına İlişkin Beyanname ve Çalışmalar Formu (http://www.samsun.edu.tr internet adresinden yapılacak duyurudan temin edilecektir.) • KVKK kapsamında “Aday Aydınlatma Metni Öğretim Üyesi Formu” (http://www.samsun.edu.tr internet adresinden yapılacak duyurudan temin edilecektir.) • Özgeçmiş, • Kimlik fotokopisi, • Adli Sicil Kaydı, • Erkek adayların askerlik durumlarına ilişkin belgenin aslı veya onaylı kopyası, • Lisans, yüksek lisans, doktora belgesi (Doktora ve Doçent ünvanı yurtdışından alınmış ise denkliğinin Üniversitelerarası Kurul tarafından onaylandığını gösterir belgenin eklenmesi gerekmektedir.) • Yabancı dil belgesi, • 2 (iki) adet fotoğraf, • Herhangi bir kamu kurumunda çalışanların (daha önce çalışıp ayrılsalar dahi) e-Devlet üzerinden alacakları “HİTAP Hizmet Belgesini” müracaatlarına eklemeleri gerekmektedir. • e-Devletten alınan karekodlu tüm belgeler geçerlidir. DOÇENT Kadrolarına Başvuracak Adaylar için: • Doçentlik belgesi, • Adayların başvurularında; özgeçmiş, bilimsel çalışma ve yayınlarının tamamına ait bilgi ve belgeleri içeren 1 (bir) adet fiziki dosya ile PDF formatında hazırlanmış olan 4 (dört) adet taşınabilir belleği Üniversitemiz Personel Daire Başkanlığına teslim etmeleri gerekmektedir. DOKTOR ÖĞRETİM ÜYESİ Kadrolarına Başvuracak Adaylar için: • Adayların başvurularında; özgeçmiş, bilimsel çalışma ve yayınlarının tamamına ait bilgi ve belgeleri içeren 1 (bir) adet fiziki dosya ile PDF formatında hazırlanmış olan 4 (dört) adet taşınabilir belleği ilgili birimlere teslim etmeleri gerekmektedir. Açıklamalar 1. Adaylar başvurularını, ilanın Resmî Gazete’de yayımlandığı tarihten itibaren 15 gün içerisinde şahsen veya posta yoluyla yapmalıdır. 2. Üniversitemiz Akademik Yükseltme ve Atama Ölçütleri Yönergesine göre başvuru şartlarını taşımadığı tespit edilen adayların başvuruları kabul edilmeyecektir. 3. Adaylar kadro ilanlarından sadece birine başvuru yapabilir. Birden çok kadro ilanına başvuru yaptığı tespit",
+   "checked_at": "2026-12-17T16:29:24+00:00",
+   "puanlar": {},
+   "akademik": true
+  },
+  {
    "id": 724681860,
    "institution": "DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Düzeltme İlanı (Düzce Üniversitesi Rektörlüğünden)",
@@ -2270,6 +2312,27 @@
    "description": "Yüksek İhtisas Üniversitesi Rektörlüğünden Başvuru Tarihi : 06.11.2026 Son Başvuru Tarihi : 23.11.2026 Üniversitemize 2547 sayılı Yükseköğretim Kanunu ile 7100 sayılı Bazı Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkındaki Kanun, Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi ile Vakıf Yükseköğretim Kurumları Yönetmeliği'nin ilgili maddeleri uyarınca aşağıda nitelikleri belirtilen kadrolara tam zamanlı ve Öğretim Üyesi Dışındaki Öğretim Elemanları Kadrolarına Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar hakkında Yönetmelik’in ilgili maddeleri uyarınca “Öğretim Elemanı” alınacaktır. Doktor Öğretim Üyesi, Öğretim Görevlisi ve Araştırma Görevlisi kadrolarına müracaat edecek adayların ise Yönetmelik hükümleri uyarınca ilgili Fakülte Dekanlıklarına, Yüksekokul Müdürlüklerine şahsen veya posta yoluyla başvurmaları gerekmektedir. PROFESÖR, DOÇENT VE DOKTOR ÖĞRETİM ÜYESİ KADROSU İÇİN GEREKLİ BELGELER 1- Başvurdukları birim ve anabilim dalını belirten dilekçe. (Dilekçede başvurulan kadronun, birimi, unvanı ve adayın iletişim bilgileri açıkça belirtilecektir) 2- YÖK Formatında Fotoğraflı Özgeçmiş ve Yayın listesi 3- Yayınların bulunduğu derginin tarandığı indeksleri gösteren belgeler 4- İki adet vesikalık fotoğraf (fotoğrafların arkasına adı, soyadı ve başvurulan kadro yazılacaktır) 5- Nüfus cüzdanı örneği / Nüfus Cüzdanı Fotokopisi 6- Adli Sicil Belgesi 7- Onaylı diploma fotokopileri (lisans, yüksek lisans ve doktora ve doçentlik belgesi) Yurtdışında alınan diplomaların Üniversitelerarası Kurulca denkliğinin onaylanmış olması gerekir. 8- Yabancı Dil Belgesi 9- Herhangi bir kamu kuruluşunda çalışanlar (daha önce çalışıp ayrılsalar bile) çalıştığı kurumdan veya e-Devletten alacakları onaylı ayrıntılı hizmet belgesi dökümü 10- Tüm başvuru evrakları, bilimsel çalışma ve yayınlarını kapsayan Profesör için 1 adet dosya 6 adet Flash bellek, Doçent için 1 adet dosya 4 adet Flash bellek, Doktor Öğretim Üyesi için 1 adet dosya 4 adet flash bellek 11- Aday tarafından doldurulacak Yüksek İhtisas Üniversitesi Akademik Yükseltilme ve Atanma puanlama tablosu http://yuksekihtisasuniversitesi.edu.tr/tr/ kurumsal/mevzuat 12- Tecrübe Belgesi (resmi veya özel kurumlardan alınmış, ilanda aranılan tecrübe ve süreyi taşıdığına dair belge meslek kodunu gösterir SGK hizmet dökümüyle birlikte teslim edilecektir.) 13- Adayların https://orcid.org/ adresinden giriş yaparak bir tanımlayıcı numara almaları (16 digit ORCİD identifier) ve belgele",
    "checked_at": "2026-11-19T09:19:02+00:00",
    "akademik": true,
+   "puanlar": {}
+  },
+  {
+   "id": 764195395,
+   "institution": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )",
+   "city": "Kırşehir",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-17",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Diğer",
+   "description": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI ) (Merkezi Yerleştirme (ÖSYM))",
+   "checked_at": "2026-12-17T16:29:47+00:00",
+   "akademik": false,
    "puanlar": {}
   },
   {
@@ -4090,6 +4153,27 @@
    "puanlar": {}
   },
   {
+   "id": 1376145693,
+   "institution": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (2026-02)",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-17",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=850b21c2-6881-4ecb-bb15-eac61d3e1c15",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=850b21c2-6881-4ecb-bb15-eac61d3e1c15",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Diğer",
+   "description": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (2026-02) (Merkezi Yerleştirme (ÖSYM))",
+   "checked_at": "2026-12-17T16:29:47+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
    "id": 1381115737,
    "institution": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA)",
    "title": "SÖZLEŞMELİ ALAN UZMANI ALIM İLANI",
@@ -4476,6 +4560,27 @@
    "akademik": true
   },
   {
+   "id": 1569929789,
+   "institution": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Samsun Üniversitesi Öğretim Elemanı Alım İlanı",
+   "city": "SAMSUN",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": "2027-01-05",
+   "application_start": "2026-12-31",
+   "link": "https://www.ilan.gov.tr/ilan/2329463/kamu-akademik-personel-akademik-personel-alimlari-samsun-universitesi-ogretim-elemani-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2329463/kamu-akademik-personel-akademik-personel-alimlari-samsun-universitesi-ogretim-elemani-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Memur",
+   "description": "Samsun Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemiz birimlerine 2547 sayılı Yükseköğretim Kanunu ve 657 sayılı Devlet Memurları Kanununun 48’inci maddesi Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca öğretim elemanı alınacaktır. Duyuru Başlama Tarihi : 17.12.2026 Son Başvuru Tarihi : 31.12.2026 Ön Değerlendirme Sonuç Açıklama Tarihi : 05.01.2027 Giriş Sınavı Tarihi : 08.01.2027 Sonuç Açıklama Tarihi : 11.01.2027 Sonuçların İlan Edileceği İnternet Adresi : https://www.samsun.edu.tr GENEL ŞARTLAR • 657 sayılı Devlet Memurları Kanununun 48’inci maddesinde belirtilen şartları taşımak, • ALES'ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. • Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4'lük ve 5'lik not sistemlerinin 100'lük not sistemine eşdeğerliği Yükseköğretim Kurulu kararıyla belirlenir. Diğer not sistemlerinin 100'lük not sistemine eşdeğerliğine yükseköğretim kurumlarının senatoları karar verir. ÖZEL ŞARTLAR • Araştırma görevlisi kadrolarına atamalar, 2547 sayılı Kanun’un 50’inci maddesinin birinci fıkrasının (d) bendi kapsamında yapılır. İSTENEN BELGELER VE ÖNEMLİ NOTLAR Başvuruda İstenilen Belgeler: • Başvuru Formu (http://www.samsun.edu.tr internet adresinden yapılacak duyurudan temin edilecektir.) • KVKK kapsamında “Aday Aydınlatma Metni, Araştırma Görevlisi Formu” (http://www.samsun.edu.tr internet adresinden yapılacak duyurudan temin edilecektir.) • Özgeçmiş, • Kimlik fotokopisi, • Adli Sicil Kaydı, • Erkek adayların askerlik durumlarına ilişkin belgenin aslı veya onaylı sureti, • Lisans diploması veya geçici mezuniyet belgesi. (Başvuruda bulunacak olan adaylar e-Devlet üzerinden alınan karekodlu belgeler ile başvuru yapabileceklerdir. Yabancı yükseköğretim kurumu mezunları diplomalarının Yükseköğretim Kurulu Başkanlığınca denkliğini gösteren onaylı belgeleri mutlaka ibraz edeceklerdir.) • Lisansüstü öğrenci belgesi (e-Devlet üzerinden alınan karekodlu belge veya eğitim gördüğü kurumca onaylanmış öğrenci belgesinin başvuruya eklenmesi gerekmek",
+   "checked_at": "2026-12-17T16:29:22+00:00",
+   "puanlar": {},
+   "akademik": true
+  },
+  {
    "id": 1571607314,
    "institution": "T.C. İÇİŞLERİ BAKANLIĞI",
    "title": "Süre Uzatımı İlanı ( İçişleri Bakanlığı )",
@@ -4754,6 +4859,27 @@
    "employment_type": "Memur",
    "description": "SAĞLIK BAKANLIĞI - TEFTİŞ KURULU BAŞKANLIĞI MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI (A Grubu Memur (Kariyer Meslek))",
    "checked_at": "2026-11-30T15:13:38+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
+   "id": 1687292646,
+   "institution": "SAĞLIK BAKANLIĞI",
+   "title": "TÜRKİYE HUDUT VE SAHİLLER SAĞLIK GENEL MÜDÜRLÜĞÜ 2026/2 ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-17",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Memur",
+   "description": "SAĞLIK BAKANLIĞI - SAĞLIK BAKANLIĞI - TÜRKİYE HUDUT VE SAHİLLER SAĞLIK GENEL MÜDÜRLÜĞÜ 2026/2 ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (B Grubu Memur)",
+   "checked_at": "2026-12-17T16:29:47+00:00",
    "akademik": false,
    "puanlar": {}
   },
@@ -7967,6 +8093,27 @@
    "akademik": true
   },
   {
+   "id": 2841873214,
+   "institution": "ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ",
+   "title": "SÖZLEŞMELİ PERSONEL ALIMI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-17",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=05df4018-1e84-446c-a0b1-df574f8647f1",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=05df4018-1e84-446c-a0b1-df574f8647f1",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Diğer",
+   "description": "ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIMI (Merkezi Yerleştirme (ÖSYM))",
+   "checked_at": "2026-12-17T16:29:47+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
    "id": 2846695435,
    "institution": "KARABAĞLAR BELEDİYE BAŞKANLIĞI",
    "title": "KARABAĞLAR BELEDİYE BAŞKANLIĞI 2 SÖZLEŞMELİ PERSONEL ALACAK ( 30 Kasım - 4 Aralık)",
@@ -8720,6 +8867,27 @@
    "checked_at": "2026-12-08T16:58:29+00:00",
    "puanlar": {},
    "akademik": true
+  },
+  {
+   "id": 3043705918,
+   "institution": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "title": "ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-17",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=792f9c98-5650-4999-aa3d-b6505ed2e8b5",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=792f9c98-5650-4999-aa3d-b6505ed2e8b5",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Diğer",
+   "description": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (Merkezi Yerleştirme (ÖSYM))",
+   "checked_at": "2026-12-17T16:29:47+00:00",
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 3051423656,

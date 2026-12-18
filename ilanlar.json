@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-18T11:13:21+00:00",
- "son_kontrol": "2026-12-18T11:13:21+00:00",
+ "guncelleme": "2026-12-18T16:50:21+00:00",
+ "son_kontrol": "2026-12-18T16:50:21+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 10,
-   "son_basari": "2026-12-18T11:13:16+00:00",
+   "yeni": 1,
+   "son_basari": "2026-12-18T16:50:17+00:00",
    "sayi": 403
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 3,
-   "son_basari": "2026-12-18T11:13:18+00:00",
-   "sayi": 99
+   "yeni": 2,
+   "son_basari": "2026-12-18T16:50:18+00:00",
+   "sayi": 101
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-18T11:13:21+00:00",
+   "son_basari": "2026-12-18T16:50:21+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   }
@@ -8818,6 +8818,27 @@
    "akademik": true
   },
   {
+   "id": 2983406921,
+   "institution": "EGE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-18",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f47c1f01-069e-42b9-b3f6-d656c9633777",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f47c1f01-069e-42b9-b3f6-d656c9633777",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Diğer",
+   "description": "EGE ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI ) (Merkezi Yerleştirme (ÖSYM))",
+   "checked_at": "2026-12-18T16:50:18+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
    "id": 2986274911,
    "institution": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ",
    "title": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK ( 13 Kasım - 27 Kasım)",
@@ -10456,6 +10477,27 @@
    "description": "Doğuş Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarına 2547 Sayılı Yükseköğretim Kanununun 23. ve 26. Maddesi ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili maddeleri uyarınca, Öğretim Üyesi alınacaktır. - Profesör kadrosu tam zamanlı statüde olup, başvuracak adayların başvurmak istedikleri Ana Bilim Dalı ile “Başlıca Araştırma Eserlerini” belirttiği dilekçesine YÖK Formatlı özgeçmişini, 2 adet vesikalık fotoğrafını, lisans, yüksek lisans, doktora diplomalarını ve noter tasdikli doçentlik belgesini, tebliğleri ile bunlara yapılan atıfları, yönettiği doktora çalışmalarını, üniversiteye katkılarını kapsayan ve belgeleyen 6 adet Flash bellek veya CD’yi ilanın yayım tarihinden itibaren 15 gün içinde 26.11.2026 Perşembe günü saat 17:00’a kadar posta ile ya da elden teslim etmek suretiyle Rektörlüğümüze başvurmaları gerekmektedir. - Doktor Öğretim Üyesi kadrosuna başvuracak adayların YÖK Formatlı özgeçmişini, lisans, yüksek lisans, doktora belgesini, 2 adet vesikalık fotoğrafını, bilimsel çalışma ve yayınlarını içeren 4 adet Flash bellek veya CD’yi dilekçe ekinde ilanın yayım tarihinden itibaren 15 gün içinde 26.11.2026 Perşembe günü saat 17:00’a kadar posta ile ya da elden teslim etmek suretiyle Fakülte Dekanlığı’na başvurmaları gerekmektedir. - Kadrolara başvuracak adayların yukarıda belirtilen evraklarıyla beraber; Doğuş Üniversitesi Akademik Yükseltme ve Atama Yönergesi ekinde yer alan puanlama tablosu ile ilgili Başvuru Dilekçelerini doldurarak başvuru sırasında teslim etmeleri gerekmektedir. - Yurtdışından alınmış diplomaların denkliğinin onaylanmış olması gerekmektedir. - Kargo veya postadan kaynaklı gecikmeler dikkate alınmayacak olup gecikmelerden Üniversitemiz sorumlu değildir. Başvuru evraklarının son başvuru zamanı olan 26.11.2026 Perşembe günü saat 17:00’a kadar ilgili dekanlığa ulaştırılmış olması gerekmektedir. BAŞVURU ADRESİ: Rektörlük, Sanat ve Tasarım Fakültesi Dekanlığı-Mühendislik ve Doğa Bilimleri Fakültesi Dekanlığı - Sağlık Bilimleri Yüksekokulu – İstanbul-Dudullu OSB Mah. Natoyolu Cad.N:265/1 34775 Ümraniye/İstanbul Tel: 444 79 97 / www.dogus.edu.tr İktisadi, İdari ve Sosyal Bilimler Fakültesi Dekanlığı -Bahçelievler Mahallesi, Bosna Bulvarı, No: 140, 34680 Üsküdar / İstanbul FAKÜLTE/ YÜKSEKOKUL BÖLÜM/ PROGRAM KADRO SAYISI ALANI UNVAN HUKUK FAKÜLTESİ ÖZEL HUKUK 1 Devletler Özel Hukuku alanında doçent unvanı almış olmak. İlgili alanlarda bilimse",
    "checked_at": "2026-11-19T09:18:09+00:00",
    "akademik": true,
+   "puanlar": {}
+  },
+  {
+   "id": 3480683923,
+   "institution": "TARIM VE ORMAN BAKANLIĞI",
+   "title": "4/B SÖZLEŞMELİ GEMİ ADAMI ALIM İLANI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-21",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "TARIM VE ORMAN BAKANLIĞI - TARIM VE ORMAN BAKANLIĞI - 4/B SÖZLEŞMELİ GEMİ ADAMI ALIM İLANI (Sözleşmeli Personel İlanları)",
+   "checked_at": "2026-12-18T16:50:18+00:00",
+   "akademik": false,
    "puanlar": {}
   },
   {

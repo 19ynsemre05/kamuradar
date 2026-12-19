@@ -1,16 +1,16 @@
 {
- "guncelleme": "2026-12-18T20:54:47+00:00",
- "son_kontrol": "2026-12-19T15:48:09+00:00",
+ "guncelleme": "2026-12-19T19:23:29+00:00",
+ "son_kontrol": "2026-12-19T19:23:29+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-19T15:48:04+00:00",
+   "son_basari": "2026-12-19T19:22:54+00:00",
    "sayi": 403
   },
   "Kariyer Kapısı": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='kariyerkapisi.gov.tr', port=443): Read timed out. (read timeout=30)",
    "son_basari": "2026-12-19T15:48:06+00:00",
    "sayi": 101
   },
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-19T15:48:09+00:00",
+   "son_basari": "2026-12-19T19:23:29+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   }

@@ -1,17 +1,17 @@
 {
- "guncelleme": "2026-12-19T19:23:29+00:00",
- "son_kontrol": "2026-12-19T19:23:29+00:00",
+ "guncelleme": "2026-12-19T22:26:50+00:00",
+ "son_kontrol": "2026-12-19T22:26:50+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-19T19:22:54+00:00",
+   "son_basari": "2026-12-19T22:26:46+00:00",
    "sayi": 403
   },
   "Kariyer Kapısı": {
-   "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='kariyerkapisi.gov.tr', port=443): Read timed out. (read timeout=30)",
-   "son_basari": "2026-12-19T15:48:06+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-19T22:26:47+00:00",
    "sayi": 101
   },
   "Kamu İlan (SBB)": {
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-19T19:23:29+00:00",
+   "son_basari": "2026-12-19T22:26:50+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   }

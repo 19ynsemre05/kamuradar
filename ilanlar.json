@@ -1,28 +1,28 @@
 {
- "guncelleme": "2026-12-19T22:26:50+00:00",
- "son_kontrol": "2026-12-19T22:26:50+00:00",
+ "guncelleme": "2026-12-20T01:22:21+00:00",
+ "son_kontrol": "2026-12-20T01:22:21+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-19T22:26:46+00:00",
-   "sayi": 403
+   "son_basari": "2026-12-20T01:22:16+00:00",
+   "sayi": 400
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-19T22:26:47+00:00",
+   "son_basari": "2026-12-20T01:22:18+00:00",
    "sayi": 101
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
    "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "sayi": 87
+   "sayi": 84
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-19T22:26:50+00:00",
+   "son_basari": "2026-12-20T01:22:20+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   }
@@ -704,30 +704,6 @@
    "puanlar": {}
   },
   {
-   "id": 213205152,
-   "institution": "DOKUZ EYLÜL ÜNİVERSİTESİ",
-   "title": "DOKUZ EYLÜL ÜNİVERSİTESİ 68 SÖZLEŞMELİ PERSONEL ALACAK 3 Kasım - 19 Kasım",
-   "city": "",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": 68,
-   "deadline": "2026-11-19",
-   "application_start": "2026-11-03",
-   "link": "https://kamuilan.sbb.gov.tr/#22016669d4",
-   "source_url": "https://kamuilan.sbb.gov.tr/",
-   "source_name": "Kamu İlan (SBB)",
-   "employment_type": "Sözleşmeli personel",
-   "description": "DOKUZ EYLÜL ÜNİVERSİTESİ 68 SÖZLEŞMELİ PERSONEL ALACAK 3 Kasım - 19 Kasım",
-   "checked_at": "2026-11-19T09:20:37+00:00",
-   "kontrol_gerekli": true,
-   "akademik": false,
-   "orijinal_link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ht4Nt%2brP1ug9Q3cVxOoefgpve%2fXF4%2fMsYxvoWx6%2fev6VEMR60quBvalgWmHMe7MtJ4FOoT%2fvj5tJ%2bMdaeB%2fJp4kvYWGW4l5DSUrx8VNP4kOD9BiDqZegdPGsMdatBH0B",
-   "belge_deneme": 2,
-   "puanlar": {}
-  },
-  {
    "id": 221129236,
    "institution": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
    "title": "TPAO Genel Müdürlüğünden23 Personel Alımı Hakkında Duyuru",
@@ -1336,27 +1312,6 @@
    "akademik": false
   },
   {
-   "id": 415025480,
-   "institution": "DOKUZ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Dokuz Eylül Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
-   "city": "İZMİR",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "P3",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-19",
-   "application_start": "2026-11-03",
-   "link": "https://www.ilan.gov.tr/ilan/2275934/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dokuz-eylul-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2275934/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dokuz-eylul-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Sözleşmeli personel",
-   "description": "Dokuz Eylül Üniversitesi Rektörlüğünden SÖZLEŞMELİ PERSONEL ALIM İLANI Üniversitemize bağlı birimlerde çalıştırılmak ve giderleri Özel Bütçeden karşılanmak üzere 657 Sayılı Devlet Memurları Kanunu'nun 4 üncü maddesinin (B) fıkrasına göre istihdam edilmek üzere Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslarda Değişiklik Yapılmasına Dair Esaslar da yer alan ek 2 nci maddenin (b) fıkrasına göre aşağıda belirtilen pozisyonlarda, 2026 yılı Kamu Personel Seçme Sınavı (KPSS) B grubu puan sıralaması esas alınmak suretiyle, yazılı veya sözlü sınav yapılmaksızın sözleşmeli personel alınacaktır. ÜNVANI ADEDİ ARANAN NİTELİKLER HEMŞİRE 68 -Üniversitemiz Uygulama ve Araştırma Hastanesinde istihdam edilmek üzere; -Hemşirelik lisans mezunu olmak. -Son başvuru tarihi itibarıyla Yükseköğretim Kurumlarının ön lisans, lisans programlarında örgün öğrenci olmamak. -2026 KPSS P3 puanı olmak. -Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak. I- GENEL ŞARTLAR 657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinde belirtilen genel şartları taşımak. Atanmaya hak kazanan adaylar hakkında 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu'nun 3 üncü maddesi uyarınca arşiv araştırması yapılacaktır. Söz konusu sonucun olumlu gelmesi halinde atamaları yapılacaktır. II- ÖZEL ŞARTLAR 1- Başvuracak adayların 2026 yılı KPSS puanının başvurduğu ilan kodunda aranan öğrenim şartına uygun olması, 2- Adayların başvurduğu ilan kodunda yer alan Aranan Niteliklerin tamamını taşıyor olması ve bunu belgelendirmesi, 3- Adayların herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olması, 4- İlan edilen ünvanlardan belgelendirilmesi istenen durumlarla ilgili gerekli resmi belgelerin Diğer Belgeleriniz sekmesi altında bulunan belgeler alanından ilgili doküman alanına mutlaka yüklenmesi, 5- Tüm pozisyonlar için ilgili birimin yönetimi tarafından belirlenecek saatlerde görev yapma (gece dahil) şartını kabul etmek, vardiyalı ve nöbet usulü çalışmasına engel durumu bulunmaması gerekmektedir. 6- Başvuracak adaylardan 657 sayılı Devlet Memurları Kanunu'nun 4 üncü maddesinin (B) fıkrasının Bu şekilde istihdam edilenler, hizmet sözleşmesi esaslarına aykırı hareket etmesi nedeniyle kurumlarınca sözleşmelerinin feshedilmesi veya sözleşme dönemi içerisinde Bakanlar Kurulu Kararı ile belirlenen istisnalar hariç sözleşmeyi tek taraflı feshetmeleri halinde, fesih tarihinden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edile",
-   "checked_at": "2026-11-19T09:19:35+00:00",
-   "akademik": false,
-   "puanlar": {}
-  },
-  {
    "id": 416160805,
    "institution": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "İptal İlanı ( Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü )",
@@ -1726,28 +1681,6 @@
    "akademik": false,
    "orijinal_link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WmFrWTTw5KV%2f79DcMH4Co26fOE8LYutpBU9%2fWp5QyTH5pIfXa6EkhTX7aaeYsn9z%2beZJdaAYt0nym5z9by1wbTL7xPehbVKnxhG4DV33jr%2fv8%2b%2b8jt3b4wsC3cvRnjiW",
    "belge_deneme": 2,
-   "puanlar": {}
-  },
-  {
-   "id": 543015702,
-   "institution": "SAMSUN ÜNİVERSİTESİ",
-   "title": "SAMSUN ÜNİVERSİTESİ 4 ÖĞRETİM ÜYESİ ALACAK ( 5 Kasım - 19 Kasım)",
-   "city": "Samsun",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-19",
-   "application_start": "2026-11-05",
-   "link": "https://kamuilan.sbb.gov.tr/#0b4b5dea92",
-   "source_url": "https://kamuilan.sbb.gov.tr/",
-   "source_name": "Kamu İlan (SBB)",
-   "employment_type": "Diğer",
-   "description": "SAMSUN ÜNİVERSİTESİ 4 ÖĞRETİM ÜYESİ ALACAK ( 5 Kasım - 19 Kasım)",
-   "checked_at": "2026-11-19T09:21:28+00:00",
-   "kontrol_gerekli": true,
-   "akademik": true,
    "puanlar": {}
   },
   {
@@ -3612,27 +3545,6 @@
    "puanlar": {}
   },
   {
-   "id": 1170020802,
-   "institution": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "İstanbul Kültür Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
-   "city": "İSTANBUL",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-19",
-   "application_start": "2026-11-05",
-   "link": "https://www.ilan.gov.tr/ilan/2279175/kamu-akademik-personel-akademik-personel-alimlari-istanbul-kultur-universitesi-rektorlugunden-arastirma-gorevlisi-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2279175/kamu-akademik-personel-akademik-personel-alimlari-istanbul-kultur-universitesi-rektorlugunden-arastirma-gorevlisi-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Diğer",
-   "description": "İstanbul Kültür Üniversitesi Rektörlüğünden 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmeliğin ilgili maddelerine göre aşağıda belirtilen akademik birime karşısında belirtilen unvanda Öğretim Elemanı alınacaktır. Müracaat süresi ilanın yayım tarihinden itibaren 15 gün olup, başvurular kadro alımı yapacak olan ilgili Fakültelerin Dekanlığına ve Meslek Yüksekokullarının Müdürlüğüne istenen belgeler ile birlikte şahsen veya posta yoluyla yapılacaktır. (Not: Süresi içerisinde yapılmayan ve eksik belgesi olan başvurular ile internet üzerinden yapılacak başvurular kabul edilmeyecektir.) İlan Tarihi : 05.11.2026 Son Başvuru Tarihi : 19.11.2026 Ön Değerlendirme Duyuru Tarihi : 23.11.2026 Giriş Sınavı Tarihi : 25.11.2026 Sonuç Açıklama Tarihi : 27.11.2026 Sonuçların Açıklanacağı İnternet Adresi : https://www.iku.edu.tr Başvuru Şekli : Şahsen, Posta Yolu İle Telefon Numarası : 0212 498 41 41 (Santral) (İlanla İlgili Kadroya Başvuru Yapılacak Fakülte / Rektörlüğe Bağlı Bölüm / MYO Sekreterliği İle Görüşülmesi Gerekmektedir.) Başvuru Adresleri ve İletişim Bilgileri: 1. Sağlık Bilimleri Fakültesi’nin İlan Edilen İlgili Kadrolarına Başvurular İçin Şirinevler Yerleşkesi Adresi: E-5 Karayolu Üzeri, No: 22, Bahçelievler, İstanbul. İlana Çıkılan Birim, Kadro Unvanı ve Özel Şartlara Ait Bilgiler: Akademik Birim Adı (Başvuru Yeri) Bölüm / Anabilim Dalı / Program Adı Ve Eğitim Dili Kadro Unvanı Kadro Sayısı ALES Puan Şartı Türü ALES Puan Şartı YDS / Eşdeğeri Puan Şartı Özel Şartlar Sağlık Bilimleri Fakültesi Beslenme ve Diyetetik Bölümü, Beslenme ve Diyetetik Programı Arş. Gör. 1 SAY 70 50 Beslenme ve Diyetetik Bölümü Lisans Mezunu Olmak. Beslenme ve Diyetetik Alanında Tezli Yüksek Lisans Öğrenimine Devam Ediyor Olmak. Genel Şartlar: 1. 657 sayılı Kanun’un 48 inci Maddesinde Belirtilen Şartları Taşımak Gerekmektedir. Araştırma görevlisi kadrosuna başvurabilmek için giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak gerekir 2. ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3. Ön değerlend",
-   "checked_at": "2026-11-19T09:19:31+00:00",
-   "akademik": true,
-   "puanlar": {}
-  },
-  {
    "id": 1182711593,
    "institution": "Resmî Gazete İlanlar",
    "title": "–– Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği Uyarınca Atık Alım Hizmetleri Kapsamında Uygulanacak Ücretler ve Esaslar Hakkında Tebliğ",
@@ -5246,28 +5158,6 @@
    "checked_at": "2026-11-30T15:13:15+00:00",
    "puanlar": {},
    "akademik": false
-  },
-  {
-   "id": 1850438710,
-   "institution": "Kamu İlan (SBB)",
-   "title": "KEŞAN BELEDİYE BAŞKANLIĞI2 MEMUR ALACAK ( 16 Kasım - 19 Kasım)",
-   "city": "",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": 2,
-   "deadline": "2026-11-19",
-   "application_start": "2026-11-16",
-   "link": "https://kamuilan.sbb.gov.tr/#ade3a527c1",
-   "source_url": "https://kamuilan.sbb.gov.tr/",
-   "source_name": "Kamu İlan (SBB)",
-   "employment_type": "Memur",
-   "description": "KEŞAN BELEDİYE BAŞKANLIĞI2 MEMUR ALACAK ( 16 Kasım - 19 Kasım)",
-   "checked_at": "2026-11-19T09:21:28+00:00",
-   "kontrol_gerekli": true,
-   "akademik": false,
-   "puanlar": {}
   },
   {
    "id": 1904118721,
@@ -8515,27 +8405,6 @@
    "puanlar": {},
    "akademik": true,
    "iptal": true
-  },
-  {
-   "id": 2932148612,
-   "institution": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "İstanbul Kültür Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "city": "İSTANBUL",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-19",
-   "application_start": "2026-11-05",
-   "link": "https://www.ilan.gov.tr/ilan/2279177/kamu-akademik-personel-akademik-personel-alimlari-istanbul-kultur-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2279177/kamu-akademik-personel-akademik-personel-alimlari-istanbul-kultur-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Memur",
-   "description": "İstanbul Kültür Üniversitesi Rektörlüğünden Üniversitemizin aşağıda bilgileri belirtilen akademik birimlerine, ilgili unvanlar için 2547 sayılı Yükseköğretim Kanunu, YÖK Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile T.C. İstanbul Kültür Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesinde belirtilen koşulları yerine getirmiş olmak kaydı ile 657 sayılı Devlet Memurları Kanununun 48 inci maddesindeki genel şartlara sahip olan, aylık ve özlük hakları yönünden 4857 sayılı İş Kanunu hükümlerine tabi olmak üzere devamlı statüde istihdam edilecek Öğretim Üyesi alınacaktır. Müracaat süresi ilan tarihinden itibaren 15 gün olup, başvurular Üniversitemiz Rektörlüğü’ne şahsen veya posta yoluyla yapılacaktır. Belirtilen şartları taşımayan ve süresi içerisinde başvurmayan adayların başvuruları ile internet üzerinden elektronik posta ile yapılacak başvurular kabul edilmeyecektir. Duyuru Başlama Tarihi 05.11.2026 Son Başvuru Tarihi 19.11.2026 Akademik Birim Adı Bölüm / Anabilim Dalı / Program Adı Ve Eğitim Dili Kadro Unvanı Kadro Sayısı Özel Şartlar Fen-Edebiyat Fakültesi İngiliz Dili ve Edebiyatı Bölümü, İngiliz Dili ve Edebiyatı Programı (Eğitim Dili: İngilizce) Doktor Öğretim Üyesi 1 Doktora Öğrenimini İngiliz Dili ve Edebiyatı Alanında Tamamlamış Olmak. Alanında Bilimsel Çalışmaları İle Yayınlara Sahip Olmak. Hukuk Fakültesi Özel Hukuk Bölümü, Medeni Usul ve İcra İflas Hukuku Anabilim Dalı Profesör 1 Medeni Usul ve İcra İflas Hukuku Alanında Doçentlik Unvanını Aldıktan Sonra En Az Beş Yıl Süreyle Açık Bulunan Profesörlük Kadrosu İle İlgili Bilim Alanında Çalışmış Olmak. Medeni Usul ve İcra İflas Hukuku Alanında Bilimsel Çalışmaları İle Yayınlara Sahip Olmak. Fen-Edebiyat Fakültesi Türk Dili ve Edebiyatı Bölümü, Türk Dili ve Edebiyatı Programı Doçent 1 Doçentliğini Klasik Türk Edebiyatı Alanında Almış Olmak. Klasik Dönem Şair Biyografileri ve Tezkire Geleneği, Manzum Dinî-Tasavvufi Metinler, Irak Türk Edebiyatı ve Şiir Mecmuası Alanlarında Bilimsel Çalışmaları İle Yayınlara Sahip Olmak. Genel Şartlar 1. 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlara sahip olunması, 2. Adaylarda herhangi bir kuruma karşı hizmet yükümlülüğü bulunmaması, 3. Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması, 4. Erkek adaylar için askerlik hizmetini tamamlamış olması, 5. Eğitim dili İngilizce olan programlara yapılan başvurularda, başvuracak adayların Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğreti",
-   "checked_at": "2026-11-19T09:19:28+00:00",
-   "akademik": true,
-   "puanlar": {}
   },
   {
    "id": 2940699124,

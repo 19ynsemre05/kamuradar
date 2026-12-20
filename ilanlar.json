@@ -1,28 +1,28 @@
 {
- "guncelleme": "2026-12-20T06:52:58+00:00",
- "son_kontrol": "2026-12-20T06:52:58+00:00",
+ "guncelleme": "2026-12-20T13:02:25+00:00",
+ "son_kontrol": "2026-12-20T13:02:25+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-20T06:52:23+00:00",
+   "son_basari": "2026-12-20T13:02:19+00:00",
    "sayi": 400
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-20T06:52:25+00:00",
+   "son_basari": "2026-12-20T13:02:21+00:00",
    "sayi": 101
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host",
+   "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
    "sayi": 84
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-20T06:52:58+00:00",
+   "son_basari": "2026-12-20T13:02:24+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   }

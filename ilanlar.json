@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-20T13:02:25+00:00",
- "son_kontrol": "2026-12-20T20:48:11+00:00",
+ "guncelleme": "2026-12-20T23:58:58+00:00",
+ "son_kontrol": "2026-12-20T23:58:58+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-20T20:48:06+00:00",
+   "son_basari": "2026-12-20T23:58:54+00:00",
    "sayi": 400
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-20T20:48:08+00:00",
-   "sayi": 101
+   "yeni": 3,
+   "son_basari": "2026-12-20T23:58:55+00:00",
+   "sayi": 104
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-20T20:48:10+00:00",
+   "son_basari": "2026-12-20T23:58:58+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   }
@@ -1428,6 +1428,27 @@
    "puanlar": {}
   },
   {
+   "id": 456535167,
+   "institution": "KÜLTÜR VE TURİZM BAKANLIĞI",
+   "title": "KAPADOKYA ALAN BAŞKANLIĞI 15 SÜREKLİ İŞÇİ PERSONEL ALIM İLANI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-28",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "İşçi",
+   "description": "KÜLTÜR VE TURİZM BAKANLIĞI - KAPADOKYA ALAN BAŞKANLIĞI 15 SÜREKLİ İŞÇİ PERSONEL ALIM İLANI (İşçi İlanları)",
+   "checked_at": "2026-12-20T23:58:55+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
    "id": 468355653,
    "institution": "AVRUPA BİRLİĞİ BAŞKANLIĞI",
    "title": "SÖZLEŞMELİ DESTEK PERSONELİ (ŞOFÖR) İLANI",
@@ -1903,6 +1924,27 @@
    "checked_at": "2026-12-09T15:26:08+00:00",
    "puanlar": {},
    "akademik": false
+  },
+  {
+   "id": 655339825,
+   "institution": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+   "title": "77 SÜREKLİ İŞÇİ ALIMI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-21",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "İşçi",
+   "description": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 77 SÜREKLİ İŞÇİ ALIMI (İşçi İlanları)",
+   "checked_at": "2026-12-20T23:58:55+00:00",
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 671326796,
@@ -3756,6 +3798,27 @@
    "description": "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ REKTÖRLÜĞÜNDEN; 2 Kasım 2018 tarihli ve 30583 sayılı Resmî Gazete’de yayımlanan “Devlet Yükseköğretim Kurumlarında Öğretim Elemanı Norm Kadrolarının Belirlenmesine ve Kullanılmasına İlişkin Yönetmelik” kapsamında, Üniversitemiz çeşitli birimlerine; 2547 sayılı Yükseköğretim Kanunu, 2914 sayılı Yükseköğretim Personel Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Burdur Mehmet Akif Ersoy Üniversitesi Öğretim Üyeliği Kadrolarına Başvuru Koşulları ve Uygulama İlkeleri Hakkında Yönergesinin (Bknz: Genel Açıklamalar 14. madde) ilgili hükümleri uyarınca öğretim üyesi alınacaktır. GENEL AÇIKLAMALAR: 1. Başvuru süresi ilanın Resmi Gazete’de yayımlandığı tarihten itibaren 15 (on beş) gündür. 2. Tüm başvurular https://basvuru.mehmetakif.edu.tr/ adresi üzerinden elektronik ortamda e-devlet kimlik doğrulaması (e-devlet Şifresi) ile alınacak olup, başvuru için istenen tüm belgeler elektronik ortama yüklenecektir. Şahsen veya posta yoluyla yapılacak başvurular kabul edilmeyecektir. 3. Başvuruların değerlendirmeye alınabilmesi için sistem tarafından istenen tüm belgelerin yüklenmesi ve gerekli onayların verilerek başvurunun tamamlanması gerekmektedir. Tamamlanmayan veya taslak durumundaki başvurular kabul edilmeyecektir. 4. Aday tarafından online yüklenen belgeler, gerektiğinde Rektörlüğümüzce adaylardan fiziksel olarak istenebilecektir. 5. İlgililerin 657 sayılı Kanun’un 48. maddesindeki genel şartları taşımaları gerekmektedir. 6. Adayların başvurdukları ünvana göre; 2547 sayılı Yükseköğretim Kanunu’nun ilgi 23., 24. veya 26. maddelerinde belirtilen asgari koşulları ve Burdur Mehmet Akif Ersoy Üniversitesi Öğretim Üyeliği Kadrolarına Başvuru Koşulları ve Uygulama İlkeleri Hakkında Yönergesinde belirtilen koşulları sağlamış olmaları gerekir. 7. İstenen şartları taşımadığı, belgelerinde gerçeğe aykırı beyanda bulundukları tespit edilen adayların tüm işlemleri iptal edilecek ve hiçbir hak talep edemeyeceklerdir. 8. Adaylar tek bir kadro için başvuruda bulunabilirler. Birden fazla kadroya başvuranların tüm başvuruları geçersiz sayılacaktır. 9. Yabancı Dil Sınav Belgesinin Yükseköğretim Kurulu Başkanlığı tarafından geçerliliği kabul edilen Merkezi Yabancı Dil sınavları (KPDS, ÜDS, YDS, e- YDS veya YÖKDİL) veya ÖSYM tarafından eşdeğerliği kabul edilen sınavlardan birisine ait olması gerekmektedir. Sınav puanının ise; doktor öğretim üyesi kadroları için en az 60 puan, doçent ve profesör kadroları (Doçentlik ünvanını aldığı ",
    "checked_at": "2026-11-19T09:17:23+00:00",
    "akademik": true,
+   "puanlar": {}
+  },
+  {
+   "id": 1257402423,
+   "institution": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ",
+   "title": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ 4/B SÖZLEŞMELİ PERSONEL ALIMI İLANI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-21",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ - DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ 4/B SÖZLEŞMELİ PERSONEL ALIMI İLANI (Sözleşmeli Personel İlanları)",
+   "checked_at": "2026-12-20T23:58:55+00:00",
+   "akademik": false,
    "puanlar": {}
   },
   {

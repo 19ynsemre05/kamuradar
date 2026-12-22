@@ -1,28 +1,28 @@
 {
- "guncelleme": "2026-12-21T21:47:04+00:00",
- "son_kontrol": "2026-12-21T21:47:04+00:00",
+ "guncelleme": "2026-12-22T02:55:27+00:00",
+ "son_kontrol": "2026-12-22T02:55:27+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-21T21:46:58+00:00",
-   "sayi": 412
+   "son_basari": "2026-12-22T02:55:22+00:00",
+   "sayi": 411
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-21T21:47:00+00:00",
+   "son_basari": "2026-12-22T02:55:24+00:00",
    "sayi": 108
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
    "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "sayi": 72
+   "sayi": 69
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-21T21:47:04+00:00",
+   "son_basari": "2026-12-22T02:55:27+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   }
@@ -1566,27 +1566,6 @@
    "akademik": false
   },
   {
-   "id": 508468475,
-   "institution": "AKSARAY ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Aksaray Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "city": "AKSARAY",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-21",
-   "application_start": "2026-11-06",
-   "link": "https://www.ilan.gov.tr/ilan/2280929/kamu-akademik-personel-akademik-personel-alimlari-aksaray-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2280929/kamu-akademik-personel-akademik-personel-alimlari-aksaray-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Memur",
-   "description": "Aksaray Üniversitesi Rektörlüğünden: Üniversitemize 2547 sayılı Yükseköğretim Kanunu, 2914 sayılı Yükseköğretim Personel Kanunu ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği uyarınca, aşağıda unvanı ve nitelikleri belirtilen kadrolara öğretim üyesi alınacaktır. Başvuruda bulunacak adayların, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesi ve Üniversitemiz Personel Daire Başkanlığı web sayfası ( http://personel.aksaray.edu.tr/tr ) Bilgi/Belge bölümünde yayınlanan Aksaray Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi (Eski/Yeni) ile bu ilanda belirtilen özel şartlara haiz olmaları zorunludur. Üniversitemiz Öğretim Üyesi Kadrolarına başvurular https://basvuru.aksaray.edu.tr/ web adresi üzerinden elektronik ortamda e-Devlet şifresi ile alınacaktır. Başvuruda istenilen belgeler https://basvuru.aksaray.edu.tr/ web adresinde bulunmaktadır. Başvuru için gerekli tüm belgeler ile başvuru dilekçesinin de imzalı olarak taraması ve başvuru otomasyon sistemine PDF formatında yüklenmesi gerekmektedir. Sistem üzerinden tamamlanmayan taslak durumundaki başvurular kabul edilmeyecek olup, başvurunun süresi içinde eksiksiz tamamlanması tamamen adayın sorumluluğundadır. Taslak aşamasında bırakılan ve eksik yapılan başvurulardan Üniversitemiz sorumlu değildir. İlanda belirtilen şartları taşımayan, eksik bilgi/belgesi olan adayların başvuruları kabul edilmeyecektir. (*) Aksaray Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesinde belirtilen puan ve diğer şartları sağlamayan adayların da kadro ilanına başvurabileceğini, puan ve diğer şartları sağlayan aday bulunmaması halinde bu adayların başvurusunun değerlendirmeye alınacağını ilgili kadro ilanında belirtmek şartıyla; Tıp ve Diş Hekimliği Fakültelerinde eğitim-öğretimin sürdürülebilmesi, uzmanlık eğitimi için belirlenen anabilim dalı bazında gerekli asgari öğretim üyesi sayısını karşılamak üzere öğretim üyesi eksiği olan anabilim dallarında ve öğretim üyesi bulunmayan tıpta yan dal uzmanlık eğitimi alanlarında Aksaray Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesinde belirtilen puan ve diğer şartları sağlayan aday olmaması durumunda, 2547 sayılı Kanunun 23, 24, ve 26 ncı maddelerindeki ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğindeki asgari koşulları sağlayanların jüri değerlendirmeleri geldikten sonra, ilgili Yönetim Kurulu Kararı ve Rektörün uygun görmesiyle atama işlemleri yapılabilir. Not: Yabancı Ülkelerden alınan mezuniyet belgelerinin Yükseköğretim Kur",
-   "checked_at": "2026-11-19T09:19:20+00:00",
-   "akademik": true,
-   "puanlar": {}
-  },
-  {
    "id": 513841685,
    "institution": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ (ETÜ) REKTÖRLÜĞÜ",
    "title": "TOBB Ekonomi ve Teknoloji Üniversitesi (Düzeltme İlanı)",
@@ -1759,30 +1738,6 @@
    "description": "BİNGÖL ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (Merkezi Yerleştirme (ÖSYM))",
    "checked_at": "2026-12-17T16:29:47+00:00",
    "akademik": false,
-   "puanlar": {}
-  },
-  {
-   "id": 595424095,
-   "institution": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ",
-   "title": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK ( 6 Kasım - 21 Kasım)",
-   "city": "Ankara",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-21",
-   "application_start": "2026-11-06",
-   "link": "https://kamuilan.sbb.gov.tr/#a025b3c292",
-   "source_url": "https://kamuilan.sbb.gov.tr/",
-   "source_name": "Kamu İlan (SBB)",
-   "employment_type": "Diğer",
-   "description": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK ( 6 Kasım - 21 Kasım)",
-   "checked_at": "2026-11-19T09:21:24+00:00",
-   "kontrol_gerekli": true,
-   "akademik": true,
-   "orijinal_link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=S4HOyPkEItG%2bkc1scT2bHS4q8rfmgbylyuWy8XKdnXTLd12GpfHJgTMdiYRdKWXPKMW30XKsMNnO6hagVGa0QixfqeXfB7zmY3PEdRI4d%2fYpKLprkselgLkepHzHa3lJ",
-   "belge_deneme": 2,
    "puanlar": {}
   },
   {
@@ -2534,30 +2489,6 @@
    "description": "table { border:1px solid #B96F00; margin-top:10px; margin-bottom:10px; background-color:white; } td { border:1px solid #B96F00; font-size: 12pt; padding:1 3 1 5; } SİGORTACILIK VE ÖZEL EMEKLİLİK DÜZENLEME VE DENETLEME KURUMU 2026 YILI AKTÜERLİK SINAVLARI İLANI 15/08/2007 tarihli ve 26614 sayılı Resmi Gazete’de yayımlanarak 01/01/2008 tarihinde yürürlüğe giren Aktüerler Yönetmeliği, birinci, ikinci ve üçüncü seviye sınavlarının bir takvim yılında en az bir kez açılmasına hükmetmektedir. Bu kapsamda, aktüerlik birinci seviye sınavları, Ankara ve İstanbul’da, ikinci, üçüncü ve dördüncü seviye sınavları ise sadece İstanbul’da aşağıda belirtilen tarihlerde yapılacaktır. Birinci Sınav Dönemi İkinci Sınav Dönemi Birinci Seviye Sınavları Finansal Matematik 18 Nisan 2026 / Sabah 19 Eylül 2026 / Sabah İstatistik ve Olasılık 18 Nisan 2026 / Öğleden Sonra 19 Eylül 2026 / Öğleden Sonra Matematik 19 Nisan 2026 / Sabah 20 Eylül 2026/ Sabah Temel Sigortacılık ve Ekonomi 19 Nisan 2026 / Öğleden Sonra 20 Eylül 2026 / Öğleden Sonra İkinci Seviye Sınavları Muhasebe ve Finansal Raporlama 27 Haziran 2026 / Sabah 24 Ekim 2026 / Sabah Sigorta Matematiği(Hayat ve Hayatdışı) 27 Haziran 2026 / Öğleden Sonra 24 Ekim 2026 / Öğleden Sonra Risk Analizi ve Aktüeryal Modelleme 28 Haziran 2026 / Sabah 25 Ekim 2026 / Sabah Finans Teorisi ve Uygulamaları 28 Haziran 2026 / Öğleden Sonra 25 Ekim 2026 / Öğleden Sonra Üçüncü Seviye Sınavları Finans Yatırım ve Risk Yönetimi 28 Kasım 2026 / Öğleden Sonra Emeklilik Sistemleri 29 Kasım 2026 / Öğleden Sonra Hayat Sigortaları 5 Aralık 2026 / Öğleden Sonra Sağlık Sigortaları 6 Aralık 2026 / Öğleden Sonra Hayat-Dışı Sigortalar 12 Aralık 2026 / Öğleden Sonra Dördüncü Seviye Sınavları Türk Sigortacılık Uygulamaları ve Yasal Çerçeve 12 Aralık 2026 / Öğleden Sonra Birinci, İkinci ve Üçüncü Seviye Sınavlarına, yurt içinde veya dışında bir yüksek öğretim kurumuna lisans derecesi almak üzere devam edenler veya bu yüksek öğretim kurumlarından mezun olarak lisans derecesi almış olanlar başvurabilecektir. Sınav sonuçlarının geçerli olabilmesi için yurtdışında öğrenim görenlerden, Yüksek Öğretim Kurumu’ndan alınacak denklik belgesi talep edilecektir. Dördüncü Seviye Sınavlarına, Uluslararası kabul görmüş sınavlar veya usullerle aktüer unvanını alanlar başvurabilecektir. Sınavlar hakkında daha ayrıntılı bilgi, Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu (www.seddk.gov.tr), Türkiye Sigorta Birliği (www.tsb.org.tr), Aktüerler Derneği (www.aktuerlerde",
    "checked_at": "2026-11-19T09:20:02+00:00",
    "akademik": false,
-   "puanlar": {}
-  },
-  {
-   "id": 815986259,
-   "institution": "AKSARAY ÜNİVERSİTESİ",
-   "title": "AKSARAY ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK ( 6 Kasım - 21 Kasım)",
-   "city": "Aksaray",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-21",
-   "application_start": "2026-11-06",
-   "link": "https://kamuilan.sbb.gov.tr/#d97631a77d",
-   "source_url": "https://kamuilan.sbb.gov.tr/",
-   "source_name": "Kamu İlan (SBB)",
-   "employment_type": "Diğer",
-   "description": "AKSARAY ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK ( 6 Kasım - 21 Kasım)",
-   "checked_at": "2026-11-19T09:21:21+00:00",
-   "kontrol_gerekli": true,
-   "akademik": true,
-   "orijinal_link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zoye1geg%2buxDAUIV8HkW%2bwcb0oV3%2bs0HGqqPIgq0EDPGIyokUnvp5IiwmEmE8fx6HupcaF2o3XbNeAFuJ%2fyL8y0zuTDr1S1zUbiMaL996R%2fkvW7lVTgVj7C0ZUKHAxAO",
-   "belge_deneme": 2,
    "puanlar": {}
   },
   {
@@ -6308,30 +6239,6 @@
    "akademik": true,
    "puanlar": {},
    "iptal": true
-  },
-  {
-   "id": 2242059339,
-   "institution": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ",
-   "title": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ 19 ÖĞRETİM ÜYESİ ALACAK ( 6 Kasım - 21 Kasım)",
-   "city": "Ankara",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-21",
-   "application_start": "2026-11-06",
-   "link": "https://kamuilan.sbb.gov.tr/#407a41c16b",
-   "source_url": "https://kamuilan.sbb.gov.tr/",
-   "source_name": "Kamu İlan (SBB)",
-   "employment_type": "Diğer",
-   "description": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ 19 ÖĞRETİM ÜYESİ ALACAK ( 6 Kasım - 21 Kasım)",
-   "checked_at": "2026-11-19T09:21:24+00:00",
-   "kontrol_gerekli": true,
-   "akademik": true,
-   "orijinal_link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qZWPIghQdksqHEiaXqokY%2fr85SVQwOV04kYKgKQjg5eWBRUjO6k2m67vm8E28Nfr6DoL1jWSj5%2fYIfdCQfR3XKI2ysbmJWxhjSxAfp%2f%2beHlGspz9Nex449EvMp1FhEOO",
-   "belge_deneme": 2,
-   "puanlar": {}
   },
   {
    "id": 2246787287,

@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-23T02:46:33+00:00",
- "son_kontrol": "2026-12-23T02:46:33+00:00",
+ "guncelleme": "2026-12-23T09:14:19+00:00",
+ "son_kontrol": "2026-12-23T09:14:19+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 1,
-   "son_basari": "2026-12-23T02:46:29+00:00",
-   "sayi": 418
+   "yeni": 7,
+   "son_basari": "2026-12-23T09:14:14+00:00",
+   "sayi": 424
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-23T02:46:30+00:00",
-   "sayi": 110
+   "yeni": 1,
+   "son_basari": "2026-12-23T09:14:16+00:00",
+   "sayi": 111
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T02:46:33+00:00",
+   "son_basari": "2026-12-23T09:14:18+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   }
@@ -604,6 +604,27 @@
    "akademik": true,
    "puanlar": {},
    "iptal": true
+  },
+  {
+   "id": 201425638,
+   "institution": "NUH NACİ YAZGAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Nuh Naci Yazgan Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "city": "KAYSERİ",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.ilan.gov.tr/ilan/2335336/kamu-akademik-personel-akademik-personel-alimlari-nuh-naci-yazgan-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2335336/kamu-akademik-personel-akademik-personel-alimlari-nuh-naci-yazgan-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Diğer",
+   "description": "Nuh Naci Yazgan Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili hükümleri ile Nuh Naci Yazgan Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Kriterlerine İlişkin Usul ve Esaslardaki aranan koşulları yerine getirmiş olmak kaydı ile Üniversitemizin aşağıda belirtilen birimine öğretim üyesi alınacaktır. İlana konu olan kadro tam zamanlıdır. Doktor Öğretim Üyesi kadrosuna başvuracakların, bir dilekçenin ekinde, noter veya resmi kurumlarca onaylanmış lisans, yüksek lisans, doktora belgeleri, yurt dışından alınan diplomalar için denklik belgesi, nüfus cüzdanının tasdikli fotokopisi, askerlik belgesi, adli sicil belgesi veya adayın beyanı, iki adet fotoğraf, özgeçmiş (YÖK formatlı), bilimsel çalışma ve yayınlarını kapsayan 4 takım dosyayı ilgili Fakülte Dekanlığına teslim etmeleri gerekmektedir. İdarenin uygun görmesi halinde ilanın her aşaması iptal edilebilecektir. Başvurular bu ilanın yayım tarihinden itibaren 15 gün içinde şahsen veya posta aracılığı ile yapılabilir. Postadaki gecikmeler ve eksik belge ile yapılan başvurular dikkate alınmaz. İnternet üzerinden başvurular kabul edilmez. Birim Anabilim Dalı Kadro Ünvanı Kadro Sayısı Nitelik Diş Hekimliği Fakültesi Ortodonti Doktor Öğretim Üyesi 1 Ortodonti Dalında uzmanlık eğitimini tamamlamış olmak. 13135/1-1",
+   "checked_at": "2026-12-23T09:13:50+00:00",
+   "puanlar": {},
+   "akademik": true
   },
   {
    "id": 201563701,
@@ -3461,6 +3482,27 @@
    "puanlar": {}
   },
   {
+   "id": 1137846767,
+   "institution": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Balıkesir Üniversitesi Sözleşmeli Personel Alım İlanı",
+   "city": "BALIKESİR",
+   "department": "Herhangi",
+   "education_level": "Ön Lisans",
+   "kpss_type": "P93",
+   "min_kpss": 60.0,
+   "quota": null,
+   "deadline": "2026-12-23",
+   "application_start": "2026-12-23",
+   "link": "https://www.ilan.gov.tr/ilan/2335309/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-balikesir-universitesi-sozlesmeli-personel-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2335309/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-balikesir-universitesi-sozlesmeli-personel-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Sözleşmeli personel",
+   "description": "Balıkesir Üniversitesi Rektörlüğünden SÖZLEŞMELİ (4/B) PERSONEL ALIM İLANI Üniversitemiz Hastanesinde istihdam edilmek üzere (giderleri özel bütçeden karşılanacaktır.) 657 Sayılı Devlet Memurları Kanununun 4. maddesinin (B) fıkrası ile 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslarda yer alan Ek 2. maddenin (b) fıkrasına göre 2026 KPSS (B) grubu puan sıralaması esas alınmak suretiyle aşağıda belirtilen pozisyona 2 ADET sözleşmeli personel alınacaktır. ÜNVAN KODU ÜNVANI ADET NİTELİKLER CİNSİYETİ BÜTÇE BİRİMİ KGG-01 Koruma ve Güvenlik Görevlisi 2 * Herhangi bir önlisans programından mezun olmak. * 2026 KPSS/P93 puan türünden 60 ve üzeri puan almış olmak. * Son başvuru tarihi itibarıyla geçerlilik süresi dolmamış silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak. * 10/06/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunun 10. maddesinde yer alan şartları taşımak. * 01.01.1992-01.01.2002 tarihleri arasında doğmuş olmak. * 24 saat esasına göre Üniversitemiz hastanesinde çalıştırılacak olup, vardiyalı ve iç/dış mekânda çalışmasına engel durumu olmamak. ERKEK Özel Bütçe BAŞVURACAK ADAYLARDA ARANACAK ŞARTLAR: Genel Şartlar: - 657 Sayılı Devlet Memurları Kanununun 48. maddesinin (A) bendinde belirtilen şartları taşımak. Özel Şartlar: 1- Tercih edilecek pozisyonun karşısında yer alan şartları taşıyor olmak. 2- 2026 KPSS (B) grubu sınavına girmiş olmak ve Ön Lisans mezunları için KPSS/P93 puan türlerinde en az 60 puana sahip olmak. 3- Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak. 4- Koruma ve Güvenlik Görevlisi pozisyonu için ilgili birimin yönetimi tarafından belirlenecek saatlerde görev yapma (gece dahil) şartını kabul etmek, vardiyalı ve nöbet usulü çalışmasına engel durumu bulunmamak. 5- Başvuracak adayların durumunun; 657 Sayılı Devlet Memurları Kanununun 4/B maddesinin \"Bu şekilde istihdam edilenler, hizmet sözleşmesi esaslarına aykırı hareket etmesi nedeniyle kurumlarınca sözleşmelerinin feshedilmesi veya sözleşme dönemi içerisinde Cumhurbaşkanı Kararı ile belirlenen istisnalar hariç sözleşmeyi tek taraflı feshetmeleri halinde fesih tarihinden, sözleşmeyi yenilememeleri hâlinde sözleşmenin bitiminden itibaren 1 (bir) yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler.\" hükmüne uygun olması. 6- 5188 sayılı Kanun’un 10’uncu maddesi gereğince özel güvenlik görevlilerinde a",
+   "checked_at": "2026-12-23T09:13:56+00:00",
+   "puanlar": {},
+   "akademik": false
+  },
+  {
    "id": 1147734015,
    "institution": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Sağlık Bilimleri Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
@@ -3592,6 +3634,28 @@
    "checked_at": "2026-12-07T16:22:01+00:00",
    "puanlar": {},
    "akademik": true
+  },
+  {
+   "id": 1233243123,
+   "institution": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "İptal İlanı (Mersin Üniversitesi Rektörlüğü)",
+   "city": "MERSİN",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.ilan.gov.tr/ilan/2335331/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-mersin-universitesi-rektorlugu-",
+   "source_url": "https://www.ilan.gov.tr/ilan/2335331/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-mersin-universitesi-rektorlugu-",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Diğer",
+   "description": "Mersin Üniversitesi Rektörlüğünden: İPTAL İLANI 03.12.2026 tarihli ve 33449 sayılı Resmî Gazete’de yayımlanan aşağıdaki tablolarda bilgileri yer alan kadro ilanlarımız iptal edilmiştir. İLAN NO BİRİM BÖLÜM ANABİLİM DALI ÜNVAN DERECE ADET NİTELİK ALES YABANCI DİL BAŞVURU YERİ 26-080 Anamur Meslek Yüksekokulu Pazarlama ve Reklamcılık Halkla İlişkiler ve Tanıtım Öğr. Gör. 5 1 Uluslararası Ticaret ve Lojistik alanında en az tezli yüksek lisans yapmış olmak. Tezli yüksek lisanstan sonra alanında deneyimi bulunmak. 70 MUAF Anamur Meslek Yüksekokulu 13287/1-1",
+   "checked_at": "2026-12-23T09:13:53+00:00",
+   "puanlar": {},
+   "akademik": false,
+   "iptal": true
   },
   {
    "id": 1235504219,
@@ -4254,6 +4318,27 @@
    "employment_type": "Diğer",
    "description": "Balıkesir Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemiz akademik birimlerine 2547 sayılı Kanun ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili hükümleri uyarınca öğretim üyesi alınacaktır. Adayların Balıkesir Üniversitesi Öğretim Üyesi Kadrolarına Başvuru ve Atanma/Yeniden Atanma Kriterlerini ( http://www.balikesir.edu.tr adresinde yer alan Personel Daire Başkanlığı’nın Mevzuat alt başlığından ulaşılabilir) sağlamaları, 657 sayılı Kanunun 48. maddesindeki genel şartları taşımaları gerekmektedir. Yabancı Ülkelerden alınan diplomaların Üniversitelerarası Kurul’ca denkliğinin onaylanmış olması şarttır. A- DOÇENT; BAŞVURU ŞARTLARI - Doçent kadroları daimi statüde olup, adayların başvurdukları anabilim dallarını belirtir dilekçelerine ekleyecekleri Doçentlik Belgesinin tasdikli örneği, özgeçmiş, 2 adet fotoğraf, hizmet cetveli (halen üniversitemiz dışında kamu kurumunda çalışanlar ile ayrılmış olanlardan istenmektedir), yayın listesi, Akademik Etkinlik Değerlendirme Formu (form ve istenen diğer belgelerin birer örneği ayrıca yayın dosyalarına da konacaktır) ile bilimsel çalışma ve yayınlarını kapsayan 1 (bir) takım basılı dosya + dosyadaki belgelerin aktarıldığı 4 (dört) adet usb bellek ile birlikte Rektörlüğümüz Personel Daire Başkanlığına şahsen veya posta yoluyla başvuru yapabileceklerdir. Süresi içinde yapılamayan yada eksik belge ile yapılan başvurular ile internet üzerinden yapılacak başvurular işleme alınmayacaktır. Postadaki gecikmeler dikkate alınmayacaktır. B- DOKTOR ÖĞRETİM ÜYESİ; BAŞVURU ŞARTLARI - Doktor Öğretim Üyesi kadrosuna başvuracak adayların başvurdukları anabilim dalını belirten dilekçelerine özgeçmiş, nüfus cüzdanı örneği, lisans, yüksek lisans, doktora diploma/belgelerinin onaylı örneğini, üniversitemiz kriterlerine göre Merkezi Yabancı Dil Sınavlarından en az 55 puan aldıklarına ilişkin yabancı dil belgelerini, 2 adet fotoğraf, hizmet cetveli (halen üniversitemiz dışında kamu kurumunda çalışanlar ile ayrılmış olanlardan istenmektedir), Akademik Etkinlik Değerlendirme Formu (form ve istenen diğer belgelerin birer örneği ayrıca yayın dosyalarına da konacaktır), bilimsel çalışma ve yayınlarını kapsayan 1 (bir) takım basılı dosya + dosyadaki belgelerin aktarıldığı 4 (dört) adet usb bellek ile birlikte ilgili birimlere şahsen veya posta yoluyla başvuru yapabileceklerdir. Süresi içinde yapılamayan yada eksik belge ile yapılan başvurular ile internet üzerinden yapılacak başvurular işleme alınmayacaktır. Po",
    "checked_at": "2026-12-14T14:02:06+00:00",
+   "puanlar": {},
+   "akademik": true
+  },
+  {
+   "id": 1427631680,
+   "institution": "NECMETTİN ERBAKAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Necmettin Erbakan Üniversitesi Öğretim Üyesi Alım İlanı",
+   "city": "KONYA",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.ilan.gov.tr/ilan/2335324/kamu-akademik-personel-akademik-personel-alimlari-necmettin-erbakan-universitesi-ogretim-uyesi-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2335324/kamu-akademik-personel-akademik-personel-alimlari-necmettin-erbakan-universitesi-ogretim-uyesi-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Memur",
+   "description": "Necmettin Erbakan Üniversitesi Rektörlüğünden Üniversitemizin aşağıda belirtilen birimlerinde boş bulunan kadrolarına 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği’nin ilgili maddeleri ile Üniversitemiz Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi’nde belirtilen kriterler doğrultusunda öğretim üyesi alınacaktır. İlana başvuracak adayların 657 sayılı Devlet Memurları Kanunu’nun 48. maddesindeki genel şartları, ilanda belirtilen özel şartları taşımaları gerekmektedir. Adaylar; http://www.erbakan.edu.tr internet adresinden erişebilecekleri Üniversitemiz Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi’ne göre hazırlayacakları puan tablolarını dosyalarına eklemelidir. 1. Profesör adaylarının; http://www.erbakan.edu.tr internet adresinde yer alan dilekçe ve istenen belgeler ile birlikte bilimsel yayınlarını, kongre ve konferans tebliğleri ile bunlara yapılan atıfları, yönetimlerinde devam eden ve biten doktora ve yüksek lisans çalışmalarını, üniversite yönetimine katkılarını da kapsayan belge ve bilgileri, 6 adet dosya veya 1 adet dosya ile bu dosyadaki belgeleri içeren 6 adet flaş bellek ile Rektörlük Personel Daire Başkanlığına başvurmaları gerekmektedir. Not: Bilimsel dosyalar ve puanlama tablosu hazırlanırken doçentlik öncesi ve doçentlik sonrası şeklinde düzenlenmelidir. 2. Doçent adaylarının; http://www.erbakan.edu.tr internet adresinde yer alan dilekçe ve istenen belgeler ile bilimsel çalışma ve yayınlarını kapsayan 4 adet dosya veya 1 adet dosya ile bu dosyadaki belgeleri içeren 4 adet flaş bellek ile Rektörlük Personel Daire Başkanlığına başvurmaları gerekmektedir. Not: Bilimsel dosyalar ve puanlama tablosu hazırlanırken doktora öncesi ve doktora sonrası şeklinde düzenlenmelidir. 3. Doktor Öğretim Üyesi adaylarının; http://www.erbakan.edu.tr internet adresinde yer alan dilekçe ve istenen belgeler ile bilimsel çalışma ve yayınlarını kapsayan 4 adet dosya veya 1 adet dosya ile bu dosyadaki belgeleri içeren 4 adet flaş bellek ile ilgili birimlerine başvurmaları gerekmektedir. 4. Profesör veya Doçent ünvanına sahip öğretim üyeleri sahip olduğu ünvanlardan daha alt ünvanlı kadrolara başvuru yapamazlar. 5. Yabancı ülkelerden alınan diplomaların denkliğinin Üniversitelerarası Kurul Başkanlığı tarafından onaylanmış olması gerekir. 6. Mecburi hizmet yükümlülükleri olanların eş durumu ve sağlık mazeretlerine ilişkin belgeleri teslim etmeleri gerekmektedir. 7. İlan edilen kadrolara müracaat eden adaylardan, ilan edi",
+   "checked_at": "2026-12-23T09:13:54+00:00",
    "puanlar": {},
    "akademik": true
   },
@@ -10176,6 +10261,27 @@
    "puanlar": {}
   },
   {
+   "id": 3414899706,
+   "institution": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "city": "Balıkesir",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-23",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (Sözleşmeli Personel İlanları)",
+   "checked_at": "2026-12-23T09:14:16+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
    "id": 3431789897,
    "institution": "ÖZYEĞİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Özyeğin Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
@@ -10988,6 +11094,27 @@
    "employment_type": "Memur",
    "description": "Tarsus Üniversitesi Rektörlüğünden: ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 10.07.2018 tarihli Resmi Gazete’de yayımlanan Genel Kadro ve Usulü Hakkında 2 Sayılı Cumhurbaşkanlığı Kararnamesi, 2547 sayılı Yükseköğretim Kanunu’nun 31. maddesi ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik”in ilgili maddelerine göre Öğretim Görevlisi alınacaktır. GENEL VE ÖZEL ŞARTLAR: 1) 657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları taşıyor olmak. 2) 2547 sayılı Yükseköğretim Kanunu ve “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik”te yer alan genel ve özel koşulları taşıyor olmak. MÜRACAAT EDECEK ADAYLARDAN İSTENEN BELGELER (Ön Değerlendirme): 1) Başvuru Formu (Üniversitemiz Web Sayfasında Duyurular Alanında) 2) Nüfus Cüzdanı Fotokopisi 3) Özgeçmiş 4) Lisans/Lisansüstü diplomaların veya Geçici mezuniyet belgelerinin onaylı sureti veya e-Devlet üzerinden alınan mezuniyet belgesi (Yabancı öğretim kurumu mezunlarının diplomalarının Yükseköğretim Kurulu Başkanlığınca, doktora için Üniversitelerarası Kurulca denkliğini gösterir belge) 5) Lisans Transkripti onaylı sureti veya e-Devlet üzerinden alınan transkript belgesi (Lisans mezuniyet puanının hesaplanmasında YÖK’ün yayınlamış olduğu 4’lük ve 5’lik sistemin 100’lük Sistemde Eşdeğerliliği tabloları dikkate alınacaktır) 6) Merkezi Sınav (ALES) Belgesi (Son 5 yıl), lisans mezuniyeti hangi alanda ise o alandaki ALES puan türü ya da ilan edilen bölüm/anabilim dalı/program hangi alandan öğrenci alıyorsa o alandaki ALES puan türü kullanılacaktır. 7) 2 adet vesikalık fotoğraf (son altı ay içinde çekilmiş olmalı) 8) Yabancı Dil Belgesi (YÖKDİL, e-YÖKDİL, YDS, e-YDS, ÜDS, e-TEP ve ÖSYM tarafından yayımlanan güncel eş değerlik duyurusunda belirtilen diğer yabancı dil belgeleri geçerli olacaktır. Belge üzerindeki geçerlilik tarihi varsa bu tarih esas alınacaktır.) 9) Herhangi bir adli sicil kaydı olmadığına dair belge (e-Devlet üzerinden alınan belge) NOT: 1) Başvurular, şahsen veya posta yoluyla ilan metninde belirtilen başvuru yerlerine yapılacaktır. İlan edilen kadrolardan sadece birine müracaat edilecektir. Birden fazla kadroya başvuru yapanların başvurusu geçersiz sayılacaktır. Eksik belgeli başvurular ile posta yoluyla yapılan başvu",
    "checked_at": "2026-11-23T20:08:30+00:00",
+   "puanlar": {},
+   "akademik": true
+  },
+  {
+   "id": 3684881329,
+   "institution": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Sağlık Bilimleri Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "city": "İSTANBUL",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.ilan.gov.tr/ilan/2335310/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2335310/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Memur",
+   "description": "Sağlık Bilimleri Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu, 02.11.2018 tarih ve 30583 sayılı Resmî Gazete'de yayımlanan Devlet Yükseköğretim Kurumlarında Öğretim Elemanı Norm Kadrolarının Belirlenmesine ve Kullanılmasına İlişkin Yönetmelik hükümleri, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesi hükümleri ve Sağlık Bilimleri Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi hükümleri uyarınca Öğretim Üyesi alınacaktır. İlan edilen kadrolara uygun olmadığı anlaşılan başvurular geçersiz sayılacaktır. Profesör kadrosu daimi statüde olup başvuracak adayların “Başlıca Araştırma Eseri” ile birlikte başvurusunu aşağıda belirtilen açıklamaya göre ilanın yayım tarihinden itibaren 15 gün içinde online olarak yapmaları gerekmektedir. Doçent kadrosu daimi statüde olup başvuracak adayların başvurusunu aşağıda belirtilen açıklamaya göre ilanın yayım tarihinden itibaren 15 gün içinde online olarak yapmaları gerekmektedir. Doktor Öğretim Üyesi kadrosuna başvuracak adayların başvurusunu aşağıda belirtilen açıklamaya göre ilanın yayım tarihinden itibaren 15 gün içinde online olarak yapmaları gerekmektedir. Öğretim Üyesi Kadroları için Başvuru Şekli, Diğer Açıklamalar ve Önemli Hususlar 1- Adaylar başvurularını, ilanın Resmî Gazete’de yayımlandığı günden itibaren 15 gün içerisinde https://akbys.sbu.edu.tr adresi üzerinden Sağlık Bilimleri Üniversitesi Akademik Bilgi Yönetim Sistemini (AKBYS) kullanarak elektronik ortamda online olarak yapacaklardır. Başvuru sırasında başvuruya esas bilimsel faaliyetlerin yanısıra kimlik ve istenilen diğer onaylı belgelerin eksiksiz olarak sisteme okunaklı şekilde yüklenmesi gerekmektedir. Şahsen veya posta/kargo ile yapılan başvurular kabul edilmeyecektir. 2- Adaylar https://akbys.sbu.edu.tr adresinden seçecekleri giriş yöntemiyle sisteme giriş yaparak özgeçmiş ve bilimsel faaliyetleri ile diğer bilgi ve belgelerini sistem menülerini kullanarak sisteme yükledikten sonra atanmak istedikleri kadro için başvuru talebi oluşturacaklardır. Adayların başvuru talebi ile oluşturacakları Aday Özgeçmiş ve Bilimsel Faaliyet Dosyasını başvuru gönderme ve izleme menüsü üzerinden açık ilanda yer alan ilgili kadro ile ilişkilendirip başvuru gönder ikonu ile başvurusunu onay işlemi için göndermesi gerekmektedir. (Not: Herhangi bir ilana yapılmış olan başvuru aday tarafından olası hatalar için ilan",
+   "checked_at": "2026-12-23T09:13:55+00:00",
    "puanlar": {},
    "akademik": true
   },
@@ -12702,6 +12829,28 @@
    "checked_at": "2026-12-21T13:21:36+00:00",
    "akademik": false,
    "puanlar": {}
+  },
+  {
+   "id": 4264044778,
+   "institution": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "İptal İlanı (Mersin Üniversitesi Rektörlüğü)",
+   "city": "MERSİN",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.ilan.gov.tr/ilan/2335333/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-mersin-universitesi-rektorlugu-",
+   "source_url": "https://www.ilan.gov.tr/ilan/2335333/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-mersin-universitesi-rektorlugu-",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Diğer",
+   "description": "Mersin Üniversitesi Rektörlüğünden: İPTAL İLANI 03.12.2026 tarihli ve 33449 sayılı Resmî Gazete’de yayımlanan aşağıdaki tablolarda bilgileri yer alan kadro ilanlarımız iptal edilmiştir. İLAN NO BİRİM BÖLÜM ANABİLİM DALI ÜNVAN DERECE ADET NİTELİK 26-073 Tıp Fakültesi Dahili Tıp Bilimleri İç Hastalıkları Doktor Öğretim Üyesi 3 1 Tıpta Uzmanlığını İç Hastalıkları alanında yapmış olmak. Yan Dal Uzmanlığını Romatoloji alanında yapmış olmak. 13287/1-1",
+   "checked_at": "2026-12-23T09:13:51+00:00",
+   "puanlar": {},
+   "akademik": true,
+   "iptal": true
   },
   {
    "id": 4271868703,

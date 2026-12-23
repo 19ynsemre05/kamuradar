@@ -1,17 +1,17 @@
 {
- "guncelleme": "2026-12-23T16:44:17+00:00",
- "son_kontrol": "2026-12-23T16:44:17+00:00",
+ "guncelleme": "2026-12-23T21:39:21+00:00",
+ "son_kontrol": "2026-12-23T21:39:21+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-23T16:44:12+00:00",
+   "son_basari": "2026-12-23T21:39:16+00:00",
    "sayi": 424
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T16:44:14+00:00",
+   "son_basari": "2026-12-23T21:39:17+00:00",
    "sayi": 111
   },
   "Kamu İlan (SBB)": {
@@ -21,10 +21,10 @@
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-23T16:44:16+00:00",
+   "yeni": 1,
+   "son_basari": "2026-12-23T21:39:20+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 4
+   "sayi": 5
   }
  },
  "ilanlar": [
@@ -8496,6 +8496,28 @@
    "checked_at": "2026-11-23T08:04:51+00:00",
    "puanlar": {},
    "akademik": false
+  },
+  {
+   "id": 2897368366,
+   "institution": "–– 17/4/2006 Tarihli ve 2006/10344 Sayılı Bakanlar Kurulu",
+   "title": "–– 17/4/2006 Tarihli ve 2006/10344 Sayılı Bakanlar Kurulu Kararı ile Yürürlüğe Konulan Devlet Memurlarına Ödenecek Zam ve Tazminatlara İlişkin Karar ve Eki Cetvellerin 2027 Yılında da Uygulanmaya Devam Edilmesi Hakkında Karar (Karar Sayısı: 12146)",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-18.pdf",
+   "source_url": "https://www.resmigazete.gov.tr/ilanlar",
+   "source_name": "Resmî Gazete İlanlar",
+   "employment_type": "Memur",
+   "description": "–– 17/4/2006 Tarihli ve 2006/10344 Sayılı Bakanlar Kurulu Kararı ile Yürürlüğe Konulan Devlet Memurlarına Ödenecek Zam ve Tazminatlara İlişkin Karar ve Eki Cetvellerin 2027 Yılında da Uygulanmaya Devam Edilmesi Hakkında Karar (Karar Sayısı: 12146)",
+   "checked_at": "2026-12-23T21:39:20+00:00",
+   "kontrol_gerekli": true,
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 2898652675,

@@ -1,17 +1,17 @@
 {
- "guncelleme": "2026-12-24T15:57:32+00:00",
- "son_kontrol": "2026-12-24T15:57:32+00:00",
+ "guncelleme": "2026-12-24T21:14:46+00:00",
+ "son_kontrol": "2026-12-24T21:14:46+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-24T15:57:28+00:00",
+   "son_basari": "2026-12-24T21:14:42+00:00",
    "sayi": 427
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-24T15:57:30+00:00",
+   "son_basari": "2026-12-24T21:14:43+00:00",
    "sayi": 114
   },
   "Kamu İlan (SBB)": {
@@ -21,10 +21,10 @@
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-24T15:57:32+00:00",
+   "yeni": 1,
+   "son_basari": "2026-12-24T21:14:46+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 5
+   "sayi": 6
   }
  },
  "ilanlar": [
@@ -7018,6 +7018,28 @@
    "checked_at": "2026-11-26T10:44:02+00:00",
    "puanlar": {},
    "akademik": false
+  },
+  {
+   "id": 2485716124,
+   "institution": "Resmî Gazete İlanlar",
+   "title": "–– Tehlikeli Maddeler İçin Yaptırılacak Zorunlu Sorumluluk Sigortalarına İlişkin Tarife ve Talimatta Değişiklik Yapılmasına Dair Tarife ve Talimat",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-15.htm",
+   "source_url": "https://www.resmigazete.gov.tr/ilanlar",
+   "source_name": "Resmî Gazete İlanlar",
+   "employment_type": "Diğer",
+   "description": "–– Tehlikeli Maddeler İçin Yaptırılacak Zorunlu Sorumluluk Sigortalarına İlişkin Tarife ve Talimatta Değişiklik Yapılmasına Dair Tarife ve Talimat",
+   "checked_at": "2026-12-24T21:14:46+00:00",
+   "kontrol_gerekli": true,
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 2500492234,

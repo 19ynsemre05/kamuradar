@@ -1,16 +1,16 @@
 {
- "guncelleme": "2026-12-25T08:01:58+00:00",
- "son_kontrol": "2026-12-25T08:01:58+00:00",
+ "guncelleme": "2026-12-25T15:40:23+00:00",
+ "son_kontrol": "2026-12-25T15:40:23+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 17,
-   "son_basari": "2026-12-25T08:01:53+00:00",
-   "sayi": 440
+   "yeni": 3,
+   "son_basari": "2026-12-25T15:40:01+00:00",
+   "sayi": 442
   },
   "Kariyer Kapısı": {
-   "durum": "tamam",
-   "yeni": 2,
+   "durum": "eski",
+   "mesaj": "ConnectionError: HTTPSConnectionPool(host='kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /RSS (Caused by NameResolutionError(\"HTTPSConnection",
    "son_basari": "2026-12-25T08:01:55+00:00",
    "sayi": 116
   },
@@ -20,10 +20,9 @@
    "sayi": 55
   },
   "Resmî Gazete İlanlar": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ConnectionError: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Max retries exceeded with url: /ilanlar (Caused by NameResolutionError(\"HTTPSConn",
    "son_basari": "2026-12-25T08:01:57+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   }
  },
@@ -4155,6 +4154,27 @@
    "checked_at": "2026-11-30T15:12:44+00:00",
    "puanlar": {},
    "akademik": true
+  },
+  {
+   "id": 1362442404,
+   "institution": "ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Şırnak Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "city": "ŞIRNAK",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": 60.0,
+   "quota": null,
+   "deadline": "2027-01-11",
+   "application_start": "2026-12-25",
+   "link": "https://www.ilan.gov.tr/ilan/2338756/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sirnak-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2338756/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sirnak-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Sözleşmeli personel",
+   "description": "Şırnak Üniversitesi Rektörlüğünden: SÖZLEŞMELİ (657 S.K. 4/B) PERSONEL ALIM İLANI 657 sayılı Devlet Memurları Kanunu’nun değişik 4’üncü maddesinin (B) fıkrası uyarınca istihdam edilmek üzere, 06/06/1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan “Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar” da yer alan Ek 2’nci maddesinin (b) fıkrası gereğince yazılı ve/veya sözlü sınav yapılmaksızın, 2026 KPSS (B) grubu puan sıralaması esas alınmak suretiyle aşağıda belirtilen pozisyonlara toplam 16 (on altı) adet sözleşmeli personel alınacaktır. İLAN EDİLEN POZİSYONLARA AİT BİLGİLER İLAN KODU ÜNVAN CİNSİYET ADET ÖĞRENM DURUMU 2026 KPSS PUAN TÜRÜ ARANAN NİTELİKLER M-1 MÜHENDİS ERKEK/KADIN 1 LİSANS KPSS P3 -Fakültelerin Makine Mühendisliği, Makine ve İmalat Mühendisliği, Makine ve Malzeme Mühendisliği lisans Bölümlerin birinden mezun olmak. -2026 yılı Kamu Personeli Seçme Sınavından (P3) en az 70 puan almış olmak. M-2 MÜHENDİS ERKEK/KADIN 1 LİSANS KPSS P3 -Fakültelerin Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans bölümlerin birinden mezun olmak. -2026 yılı Kamu Personeli Seçme Sınavından (P3) en az 70 puan almış olmak. KG-1 KORUMA VE GÜVENLİK GÖREVLİSİ ERKEK 3 ÖNLİSANS KPSS P93 -Herhangi bir önlisans proğramından mezun olmak. -2026 KPSS P93 puan türünden en az 70 (yetmiş) puan almış olmak. - 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’un 10’uncu maddesinde sayılan şartlara haiz olmak. - Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak. -Özel Güvenlik Görevlisi Kimlik kartının geçerlilik süresinin, son başvuru tarihi itibarıyla en az 6 (altı) ay devam ediyor olmak. - Üniversitemiz tüm birimlerinde 24 saat esasına göre vardiyalı ve iç/dış mekanda çalışmasına engel durumu bulunmamak. - Özel Güvenlik Görevlileri Sağlık Şartları Yönetmeliği uyarınca güvenlik görevini yapmaya engel sağlık sorunu bulunmadığını sağlık kurulu raporuyla belgelendirmek. (Atanmaya hak kazanma durumunda istenecektir.) -Üniversitemiz merkez kampüs ile ilçe yerleşkelerinde görev yapacak. DP-1 DESTEK PERSONELİ ERKEK 5 ORTAÖĞRETİM (LİSE) KPSS P94 - Ortaöğretim Kurumlarından (Lise ve dengi) mezun olmak. - 2026 KPSS (P94) puanı en az 60 (altmış) puan ve üzeri olmak. - Hizmetli kadrosuna ait tüm görevlerini yerine getirmek. - Yapılacak görev gereği 7/24 saat esasına göre vardiyalı olarak kapalı ve açık alanlarda çalışmasına engel olabilecek sağlık sorunu ve benzeri engelleri bulunmamak. - Görevini devamlı y",
+   "checked_at": "2026-12-25T15:39:41+00:00",
+   "puanlar": {},
+   "akademik": false
   },
   {
    "id": 1362526293,
@@ -8538,6 +8558,27 @@
    "checked_at": "2026-11-29T07:42:52+00:00",
    "akademik": false,
    "puanlar": {}
+  },
+  {
+   "id": 2861941156,
+   "institution": "MSB MİLLİ SAVUNMA ÜNİVERSİTESİ (MSÜ) REKTÖRLÜĞÜ",
+   "title": "Milli Savunma Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
+   "city": "İSTANBUL",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.ilan.gov.tr/ilan/2338745/kamu-akademik-personel-akademik-personel-alimlari-milli-savunma-universitesi-rektorlugu-akademik-personel-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2338745/kamu-akademik-personel-akademik-personel-alimlari-milli-savunma-universitesi-rektorlugu-akademik-personel-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Diğer",
+   "description": "Milli Savunma Üniversitesi Rektörlüğünden: AKADEMİK KADRO ALIM İLANI 2026-2 Milli Savunma Üniversitesi (MSÜ) Rektörlüğüne bağlı akademik birimlere aşağıda belirtilen kadrolarda 6756 sayılı Olağanüstü Hal Kapsamında Bazı Tedbirler Alınması ve Milli Savunma Üniversitesi Kurulması ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun Hükmünde Kararnamenin Değiştirilerek Kabul Edilmesi Hakkında Kanun, 4566 sayılı Harp Okulları Kanunu, 4752 sayılı Astsubay Meslek Yüksek Okulları Kanunu, MSÜ Akademik Personelin Seçimi, Atanması, Görevleri ve Görevde Yükseltilmesi Yönetmeliğinin ilgili maddelerine göre sivil kaynaktan profesör, doçent, doktor öğretim üyesi, öğretim görevlisi ve araştırma görevlisi alımı yapılacaktır. Başvurular, profesör ve doçent kadrosuna başvuracak adaylar tarafından MSÜ Rektörlüğüne (Yenilevent/İstanbul), doktor öğretim üyesi, öğretim görevlisi ile araştırma görevlisi kadrolarına başvuracak adaylar tarafından ise ilgili dekanlık/müdürlüğe, Resmi Gazete’de ilan edilmesinden itibaren on beş (15) gün içinde aşağıda kapsamı belirtilen başvuru dosyası ile birlikte şahsen yapılacaktır. Posta ile yapılan başvurular işleme alınmayacaktır. İstenilen belgelerde gerçeğe aykırı beyanda bulunduğu tespit edilenlerin müracaatı geçersiz sayılacak ve atamaları yapılmayacaktır. Bu adayların atamaları yapılmış olsa dahi iptal edilecek ve hiçbir hak talep edemeyeceklerdir. Her aday sadece bir kadroya başvuru yapabilecektir. İlanda yer almayan hususlarla ilgili olarak, www.msu.edu.tr adresinde yer alan “MSÜ Akademik Personelin Seçimi, Atanması, Görevleri ve Görevde Yükseltilmesi Yönetmeliği” ile “MSÜ Öğretim Üyelerinin Seçimi, Atanması ve Görevde Yükseltilmesi Esasları”ndaki şartlar geçerli olacaktır. Kadroya seçilen adayların atama işlemleri, haklarında yapılacak güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması halinde yapılacaktır. Personel temini ile ilgili tüm duyurular MSÜ internet sitesinden yapılacaktır. MSÜ internet sitesinden yapılan duyurular tebligat niteliği taşımakta olup adayların adreslerine ayrıca tebligat yapılmayacaktır. Başvuruda kullanılan dosyalar iade edilmeyecektir. 1. Başvuru Şartları a. Fakültelerin lisans dereceli bölümlerinden mezun olmak, b. MSÜ Akademik Personelin Seçimi, Atanması, Görevleri ve Görevde Yükseltilmesi Yönetmeliği’nde belirtilen genel ve özel şartları taşımak, c. Doktor öğretim üyeliğine başvuru için en az 55 yabancı dil puanına sahip olmak, ç. Öğretim görevlisi ve araştırma görevlisi kadrolarına yapılac",
+   "checked_at": "2026-12-25T15:39:43+00:00",
+   "puanlar": {},
+   "akademik": true
   },
   {
    "id": 2865681075,

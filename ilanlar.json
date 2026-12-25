@@ -1,28 +1,28 @@
 {
- "guncelleme": "2026-12-24T21:14:46+00:00",
- "son_kontrol": "2026-12-24T21:14:46+00:00",
+ "guncelleme": "2026-12-25T01:27:49+00:00",
+ "son_kontrol": "2026-12-25T01:27:49+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-24T21:14:42+00:00",
-   "sayi": 427
+   "son_basari": "2026-12-25T01:27:42+00:00",
+   "sayi": 424
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-24T21:14:43+00:00",
+   "son_basari": "2026-12-25T01:27:46+00:00",
    "sayi": 114
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
    "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "sayi": 56
+   "sayi": 55
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
-   "yeni": 1,
-   "son_basari": "2026-12-24T21:14:46+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-25T01:27:49+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   }
@@ -91,27 +91,6 @@
    "checked_at": "2026-12-21T13:21:07+00:00",
    "puanlar": {},
    "akademik": true
-  },
-  {
-   "id": 47430314,
-   "institution": "SABANCI ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Sabancı Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "city": "İSTANBUL",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-24",
-   "application_start": "2026-11-10",
-   "link": "https://www.ilan.gov.tr/ilan/2284965/kamu-akademik-personel-akademik-personel-alimlari-sabanci-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2284965/kamu-akademik-personel-akademik-personel-alimlari-sabanci-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Diğer",
-   "description": "Sabancı Üniversitesi Rektörlüğünden: 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği doğrultusunda, Üniversitemize tam zamanlı öğretim üyeleri alınacaktır. Öğretim Üyeleri kadrolarına başvuracakların; bölümü belirtir dilekçe, nüfus cüzdanı fotokopisi, 2 fotoğraf, özgeçmiş, öğrenim durumunu gösteren belgeler (onaylı suret ve yurt dışından alınan diplomalar için denklik belgesi) YDS ve dengi Yabancı Dil Belgeleri ile bilimsel yayın ve çalışmalarını kapsayan dosyasını iletmesi gerekmektedir. İlana başvurular https://www.sabanciuniv.edu/tr/akademik-pozisyon-ilanlari web sayfasından alınacaktır. İstenen evraklar linkteki ilgili alanlara yüklenmelidir. Öğretim Üyesi İlan Tarihleri İlan Tarihi : 10.11.2026 İlana Son Başvuru Tarihi: 24.11.2026 FAKÜLTE UZMANLIK ALANI ÜNVANI ADET ARANANNİTELİKLER Yönetim Bilimleri Fakültesi Pazarlama Dr. Öğr. Üyesi 1 Tüketici davranışı, tüketici psikolojisi, tüketim karşıtlığı ve kültürler arası tüketici davranışı konularında üst düzey ve uluslararası dergilerde yayın yapmış olmak. İlanla ilgili ayrıntılı bilgiye Üniversitemizin https://www.sabanciuniv.edu/tr/akademik-pozisyon-ilanlari web sayfasında bulunan Akademik Pozisyonlar kısmından ulaşılabilir. 11570/1-1",
-   "checked_at": "2026-11-19T09:18:28+00:00",
-   "akademik": true,
-   "puanlar": {}
   },
   {
    "id": 55212222,
@@ -9402,27 +9381,6 @@
    "iptal": true
   },
   {
-   "id": 3144325897,
-   "institution": "İSTANBUL GEDİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "İstanbul Gedik Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "city": "İSTANBUL",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-24",
-   "application_start": "2026-11-20",
-   "link": "https://www.ilan.gov.tr/ilan/2281012/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gedik-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2281012/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gedik-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Diğer",
-   "description": "İstanbul Gedik Üniversitesi Rektörlüğünden Üniversitemize 2547 sayılı Yükseköğretim Kanunu’nun ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik gereğince öngörülen koşulları sağlamış olmak şartı ile aşağıda belirtilen kadrolara öğretim elemanı alınacaktır. Fakülte/ Yüksekokul Bölüm/ Program Kadro Unvanı Kadro Sayısı Nitelik ALES-YDS EŞDEĞERİ PUANI Mimarlık ve Tasarım Fakültesi İç Mimarlık ve Çevre Tasarımı Arş. Gör. 1 İç Mimarlık ve Çevre Tasarımı ve İç Mimarlık bölümlerinden birinden lisans mezunu olmak; İç Mimarlık ve Çevre Tasarımı ya da İç Mimarlık tezli yüksek lisans programlarından birinde tez aşamasında olmak. ALES/EA: 70 YDS/YÖKDİL: 50 Gedik Meslek Yüksekokulu Mahkeme Büro Hizmetleri Öğr. Gör. 1 Hukuk Fakültesi lisans mezunu olmak, Hukuk alanında tezli yüksek lisans yapmış olmak ve belgelendirmek kaydıyla hukuk mesleklerinden birinde en az beş yıl fiilen çalışmış olmak. ALES/SÖZ-EA: 70 İLAN TAKVİMİ Duyuru Başlama Tarihi : 06.11.2026 Son Başvuru Tarihi : 20.11.2026 Ön Değerlendirme Tarihi : 24.11.2026 Sınav Giriş Tarihi : 26.11.2026 Sonuç Açıklama Tarihi : 01.12.2026 İSTENEN EVRAKLAR 1. Başvuru Formu ( www.gedik.edu.tr adresinden ulaşabilirsiniz.) 2. Özgeçmiş/YÖK Formatlı Özgeçmiş 3. Nüfus Cüzdanı Fotokopisi 4. Öğrenim Belgeleri (Lisans, Yüksek Lisans varsa Doktora Diploması ve Not Belgeleri Fotokopileri) 5. ALES Belgesi (Belgenin kontrol kodlu ve barkodlu olması gerekmektedir) 6. Yabancı Dil Belgesi (Belgenin kontrol kodlu ve barkodlu olması gerekmektedir) 7. İş Tecrübesi Belgesi (çalışılan yerden alınması ve SGK Hizmet Döküm Belgesi ile gönderilmesi gerekmektedir.) (Daha önce kamuda çalışmış olanlar için hizmet belgesi) (ilan edilen kadroya bağlı olarak gerekli ise gönderilecektir.) 8. Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi. 9. Yurtdışından alınan Mezuniyet belgeleri için denklik belgesi. 10. İlan niteliğinde yer alan belge veya sertifika. 11. Gedik Üniversitesi web sitesinde bulunan ( https://www.gedik.edu.tr/hakkimizda/idari-birimler/personel-daire-baskanligi/kvkk-aydinlatma-metinleri ) aşağıdaki metinlerin doldurulmuş ve imzalanmış hali. a. “Kişisel Verilerin Korunması Kanunu” uyarınca hazırlanan “Çalışan Adayı Aydınlatma Metni” b. “Kişisel Verilerin Korunması Kanunu” uyarınca hazırlanan “Çalışan Adayı Açık Rıza Metni” Adayların son başvuru tarihi mesai bitimine kadar yukarıda belirtilen evrakları ş",
-   "checked_at": "2026-11-19T09:19:12+00:00",
-   "akademik": true,
-   "puanlar": {}
-  },
-  {
    "id": 3152760583,
    "institution": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
@@ -11608,30 +11566,6 @@
    "iptal": true
   },
   {
-   "id": 3919603505,
-   "institution": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
-   "title": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 10 Kasım - 24 Kasım)",
-   "city": "",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-24",
-   "application_start": "2026-11-10",
-   "link": "https://kamuilan.sbb.gov.tr/#d12892046a",
-   "source_url": "https://kamuilan.sbb.gov.tr/",
-   "source_name": "Kamu İlan (SBB)",
-   "employment_type": "Diğer",
-   "description": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 10 Kasım - 24 Kasım)",
-   "checked_at": "2026-11-19T09:21:12+00:00",
-   "kontrol_gerekli": true,
-   "akademik": true,
-   "orijinal_link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=w6GvnRczG%2bvnSrgEj8m7ThxyrhOQOh5HUMI6SrlaNTCK32qLyczwuFngKoxUdJ1AJHTr4kc9wqgEoCTY3G465PbwyJPFMCfDNH8mstRY%2b2azvd6uPb5qgzkR3DvbS1p8",
-   "belge_deneme": 2,
-   "puanlar": {}
-  },
-  {
    "id": 3926947826,
    "institution": "İSTANBUL TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "İstanbul Teknik Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
@@ -12593,27 +12527,6 @@
    "description": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜNDEN SÖZLEŞMELİ PERSONEL (4/B) ALIM İLANI-24.12.2026 (Sözleşmeli Personel İlanları)",
    "checked_at": "2026-12-24T08:41:16+00:00",
    "akademik": false,
-   "puanlar": {}
-  },
-  {
-   "id": 4204435365,
-   "institution": "BAHÇEŞEHİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Bahçeşehir Üniversitesi Öğretim Üyesi Alım İlanı",
-   "city": "İSTANBUL",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-24",
-   "application_start": "2026-11-10",
-   "link": "https://www.ilan.gov.tr/ilan/2285086/kamu-akademik-personel-akademik-personel-alimlari-bahcesehir-universitesi-ogretim-uyesi-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2285086/kamu-akademik-personel-akademik-personel-alimlari-bahcesehir-universitesi-ogretim-uyesi-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Memur",
-   "description": "Bahçeşehir Üniversitesi Rektörlüğünden Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri \"Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği\", \"Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik\", “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik\" ve \"Bahçeşehir Üniversitesi Akademik Personel (Öğretim Elemanları) Yükseltme ve Atama Esasları\" ilgili hükümleri uyarınca öğretim elemanları alınacaktır. ÖĞRETİM ÜYESİ KADRO BAŞVURUSU GENEL ŞARTLAR 1.Adayların 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri, Yükseköğretim Kurumlarında yabancı Dil Eğitim-Öğretimi ve Yabancı Dille Eğitim-Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik, 657 Sayılı Devlet memurları Kanunu'nun 48. maddesindeki genel koşullar, Üniversitemiz Senatosu'nca kabul edilen ve Yükseköğretim Genel Kurulu tarafından uygun bulunan yükseltme ve atamalarla ilgili minimum kriterleri sağlaması gerekmektedir. 2.Yabancı Dil Yeterliliği a) Üniversitemiz Öğrenim Dili İngilizce olan bölümlerine başvuracak adayların eğitim, araştırma yapacak ve yaptıracak düzeyde İngilizce bilmeleri gerekmektedir. KPDS, ÜDS, YDS, YÖKDİL veya YÖK tarafından kabul edilen eşdeğer İngilizce sınavlarından asgari 85 puan almış veya 23.03.2016 tarih 29662 sayılı Resmî Gazete’ de yayınlanan yönetmeliğin 8. Maddesini 7. Fıkrası a, b, c ve ç koşullarından birini sağlamış olmaları ve bunu belgelendirmeleri gerekmektedir. b)Türkçe Öğretim Yapan Bölümlere yapılacak başvurularda KPDS, ÜDS, YDS, YÖKDİL veya YÖK tarafından kabul edilen eşdeğer İngilizce sınavlarından asgari 55 puan almış veya 23.03.2016 tarih 29662 sayılı Resmî Gazete’ de yayınlanan yönetmeliğin 8. Maddesini 7. Fıkrası a, b, c ve ç koşullarından birini sağlamış olmaları ve bunu belgelendirmeleri gerekmektedir. 3. Yukarıda belirtilen koşullara ek olarak başvurulan kadroya ilişkin özel koşullar açıklama sütununda belirtilmiştir. ÖĞRETİM ÜYESİ KADRO BAŞVURUSUNDA İSTENEN BELGELER 1.YÖK Formatında detaylı özgeçmiş 2.Doçentlik belgesi,(Profesör ve Doçent Kadrosu Başvuruları için) 3.Onaylı diploma fotokopileri ve gerekli belgeler (Lisans, Yüksek Lisans, Doktora, Doçentlik noter onaylı belge veya e-Devlet üzerinden karekodlu olarak alınabilir) asılları ile birlikte getirildiğin",
-   "checked_at": "2026-11-19T09:18:20+00:00",
-   "akademik": true,
    "puanlar": {}
   },
   {

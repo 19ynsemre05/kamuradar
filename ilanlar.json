@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-25T15:40:23+00:00",
- "son_kontrol": "2026-12-25T15:40:23+00:00",
+ "guncelleme": "2026-12-25T20:54:26+00:00",
+ "son_kontrol": "2026-12-25T20:54:26+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 3,
-   "son_basari": "2026-12-25T15:40:01+00:00",
+   "yeni": 1,
+   "son_basari": "2026-12-25T20:54:23+00:00",
    "sayi": 442
   },
   "Kariyer Kapısı": {
-   "durum": "eski",
-   "mesaj": "ConnectionError: HTTPSConnectionPool(host='kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /RSS (Caused by NameResolutionError(\"HTTPSConnection",
-   "son_basari": "2026-12-25T08:01:55+00:00",
-   "sayi": 116
+   "durum": "tamam",
+   "yeni": 3,
+   "son_basari": "2026-12-25T20:54:24+00:00",
+   "sayi": 119
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -20,9 +20,10 @@
    "sayi": 55
   },
   "Resmî Gazete İlanlar": {
-   "durum": "eski",
-   "mesaj": "ConnectionError: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Max retries exceeded with url: /ilanlar (Caused by NameResolutionError(\"HTTPSConn",
-   "son_basari": "2026-12-25T08:01:57+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-25T20:54:26+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   }
  },
@@ -1249,6 +1250,27 @@
    "checked_at": "2026-12-08T16:58:37+00:00",
    "puanlar": {},
    "akademik": true
+  },
+  {
+   "id": 402649022,
+   "institution": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+   "title": "DHMİ - STAJYER HAVA TRAFİK KONTROLÖRÜ VE ASİSTAN HAVA TRAFİK KONTROLÖRÜ ALIM İLANI (ARALIK 2026)",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-30",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e158058d-46df-47ab-9964-82895bb858f9",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e158058d-46df-47ab-9964-82895bb858f9",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - DHMİ - STAJYER HAVA TRAFİK KONTROLÖRÜ VE ASİSTAN HAVA TRAFİK KONTROLÖRÜ ALIM İLANI (ARALIK 2026) (Sözleşmeli Personel İlanları)",
+   "checked_at": "2026-12-25T20:54:24+00:00",
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 407966721,
@@ -3658,6 +3680,27 @@
    "employment_type": "Memur",
    "description": "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI - NÜKLEER DÜZENLEME KURUMU PERSONEL ALIMI GİRİŞ SINAVI İLANI (B Grubu Memur)",
    "checked_at": "2026-12-12T04:31:51+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
+   "id": 1243855815,
+   "institution": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+   "title": "ARFF MEMURU ALIM İLANI (2026)",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-30",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e2d24671-a4dc-414a-9e13-b3d048d1c770",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e2d24671-a4dc-414a-9e13-b3d048d1c770",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - ARFF MEMURU ALIM İLANI (2026) (Sözleşmeli Personel İlanları)",
+   "checked_at": "2026-12-25T20:54:24+00:00",
    "akademik": false,
    "puanlar": {}
   },
@@ -13266,6 +13309,27 @@
    "description": "Sakarya Üniversitesi Rektörlüğünden Üniversitemiz birimlerine, “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri, 2547 Sayılı Yükseköğretim Kanunu ile 657 Sayılı Devlet Memurları Kanununun 48. maddesi hükümleri uyarınca Öğretim Elemanı alınacaktır. Adaylar ilan edilen kadrolardan ancak birine başvuru yapabilir, aynı ilan dönemi içinde birden fazla kadroya başvurusu bulunduğu tespit edilen adayların tüm başvuruları geçersiz sayılacaktır. Başvurular şahsen veya posta ile yapılacak olup süresi içinde yapılmayan ya da eksik belgeli yapılan başvurular değerlendirmeye alınmayacaktır. Postadaki gecikmelerden Üniversitemiz sorumlu değildir. İstenilen belgelerde gerçeğe aykırı beyanda bulunduğu tespit edilenlerin sınavı geçersiz sayılacak ve atamaları yapılmayacaktır. Bunların atamaları yapılmış olsa dahi iptal edilecek ve hiçbir hak talep edemeyeceklerdir. Bu kişiler hakkında yasal işlem yapılacaktır. Üniversitemiz sınav takviminde zorunlu hallerde değişiklik yapma hakkını saklı tutar ve ilanın her aşamasını iptal edebilir. http://www.ilan.sakarya.edu.tr/ adresinden yapılan tüm duyurular tebligat mahiyetindedir. Kişilere ayrıca yazılı tebligat yapılmayacaktır. Aşağıda belirtilen durumda bulunan adaylar Araştırma Görevlisi ilanlarına başvuru yapamazlar. 1) 06/02/2013 tarihinde Resmî Gazete’de yayımlanan Lisansüstü Eğitim Yönetmeliğinde tanımlanan azami öğrenim süresini dolduran ancak 2016-2017 eğitim öğretim güz yarıyılından itibaren azami süreleri tekrar başlatılan öğrenciler. 2) Lisansüstü Eğitim Yönetmeliğinin yayımlandığı 20/04/2016 tarihinden itibaren 2017 güz dönemine kadar geçen sürede azami öğrenim sürelerinin dolması nedeniyle kadro ile ilişikleri kesilen araştırma görevlilerinden, 2016-2017 güz döneminde azami öğrenim süresi yeniden başlayan öğrenciler. Araştırma görevlisi kadrosuna atamalar 2547 sayılı Yükseköğretim Kanunun 50/d maddesi uyarınca yapılacaktır. Araştırma Görevlisi kadrolarına başvuracak adaylar için Lisansüstü Eğitim ve Öğretim Yönetmeliğinde belirtilen “Azami Öğrenim Sürelerini” doldurmamış olmak şartı aranır. A) GENEL ve ÖZEL ŞARTLAR 1- 657 Sayılı Kanunun 48. maddesinde belirtilen şartları taşımak. 2- ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav mua",
    "checked_at": "2026-11-19T09:19:06+00:00",
    "akademik": true,
+   "puanlar": {}
+  },
+  {
+   "id": 4294276010,
+   "institution": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+   "title": "İLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI",
+   "city": "Tekirdağ",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2027-02-01",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=222e49ae-d762-4b37-85ee-3c06c9487059",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=222e49ae-d762-4b37-85ee-3c06c9487059",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Memur",
+   "description": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI - İLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI (B Grubu Memur)",
+   "checked_at": "2026-12-25T20:54:24+00:00",
+   "akademik": false,
    "puanlar": {}
   },
   {

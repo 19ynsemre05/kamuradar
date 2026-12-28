@@ -1,28 +1,28 @@
 {
- "guncelleme": "2026-12-27T01:58:19+00:00",
- "son_kontrol": "2026-12-27T23:55:29+00:00",
+ "guncelleme": "2026-12-28T05:44:06+00:00",
+ "son_kontrol": "2026-12-28T05:44:06+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-27T23:55:23+00:00",
-   "sayi": 431
+   "son_basari": "2026-12-28T05:44:02+00:00",
+   "sayi": 425
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-27T23:55:24+00:00",
-   "sayi": 119
+   "yeni": 1,
+   "son_basari": "2026-12-28T05:44:03+00:00",
+   "sayi": 120
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
    "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "sayi": 51
+   "sayi": 47
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-27T23:55:28+00:00",
+   "son_basari": "2026-12-28T05:44:05+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 7
   }
@@ -5499,30 +5499,6 @@
    ]
   },
   {
-   "id": 2019045166,
-   "institution": "ÇANKIRI KARATEKİN ÜNİVERSİTESİ",
-   "title": "ÇANKIRI KARATEKİN ÜNİVERSİTESİ 24 ÖĞRETİM ÜYESİ ALACAK ( 13 Kasım - 27 Kasım)",
-   "city": "Çankırı",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-27",
-   "application_start": "2026-11-13",
-   "link": "https://kamuilan.sbb.gov.tr/#1f23b61188",
-   "source_url": "https://kamuilan.sbb.gov.tr/",
-   "source_name": "Kamu İlan (SBB)",
-   "employment_type": "Diğer",
-   "description": "ÇANKIRI KARATEKİN ÜNİVERSİTESİ 24 ÖĞRETİM ÜYESİ ALACAK ( 13 Kasım - 27 Kasım)",
-   "checked_at": "2026-11-19T09:21:05+00:00",
-   "kontrol_gerekli": true,
-   "akademik": true,
-   "orijinal_link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2Pov%2bypZVJ7Ow5Bs7fxlkyQu4o2ICz2vqGDg53dXktWhirEYFRcvlyEmI6ZOHG7Dt9RU13OqMrHQPnI5YWH7qEWaIMd6fSqt4ZJ76uShLH2UQnODILtyN8HxbOUZup1g",
-   "belge_deneme": 2,
-   "puanlar": {}
-  },
-  {
    "id": 2021302083,
    "institution": "DOĞANYOL BELEDİYE BAŞKANLIĞI",
    "title": "Doğanyol Belediye Başkanlığı Sözleşmeli Personel Alım İlanı",
@@ -5822,27 +5798,6 @@
    "employment_type": "Sözleşmeli personel",
    "description": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - 20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026) (Sözleşmeli Personel İlanları)",
    "checked_at": "2026-12-14T14:02:28+00:00",
-   "akademik": false,
-   "puanlar": {}
-  },
-  {
-   "id": 2117139872,
-   "institution": "İÇİŞLERİ BAKANLIĞI SAHİL GÜVENLİK KOMUTANLIĞI PERSONEL BAŞKANLIĞI",
-   "title": "10 Devlet Memuru İstihdam Edilecek",
-   "city": "ANKARA",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "P93",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-27",
-   "application_start": "2026-11-16",
-   "link": "https://www.ilan.gov.tr/ilan/2286929/kamu-akademik-personel-askeri-personel-alimlari-10-devlet-memuru-istihdam-edilecek",
-   "source_url": "https://www.ilan.gov.tr/ilan/2286929/kamu-akademik-personel-askeri-personel-alimlari-10-devlet-memuru-istihdam-edilecek",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Sözleşmeli personel",
-   "description": "table { border:1px solid #B96F00; margin-top:10px; margin-bottom:10px; background-color:white; } td { border:1px solid #B96F00; font-size: 12pt; padding:1 3 1 5; } SAHİL GÜVENLİK KOMUTANLIĞI 2026 YILI AÇIKTAN DEVLET MEMURU TEMİN İLANI Sahil Güvenlik Komutanlığına; bilgilendirme kılavuzunda belirtilen kadrolar için “657 Sayılı Devlet Memurları Kanunu” hükümleri doğrultusunda, S.G.K.lığı karargahı ve bağlısı birliklerde istihdam edilmek üzere (10) açıktan devlet memuru temin edilecektir. Başvurular, 16-27 Kasım 2026 tarihleri arasında https://www.turkiye.gov.tr/sahil-guvenlik-komutanligi-is-basvurusu internet adresi üzerinden e-Devlet kapısı vasıtasıyla yapılacaktır. Başvuru ile ilgili detayların yer aldığı bilgilendirme kılavuzuna, www.sg.gov.tr internet adresinden ulaşılabilecektir. BAŞVURU KOŞULLARI 1. 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen genel şartlara sahip olmak. 2. Sahil Güvenlik Komutanlığı 2026 Yılı Devlet Memuru Temini Bilgilendirme Kılavuzu’nda ilan edilen unvanlar için mezun olunan okul itibarıyla öğrenim şartını taşımak ve bu öğrenimle ilgili olarak 2026 yılı KPSS’ye girmiş olmak. 3. Başvuruda bulunulacak kadrolardan; a) Mali İşler Uzmanı(Merkez/Taşra Teşkilatı), Psikolog(Merkez/Taşra Teşkilatı), Yabancı Dil Öğretmeni (İngilizce)(Merkez Teşkilatı), Tedarik Uzmanı(Merkez Teşkilatı) unvanlarına yapılacak başvurularda 2026 yılı KPSS sınavına ait KPSSP03 puan türünden, b) Video Montaj Teknikeri (Merkez Teşkilatı), Muhasebeci (Merkez Teşkilatı) unvanlarına yapılacak başvurularda 2026 yılı KPSS sınavına ait KPSSP93 puan türünden kılavuzda belirtilen asgari puanı almış olmak. 4. Müracaatların son günü itibariyle 18 yaşını tamamlamış (27 Kasım 2008 ve daha önce doğanlar başvurabilir.) 01 Ocak 2026 tarihi itibariyle 36 yaşından gün almamış olmak (01 Ocak 1991 ve daha sonra doğanlar başvurabilir). 5. Herhangi bir kamu kurum ve kuruluşunda 657 sayılı Devlet Memurları Kanunu’na tabi görevlerde çalışmamış olmak, çalışmış ise 657 sayılı Devlet Memurları Kanunun 97. maddesinde belirtilen süreleri doldurmuş olmak ve sözleşmeli subay, sözleşmeli astsubay, uzman erbaş veya sözleşmeli er olarak sözleşmesi idare tarafından tek taraflı feshedilmiş veya halen çalışıyor olmamak. 6. Askerlik durumu itibariyle; askerlikle ilişiği bulunmamak, askerlik çağına gelmemiş bulunmak, askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış, ertelenmiş, yedek sınıfa geçirilmiş olmak veya yapmış sayılacak şekilde muaf olmak. 7. Bilgilendirme k",
-   "checked_at": "2026-11-19T09:17:52+00:00",
    "akademik": false,
    "puanlar": {}
   },
@@ -7205,27 +7160,6 @@
    "akademik": true
   },
   {
-   "id": 2535304754,
-   "institution": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Bursa Teknik Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "city": "BURSA",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "P3",
-   "min_kpss": 70.0,
-   "quota": null,
-   "deadline": "2026-11-27",
-   "application_start": "2026-11-13",
-   "link": "https://www.ilan.gov.tr/ilan/2289994/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2289994/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Sözleşmeli personel",
-   "description": "Bursa Teknik Üniversitesi Rektörlüğünden: 4/B SÖZLEŞMELİ PERSONEL ALIM İLANI 657 sayılı Devlet Memurları Kanunu’nun 4 üncü maddesinin (B) fıkrası kapsamında sözleşmeli personel olarak istihdam edilmek üzere “Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar” ın ek 2 nci maddesinin (b) fıkrası uyarınca, genel ve özel şartları taşıyanlar arasından 2026 KPSS (B) grubu puan sıralaması esas alınmak suretiyle 1 (bir) adet sözleşmeli psikolog alınacaktır. BAŞVURU TAKVİMİ Başvuru başlangıç tarihi 13.11.2026 Son başvuru tarihi 27.11.2026 Başvuru sonuçlarını açıklama tarihi 04.12.2026 Sonuçların ilan edileceği internet sitesi www.btu.edu.tr İLAN EDİLEN POZİSYONLARA AİT BİLGİLER İLAN POZİSYON ADET MEZUNİYET CİNSİYET ÖZEL ŞARTLAR 2026/2-1 Psikolog 1 Lisans Erkek - Psikoloji lisans programından mezun olmak, - Belgelendirmek şartıyla Sağlık Bakanlığı tarafından klinik psikolog olarak tescilli olmak, - 2026 yılı KPSS(P3)’ten en az 70 puan almış olmak, - Son başvuru tarihi itibariyle 35 yaşından gün almamış olmak, - Askerliğini yapmış olmak veya askerlikten muaf olmak, - Yükseköğretim kurumlarının örgün eğitim programlarında aktif veya pasif öğrenci kaydı bulunan adaylar başvuru yapamaz (Açık öğretim ve uzaktan öğretim programlarında aktif veya pasif öğrenci kaydı bulunanlar başvuru yapabilir) - Görevini yerine getirmesine engel teşkil edecek herhangi bir sağlık engeli ile akıl hastalığı bulunmamak. BAŞVURACAK ADAYLARDA ARANACAK ŞARTLAR: İlan edilen pozisyona başvuracak adaylarda aşağıda belirtilen genel şartlar ile yukarıda belirtilen özel şartlar aranacaktır. 1. 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen; - Türk Vatandaşı olmak, - Kamu haklarından mahrum bulunmamak, - Türk Ceza Kanunu’nun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak, 2. 18 yaşını doldurmuş olmak (Bir meslek veya sanat okulunu bitirenler en az 15 yaşını doldurmuş olmak ve Türk Medeni Kanununun 12 nci maddesine göre kazai rüşt kararı almak şartıyla Devlet memurluklarına atanabilirler) 3. 2026 yılı KPSS (B) grubu sınavına g",
-   "checked_at": "2026-11-19T09:17:58+00:00",
-   "akademik": false,
-   "puanlar": {}
-  },
-  {
    "id": 2537671126,
    "institution": "BİRUNİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Biruni Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
@@ -7422,6 +7356,27 @@
    "akademik": true
   },
   {
+   "id": 2595495607,
+   "institution": "VAKIFLAR GENEL MÜDÜRLÜĞÜ",
+   "title": "MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-28",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5cbb239f-7191-4526-b991-bb7c2d98dd19",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5cbb239f-7191-4526-b991-bb7c2d98dd19",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Memur",
+   "description": "VAKIFLAR GENEL MÜDÜRLÜĞÜ - MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI (A Grubu Memur (Kariyer Meslek))",
+   "checked_at": "2026-12-28T05:44:03+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
    "id": 2600960678,
    "institution": "SARIİDRİS BELEDİYE BAŞKANLIĞI",
    "title": "Düzeltme İlanı (Sarıidris Belediye Başkanlığı)",
@@ -7515,30 +7470,6 @@
    "egitimler": [
     "Lisans"
    ]
-  },
-  {
-   "id": 2603445654,
-   "institution": "BURSA TEKNİK ÜNİVERSİTESİ",
-   "title": "BURSA TEKNİK ÜNİVERSİTESİ 1 SÖZLEŞMELİ PSİKOLOG ALACAK 13 Kasım - 27 Kasım",
-   "city": "Bursa",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": 1,
-   "deadline": "2026-11-27",
-   "application_start": "2026-11-13",
-   "link": "https://kamuilan.sbb.gov.tr/#f6bca7dc53",
-   "source_url": "https://kamuilan.sbb.gov.tr/",
-   "source_name": "Kamu İlan (SBB)",
-   "employment_type": "Sözleşmeli personel",
-   "description": "BURSA TEKNİK ÜNİVERSİTESİ 1 SÖZLEŞMELİ PSİKOLOG ALACAK 13 Kasım - 27 Kasım",
-   "checked_at": "2026-11-19T09:20:27+00:00",
-   "kontrol_gerekli": true,
-   "akademik": false,
-   "orijinal_link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=05k0cSeRANXzLwJTURP%2ft7BctCZuZL0FxeGLNqFVeSEwipsdAYcctcZ7BSc9XGgc3hquXvMwZMcXIytXOUatmAPUljABgVHSdyFFq2AKqaKgSxPsHjgwQfhfVYnmUmC9",
-   "belge_deneme": 2,
-   "puanlar": {}
   },
   {
    "id": 2609673757,
@@ -8705,27 +8636,6 @@
    "iptal": true
   },
   {
-   "id": 2941603685,
-   "institution": "BİRUNİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Biruni Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "city": "İSTANBUL",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-27",
-   "application_start": "2026-11-13",
-   "link": "https://www.ilan.gov.tr/ilan/2289986/kamu-akademik-personel-akademik-personel-alimlari-biruni-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2289986/kamu-akademik-personel-akademik-personel-alimlari-biruni-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Diğer",
-   "description": "Biruni Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 sayılı Yükseköğretim Kanunu'nun ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri uyarınca ''Öğretim Üyesi'' alınacaktır. Başvurular, belirtilen süreler içerisinde, Üniversitemiz İnsan Kaynakları Direktörlüğü'ne şahsen/posta yolu ile yapılabilir. Postadaki gecikmeler, eksik belge ile yapılan veya süresi içinde yapılmayan başvurular dikkate alınmayacaktır. İlan Başlama Tarihi : 13.11.2026 İlan Bitiş Tarihi : 27.11.2026 FAKÜLTE BÖLÜM / PROGRAM ANABİLİM DALI / BİLİM DALI UZMANLIK ALANI / ARANILAN ŞARTLAR KADRO ÜNVANI KADRO SAYISI DİŞ HEKİMLİĞİ FAKÜLTESİ Klinik Bilimler Periodontoloji Periodontoloji alanında doktorasını yapmış olmak veya uzmanlık eğitimini tamamlamış olmak. Doktor Öğretim Üyesi 2 DİŞ HEKİMLİĞİ FAKÜLTESİ (İNGİLİZCE) Klinik Bilimler Diş Hastalıkları ve Tedavisi Diş Hastalıkları ve Tedavisi alanında doktorasını yapmış olmak veya uzmanlık eğitimini tamamlamış olmak. Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarının birinde 85 ve üzeri puana sahip olmak. Doktor Öğretim Üyesi 1 DİŞ HEKİMLİĞİ FAKÜLTESİ (İNGİLİZCE) Klinik Bilimler Protetik Diş Tedavisi Protetik Diş Tedavisi alanında doktorasını yapmış olmak veya uzmanlık eğitimini tamamlamış olmak. Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarının birinde 85 ve üzeri puana sahip olmak. Doktor Öğretim Üyesi 1 ECZACILIK FAKÜLTESİ Eczacılık Meslek Bilimleri Farmakognozi Eczacılık Fakültesi mezunu olmak ve Farmakognozi alanında doktorasını yapmış olmak. Doktor Öğretim Üyesi 2 ECZACILIK FAKÜLTESİ (İNGİLİZCE) Eczacılık Meslek Bilimleri Farmakognozi Eczacılık Fakültesi mezunu olmak ve Farmakognozi alanında doktorasını yapmış olmak. Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarının birinden 85 ve üzeri puana sahip olmak. Doktor Öğretim Üyesi 1 ECZACILIK FAKÜLTESİ (İNGİLİZCE) Eczacılık Meslek Bilimleri Farmakognozi Farmakognozi alanında doçent unvanına sahip olmak. Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarının birinden 85 ve üzeri puana sahip olmak. Doçent 1 ECZACILIK FAKÜLTESİ (İNGİLİZCE) Eczacılık Meslek Bilimleri Farmakoloji Eczacılık Fak",
-   "checked_at": "2026-11-19T09:18:05+00:00",
-   "akademik": true,
-   "puanlar": {}
-  },
-  {
    "id": 2948590952,
    "institution": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ (ETÜ) REKTÖRLÜĞÜ",
    "title": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
@@ -8745,27 +8655,6 @@
    "checked_at": "2026-12-03T22:13:05+00:00",
    "puanlar": {},
    "akademik": true
-  },
-  {
-   "id": 2949452909,
-   "institution": "ÇANKIRI KARATEKİN ÜNİVERSİTESİ",
-   "title": "Çankırı Karatekin Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "city": "ÇANKIRI",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-27",
-   "application_start": "2026-11-13",
-   "link": "https://www.ilan.gov.tr/ilan/2289989/kamu-akademik-personel-akademik-personel-alimlari-cankiri-karatekin-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2289989/kamu-akademik-personel-akademik-personel-alimlari-cankiri-karatekin-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Memur",
-   "description": "Çankırı Karatekin Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri gereğince ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği’nin ilgili maddeleri uyarınca aşağıda unvanı, nitelikleri ve sayıları belirtilen kadrolara öğretim üyeleri alınacaktır. Öğretim Üyesi kadrosuna başvuracak adayların “Çankırı Karatekin Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesinde öngörülen şartları sağlamış olmaları gerekir. Başvuru Tarihleri : 13/11/2026 - 27/11/2026 BİRİMİ BÖLÜMÜ ANABİLİM DALI/ PROGRAMI UNVANI DERECE ADET AÇIKLAMA İNSAN VE TOPLUM BİLİMLERİ FAKÜLTESİ DOĞU DİLLERİ VE EDEBİYATLARI ARAP DİLİ VE EDEBİYATI DR.ÖĞR.ÜYESİ 3 1 Doktorasını Arap Dili ve Edebiyatı alanında almış olmak. Belagat, yorumbilim ve çeviribilim konularında akademik çalışmaları olmak. İNSAN VE TOPLUM BİLİMLERİ FAKÜLTESİ DOĞU DİLLERİ VE EDEBİYATLARI ARAP DİLİ VE EDEBİYATI DR.ÖĞR.ÜYESİ 3 1 Doktorasını Arap Dili ve Edebiyatı alanında almış olmak. Klasik Arap şiiri, karşılaştırmalı edebiyat, edebiyat kuramları ve çeviribilim konularında akademik çalışmaları olmak. İNSAN VE TOPLUM BİLİMLERİ FAKÜLTESİ EĞİTİM BİLİMLERİ EĞİTİM PROGRAMLARI VE ÖĞRETİMİ DR.ÖĞR.ÜYESİ 3 1 Doktorasını Eğitim Psikolojisi alanında almış olmak. Kapsayıcı eğitim, öz-yeterlik, uyarlamalı öğretim, eğitimde yapay zekâ ve dijital okuryazarlık konularında akademik çalışmaları olmak. İNSAN VE TOPLUM BİLİMLERİ FAKÜLTESİ BİLGİ VE BELGE YÖNETİMİ BİLGİ YÖNETİMİ VE TEKNOLOJİSİ DR.ÖĞR.ÜYESİ 3 1 Doktorasını Bilgi ve Belge Yönetimi alanında almış olmak. Araştırma verisi yönetimi, veri hizmetleri, veri kütüphaneciliği, veri okuryazarlığı, bilgi hizmetleri iş süreçlerinin analizi ve modellenmesi konularında akademik çalışmaları olmak. İNSAN VE TOPLUM BİLİMLERİ FAKÜLTESİ BİLGİ VE BELGE YÖNETİMİ ARŞİVCİLİK DR.ÖĞR.ÜYESİ 3 1 Doktorasını Bilgi ve Belge Yönetimi alanında almış olmak. Sürdürülebilirlik ve bilgi merkezleri, bilgi üretimi ve etik, çocukların bilgiye erişim hakkı ve ifade özgürlüğü, yerel yönetimler ve kütüphane hizmetleri konularında akademik çalışmaları olmak. İNSAN VE TOPLUM BİLİMLERİ FAKÜLTESİ TARİH ESKİÇAĞ TARİHİ DR.ÖĞR.ÜYESİ 3 1 Doktorasını Eskiçağ Tarihi alanında almış olmak. Erken ve klasik roma askerî, iktisadî tarihi ve tarih araştırmalarında dijital beşerî bilimler konularında akademik çalışmaları olmak. FEN FAKÜLTESİ BİYOLOJİ HİDROBİYOLOJİ DR.ÖĞR.ÜYESİ 3 1 Doktorasını Biyoloji alanında almış olmak. İklim değişimi, okyanus asitleşmesi, u",
-   "checked_at": "2026-11-19T09:18:03+00:00",
-   "akademik": true,
-   "puanlar": {}
   },
   {
    "id": 2949886467,
@@ -8997,30 +8886,6 @@
    "description": "EGE ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI ) (Merkezi Yerleştirme (ÖSYM))",
    "checked_at": "2026-12-18T16:50:18+00:00",
    "akademik": false,
-   "puanlar": {}
-  },
-  {
-   "id": 2986274911,
-   "institution": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ",
-   "title": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK ( 13 Kasım - 27 Kasım)",
-   "city": "",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-27",
-   "application_start": "2026-11-13",
-   "link": "https://kamuilan.sbb.gov.tr/#0f95af05a6",
-   "source_url": "https://kamuilan.sbb.gov.tr/",
-   "source_name": "Kamu İlan (SBB)",
-   "employment_type": "Diğer",
-   "description": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK ( 13 Kasım - 27 Kasım)",
-   "checked_at": "2026-11-19T09:21:06+00:00",
-   "kontrol_gerekli": true,
-   "akademik": true,
-   "orijinal_link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1vAczNv2Xkkb2aUVDQg9ERUqeChNiwmquXtZx%2fQyRjjIoDbMx7S7peOZE%2fAvFAm8b527Z%2bJe2dvANSGWjjin0o1X%2fNH5uYGWcxMsbKWMH8GSmhZvBNev6x3RP84YE16U",
-   "belge_deneme": 2,
    "puanlar": {}
   },
   {
@@ -9498,27 +9363,6 @@
    "checked_at": "2026-12-21T13:20:53+00:00",
    "puanlar": {},
    "akademik": true
-  },
-  {
-   "id": 3126046601,
-   "institution": "BİRUNİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Biruni Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "city": "İSTANBUL",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-27",
-   "application_start": "2026-11-13",
-   "link": "https://www.ilan.gov.tr/ilan/2289988/kamu-akademik-personel-akademik-personel-alimlari-biruni-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2289988/kamu-akademik-personel-akademik-personel-alimlari-biruni-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Diğer",
-   "description": "Biruni Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemize 2547 Sayılı Yükseköğretim Kanunu'nun Ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul Ve Esaslar hakkında Yönetmelik'in İlgili Maddeleri Uyarınca \"Öğretim Elemanı\" Alınacaktır. Başvurular, belirtilen süreler içerisinde, Üniversitemiz İnsan Kaynakları Direktörlüğü'ne şahsen/posta yolu ile yapılabilir. Postadaki gecikmeler, eksik belge ile yapılan veya süresi içinde yapılmayan başvurular dikkate alınmayacaktır. Duyuru Başlama Tarihi : 13.11.2026 Son Başvuru Tarihi : 27.11.2026 Ön Değerlendirme Tarihi : 30.11.2026 Sınav Giriş Tarihi : 02.12.2026 Sonuç Açıklama Tarihi : 04.12.2026 Sonuçların Açıklanacağı İnternet Adresi : www.biruni.edu.tr FAKÜLTE BÖLÜM / PROGRAM ANABİLİM DALI / BİLİMDALI UZMANLIK ALANI / ARANILAN ŞARTLAR KADRO ÜNVANI KADRO SAYISI ALES PUANI YABANCI DİL PUANI ECZACILIK FAKÜLTESİ (İNGİLİZCE) Temel Eczacılık Bilimleri Biyokimya Eczacılık Fakültesi mezunu olmak ve Biyokimya alanında tezli yüksek lisans veya doktora yapıyor olmak. Araştırma Görevlisi 1 SAY-70 85 ECZACILIK FAKÜLTESİ (İNGİLİZCE) Temel Eczacılık Bilimleri Farmasötik Mikrobiyoloji Eczacılık Fakültesi mezunu olmak ve Farmasötik Mikrobiyoloji alanında tezli yüksek lisans veya doktora yapıyor olmak. Araştırma Görevlisi 1 SAY-70 85 EĞİTİM FAKÜLTESİ Temel Eğitim Okul Öncesi Öğretmenliği Okul Öncesi Öğretmenliği alanında lisans mezunu olmak. Araştırma Görevlisi 1 SÖZ-70 85 EĞİTİM FAKÜLTESİ Eğitim Bilimleri Rehberlik ve Psikolojik Danışmanlık Rehberlik ve Psikolojik Danışmanlık alanında lisans mezunu olmak. Araştırma Görevlisi 1 EA-70 85 MESLEKYÜKSEKOKULU Acil Durum ve Afet Yönetimi Afet Eğitimi ve Yönetimi alanında tezli yüksek lisans mezunu olmak. Öğretim Görevlisi 1 SAY-70 _ MESLEKYÜKSEKOKULU Fizyoterapi Fizyoterapi ve Rehabilitasyon alanında tezli yüksek lisans mezunu olmak. Öğretim Görevlisi 1 SAY-70 _ MESLEKYÜKSEKOKULU Optisyenlik Optik ve Fotonik Mühendisliği veya Sağlık Yönetimi alanlarından birinde tezli yüksek lisans mezunu olmak. Öğretim Görevlisi 1 SAY-70 _ MÜHENDİSLİK VE DOĞA BİLİMLERİ FAKÜLTESİ Yazılım Mühendisliği Yazılım Mühendisliği veya Bilgisayar Mühendisliği alanlarından birinde lisans mezunu olmak. Araştırma Görevlisi 1 SAY-70 85 SAĞLIK BİLİMLERİ FAKÜLTESİ Dil ve Konuşma Terapisi (İngilizce) Dil ve Konuşma Terapisi alanında lisans mezunu olmak. Araştırma Görevlisi 1 SAY-70 85 SAĞLIK BİLİMLERİ FAKÜLTESİ Fizyot",
-   "checked_at": "2026-11-19T09:18:04+00:00",
-   "akademik": true,
-   "puanlar": {}
   },
   {
    "id": 3128421030,
@@ -12301,27 +12145,6 @@
    "akademik": false
   },
   {
-   "id": 4125586643,
-   "institution": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Boğaziçi Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
-   "city": "İSTANBUL",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-27",
-   "application_start": "2026-11-25",
-   "link": "https://www.ilan.gov.tr/ilan/2272784/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2272784/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Memur",
-   "description": "Boğaziçi Üniversitesi Rektörlüğünden ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemize 2547 sayılı Yükseköğretim Kanunu, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen genel şartlar, 10/07/2018 tarih ve 30474 sayılı Resmi Gazete’de yayımlanan Genel Kadro ve Usulü Hakkında 2 Sayılı Cumhurbaşkanlığı Kararnamesi, 09/11/2018 tarih ve 30590 sayılı Resmi Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik”in ilgili maddeleri uyarınca “Öğretim Görevlisi” alınacaktır. ÖĞRETİM GÖREVLİSİ SÜREÇ TAKVİMİ Duyuru Başlama Tarihi : 30.10.2026 Son Başvuru Tarihi : 25.11.2026 Ön Değerlendirme Tarihi : 27.11.2026 Sözlü Sınav Giriş Tarihi : 01.12.2026 Yazılı Sınav Giriş Tarihi : 03.12.2026 (01.12.2026 tarihinde yapılacak sözlü sınavdan en az 60 puan ve üzeri alan adaylar katılabilecektir.) Sonuç Duyuru Tarihi : 10.12.2026 Başvuru Tipi : Şahsen / Posta Sonuçların Açıklanacağı Web Adresi : www.bogazici.edu.tr BAŞVURULAR; Yabancı Diller Yüksekokulu Müdürlüğü’ne yapılacaktır. Başvuru için Gerekli Belgeler: 1. İlana başvuru dilekçesi, 2. Kimlik kartı fotokopisi, 3. Eksiksiz doldurulmuş fotoğraflı ''Akademik Görev için Müracaat Formu'' (Başvuru biriminden alınabilir.), 4. Lisans ve Lisansüstü diploma fotokopileri, 5. Resmi transkript (Lisans), 6. ALES sonuç belgesi fotokopisi (Sonuçların açıklanma tarihinden itibaren 5 yıl geçerlidir.), 7. Yabancı dil sınavı sonuç belgesi fotokopisi (YDS veya eşdeğerliliği kabul edilen bir sınavdan alınan muadili puanı gösteren belge), 8. Erkek adaylar için askerlikle ilgili terhis, tecilli veya muaf olduğunu belirten belge, 9. İş tecrübesi belgesi. Başvuru için ''Akademik Görev için Müracaat Formu'' https://bogazici.edu.tr/tr/pages/formlar/343 adresinden indirilip eksiksiz olarak doldurularak ilgili birimlere şahsen veya posta ile yapılmalıdır. Süresi içinde yapılmayan ve eksik belgeli başvurular dikkate alınmayacak olup, posta ile yapılan başvuruların son başvuru tarihi mesai bitimine kadar ilgili birimlere ulaşmış olması gerekmektedir. Postalardaki gecikmeler dikkate alınmayacaktır. BİRİM BÖLÜM ABD KADRO ÜNVANI KADRO SAYISI KADRO DERECESİ ALES YDS / EŞDEĞERİ ÖZEL ŞARTLAR Yabancı Diller Yüksekokulu Yabancı Diller Yabancı Diller Öğretim Görevlisi (Ders Vermekle Görevli) 1 5 70 93 Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim ve Tercümanlık programlarından birinden lisans derecesi al",
-   "checked_at": "2026-11-19T09:19:42+00:00",
-   "akademik": true,
-   "puanlar": {}
-  },
-  {
    "id": 4125887865,
    "institution": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
    "title": "TPAO Genel Müdürlüğünden 118 Personel Alımı Hakkında Duyuru",
@@ -12579,30 +12402,6 @@
     "P93": 60.0
    },
    "akademik": false
-  },
-  {
-   "id": 4178218567,
-   "institution": "SAHİL GÜVENLİK KOMUTANLIĞI",
-   "title": "SAHİL GÜVENLİK KOMUTANLIĞI 10 MEMUR ALACAK 16 Kasım - 27 Kasım",
-   "city": "",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": 10,
-   "deadline": "2026-11-27",
-   "application_start": "2026-11-16",
-   "link": "https://kamuilan.sbb.gov.tr/#1abceaf919",
-   "source_url": "https://kamuilan.sbb.gov.tr/",
-   "source_name": "Kamu İlan (SBB)",
-   "employment_type": "Memur",
-   "description": "SAHİL GÜVENLİK KOMUTANLIĞI 10 MEMUR ALACAK 16 Kasım - 27 Kasım",
-   "checked_at": "2026-11-19T09:20:28+00:00",
-   "kontrol_gerekli": true,
-   "akademik": false,
-   "orijinal_link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Y2GqRS5elRZtOelf5y5K3DlLXxVnH6AgKKz6jh2U9MAiNOid5iqacIyVhBaAuzx8YFwfCKhig%2b%2bjEGtFH4LdHYTry7Log39YGwXrhXOBSa8oh5zm4T%2bdoJcfBXGDWspC",
-   "belge_deneme": 2,
-   "puanlar": {}
   },
   {
    "id": 4184738143,

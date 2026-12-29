@@ -1,17 +1,17 @@
 {
- "guncelleme": "2026-12-28T14:54:18+00:00",
- "son_kontrol": "2026-12-28T14:54:18+00:00",
+ "guncelleme": "2026-12-29T00:06:04+00:00",
+ "son_kontrol": "2026-12-29T00:06:04+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 27,
-   "son_basari": "2026-12-28T14:54:14+00:00",
-   "sayi": 451
+   "yeni": 1,
+   "son_basari": "2026-12-29T00:05:58+00:00",
+   "sayi": 450
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 4,
-   "son_basari": "2026-12-28T14:54:15+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-29T00:06:00+00:00",
    "sayi": 124
   },
   "Kamu İlan (SBB)": {
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-28T14:54:18+00:00",
+   "son_basari": "2026-12-29T00:06:04+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 7
   }
@@ -3928,27 +3928,6 @@
    "checked_at": "2026-12-28T14:53:31+00:00",
    "puanlar": {},
    "akademik": true
-  },
-  {
-   "id": 1268490096,
-   "institution": "FENERBAHÇE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Fenerbahçe Üniversitesi Öğretim Elemanı Alım İlanı",
-   "city": "İSTANBUL",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-28",
-   "application_start": "2026-11-14",
-   "link": "https://www.ilan.gov.tr/ilan/2293761/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-ogretim-elemani-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2293761/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-ogretim-elemani-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Diğer",
-   "description": "Fenerbahçe Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen akademik birimlerine, 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmeliğin ilgili maddelerine göre öğretim elemanları alınacaktır. 09.11.2018 tarih ve 30590 sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren “Öğretim Üyesi Dışındaki Öğretim Elemanları Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” kapsamındaki koşulların ve ilanda belirtilen özel şartların sağlanması gerekmektedir. İngilizce programlara başvuru yapacak adayların, Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik ile belirlenen yabancı dil (İngilizce) yeterliliğini sağlamaları gerekmektedir. Öğretim Elemanı Kadrosu Başvuru Belgeleri: 1. İlgili akademik birime hitaben yazılmış, başvurulan bölüm ve adayın iletişim bilgilerini içeren başvuru dilekçesi. 2. Başvuru sahibince imzalanmış kişisel verilerin işlenmesiyle ilgili aydınlatma metni ve açık rıza onayı. ( https://www.fbu.edu.tr/fbuhakkinda/254/Insan-kaynaklari ) 3. YÖK formatlı özgeçmiş. 4. Lisans ve lisansüstü diplomaların aslı ve barkodlu e-Devlet belgeleri. 5. Üniversiteden onaylı lisans transkripti. 6. Yurtdışından alınan diplomalar için denklik belgesi. 7. Lisansüstü eğitimi devam edenler için öğrenci belgesi. 8. ALES Sonuç Belgesi (En az 70 puan almış olmak, belgenin kontrol kodlu ve barkodlu olması). 9. YDS veya YÖK tarafından eş değerliği olan yabancı dil belgesi (Belgenin kontrol kodlu ve barkodlu olması). 10. Kimlik kartı fotokopisi. 11. Bir adet vesikalık fotoğraf. 12. Erkek adaylar için Askerlik Durum Belgesi (e-Devlet üzerinden alınabilir). 13. Adli Sicil Belgesi (e-Devlet üzerinden alınabilir). Başvuru ve Değerlendirme Takvimi: İlan Başlama (İlk Başvuru) Tarihi : 14.11.2026 İlan Bitiş (Son Başvuru) Tarihi : 28.11.2026 Ön Değerlendirme Tarihi :30.11.2026 Giriş Sınavı Tarihi : 1.12.2026 Sonuç Açıklama Tarihi : 2.12.2026 Sonuçların açıklanacağı web adresi : www.fbu.edu.tr (Ön değerlendirme sonuçları ile kesin sonuçlar Üniversite web adresinde yayımlanacak olup tebligat niteliğinde olacaktır. Ayrıca tebligat yapılmayacaktır) İletişim Bilgileri : Tel: 0216 910 1907 Başvuru Yeri : akademikbasvuru@fbu.edu.tr (Başvuru koşullarını sağlaya",
-   "checked_at": "2026-11-19T09:17:35+00:00",
-   "akademik": true,
-   "puanlar": {}
   },
   {
    "id": 1272073856,

@@ -1,18 +1,18 @@
 {
- "guncelleme": "2026-12-30T17:29:32+00:00",
- "son_kontrol": "2026-12-30T17:29:32+00:00",
+ "guncelleme": "2026-12-30T22:55:27+00:00",
+ "son_kontrol": "2026-12-30T22:55:27+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 32,
-   "son_basari": "2026-12-30T17:29:27+00:00",
+   "yeni": 2,
+   "son_basari": "2026-12-30T22:55:22+00:00",
    "sayi": 560
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 6,
-   "son_basari": "2026-12-30T17:29:29+00:00",
-   "sayi": 136
+   "yeni": 3,
+   "son_basari": "2026-12-30T22:55:23+00:00",
+   "sayi": 139
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
@@ -21,10 +21,10 @@
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-30T17:29:31+00:00",
+   "yeni": 1,
+   "son_basari": "2026-12-30T22:55:26+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 7
+   "sayi": 8
   }
  },
  "ilanlar": [
@@ -3534,6 +3534,27 @@
    "checked_at": "2026-12-10T22:14:02+00:00",
    "puanlar": {},
    "akademik": true
+  },
+  {
+   "id": 963399144,
+   "institution": "DANIŞTAY BAŞKANLIĞI",
+   "title": "2027 YILI KADROLU PERSONEL ALIMI",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2027-01-04",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd9b65f-871c-4520-98c5-ee0d4c6b515f",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd9b65f-871c-4520-98c5-ee0d4c6b515f",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Memur",
+   "description": "DANIŞTAY BAŞKANLIĞI - 2027 YILI KADROLU PERSONEL ALIMI (B Grubu Memur)",
+   "checked_at": "2026-12-30T22:55:23+00:00",
+   "akademik": false,
+   "puanlar": {}
   },
   {
    "id": 967671559,
@@ -10821,6 +10842,27 @@
    "puanlar": {}
   },
   {
+   "id": 2897496328,
+   "institution": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA)",
+   "title": "TİKA UZMAN YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2027-01-04",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=c343b0ef-23fa-488f-955f-1c27b53bf6cd",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=c343b0ef-23fa-488f-955f-1c27b53bf6cd",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Memur",
+   "description": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA) - TİKA UZMAN YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU (A Grubu Memur (Kariyer Meslek))",
+   "checked_at": "2026-12-30T22:55:23+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
    "id": 2898652675,
    "institution": "HASAN KALYONCU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Hasan Kalyoncu Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
@@ -14409,6 +14451,27 @@
    "akademik": true
   },
   {
+   "id": 3868256378,
+   "institution": "TÜRK PATENT VE MARKA KURUMU",
+   "title": "SINAİ MÜLKİYET UZMAN YARDIMCISI KADROLARINA GİRİŞ SINAVI DUYURUSU-2026",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-31",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=394f4df5-96f1-4f93-98af-b68fbeb1f0cd",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=394f4df5-96f1-4f93-98af-b68fbeb1f0cd",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "Memur",
+   "description": "TÜRK PATENT VE MARKA KURUMU - TÜRK PATENT VE MARKA KURUMU - SINAİ MÜLKİYET UZMAN YARDIMCISI KADROLARINA GİRİŞ SINAVI DUYURUSU-2026 (A Grubu Memur (Kariyer Meslek))",
+   "checked_at": "2026-12-30T22:55:23+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
    "id": 3870009848,
    "institution": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Karamanoğlu Mehmetbey Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
@@ -14510,6 +14573,28 @@
    "employment_type": "Memur",
    "description": "Hazine ve Maliye Bakanlığı Hazine Kontrolörleri Kurulu Başkanlığından: STAJYER HAZİNE KONTROLÖRLÜĞÜ GİRİŞ SINAVI İLANI T.C. Hazine ve Maliye Bakanlığı Hazine Kontrolörleri Kurulu Başkanlığında istihdam edilmek üzere Genel İdare Hizmetleri sınıfında bulunan 8. derece “Stajyer Hazine Kontrolörü” kadrosuna en fazla 10 (on) Stajyer Hazine Kontrolörü’nün alımı amacıyla Giriş Sınavı yapılacaktır. SINAVA GİRİŞ ŞARTLARI Stajyer Hazine Kontrolörlüğü giriş sınavına başvuracak adayların; a) 657 sayılı Devlet Memurları Kanunu'nun 48’inci maddesinde yer alan genel şartları taşıması, b) En az dört yıllık lisans eğitimi veren Hukuk, İktisat, Siyasal Bilgiler, İşletme, İktisadi ve İdari Bilimler Fakültelerinden veya bunlara denkliği Yükseköğretim Kurulu (YÖK) tarafından kabul edilen yurt içi veya yurt dışındaki öğretim kurumlarından mezun olması, c) Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı (ÖSYM) tarafından 2025 ve 2026 yıllarında yapılan Kamu Personel Seçme Sınavlarının KPSSP17, KPSSP18, KPSSP22, KPSSP23, KPSSP28, KPSSP47 ve KPSSP48 puan türlerinin herhangi birinden 80 (seksen) ve üzerinde puan almış olması, d) Giriş sınavının yazılı aşamasının yapıldığı yılın Ocak ayının birinci günü itibarıyla (1 Ocak 2026) 35 (otuz beş) yaşını doldurmamış olması (01/01/1991 tarihinde veya bu tarihten sonra doğmuş olmak), e) Sağlık durumunun Türkiye'nin her yerinde görev yapmaya, her türlü iklim ve yolculuk şartlarında seyahat etmeye elverişli olması, gerekmektedir. BAŞVURU YERİ, TARİHİ VE GEREKLİ BELGELER Giriş Sınavı için başvurular, 23.11.2026 - 04.12.2026 tarihleri arasında e-Devlet (Hazine ve Maliye Bakanlığı/Kariyer Kapısı Kamu İşe Alım) veya Kariyer Kapısı ( https://kariyerkapisi.gov.tr ) Platformu üzerinden elektronik ortamda yapılacaktır. Belirtilen süre içerisinde elektronik ortamda yapılmayan başvurular dikkate alınmayacak, şahsen, kargo veya posta yoluyla yapılan başvurular kabul edilmeyecektir. Başvuruda bulunacak adayların, mezuniyet bilgileri ile Kamu Personel Seçme Sınavı (KPSS) sonuçları, YÖK veya ÖSYM sistemi üzerinden aktarılacak olup bilgilerinde hata/eksik olan ya da bilgileri gelmeyen adayların onaylı diploma örneği veya mezuniyet belgeleri ile KPSS sınav sonuç belgelerini “pdf” formatında sisteme yüklemeleri gerekmektedir. Yurt içindeki veya yurt dışındaki öğretim kurumlarından mezun olup, bu ilanda aranılan öğrenim durumuna ilişkin denkliği olan adayların, diploma veya mezuniyet belgesi yerine denklik gösterir belgelerini “pdf” ya da “jpeg” formatında \"Den",
    "checked_at": "2026-11-19T09:17:55+00:00",
+   "akademik": false,
+   "puanlar": {}
+  },
+  {
+   "id": 3896218932,
+   "institution": "Resmî Gazete İlanlar",
+   "title": "–– Teknoloji Geliştirme Bölgeleri ile Ar-Ge veya Tasarım Merkezlerinde Çalışan Personelin Gelir Vergisi Stopajı Teşvikine Konu Edilmek Üzere Söz Konusu Bölge ve Merkezler Dışında Geçirebilecekleri Süreler Hakkında Karar (Karar Sayısı: 12189)",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-7.pdf",
+   "source_url": "https://www.resmigazete.gov.tr/ilanlar",
+   "source_name": "Resmî Gazete İlanlar",
+   "employment_type": "Diğer",
+   "description": "–– Teknoloji Geliştirme Bölgeleri ile Ar-Ge veya Tasarım Merkezlerinde Çalışan Personelin Gelir Vergisi Stopajı Teşvikine Konu Edilmek Üzere Söz Konusu Bölge ve Merkezler Dışında Geçirebilecekleri Süreler Hakkında Karar (Karar Sayısı: 12189)",
+   "checked_at": "2026-12-30T22:55:26+00:00",
+   "kontrol_gerekli": true,
    "akademik": false,
    "puanlar": {}
   },

@@ -1,17 +1,17 @@
 {
- "guncelleme": "2026-12-29T21:56:50+00:00",
- "son_kontrol": "2026-12-29T21:56:50+00:00",
+ "guncelleme": "2026-12-30T02:35:36+00:00",
+ "son_kontrol": "2026-12-30T02:35:36+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-29T21:56:45+00:00",
-   "sayi": 474
+   "son_basari": "2026-12-30T02:35:30+00:00",
+   "sayi": 472
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-29T21:56:47+00:00",
+   "son_basari": "2026-12-30T02:35:32+00:00",
    "sayi": 126
   },
   "Kamu İlan (SBB)": {
@@ -22,7 +22,7 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-29T21:56:50+00:00",
+   "son_basari": "2026-12-30T02:35:35+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 7
   }
@@ -3072,27 +3072,6 @@
    "checked_at": "2026-11-23T08:04:48+00:00",
    "puanlar": {},
    "akademik": true
-  },
-  {
-   "id": 938306272,
-   "institution": "KOCAELİ BÜYÜKŞEHİR BELEDİYESİ İSU GENEL MÜDÜRLÜĞÜ",
-   "title": "Müfettiş Yardımcılığı Giriş Sınavı Duyurusu",
-   "city": "KOCAELİ",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": 70.0,
-   "quota": null,
-   "deadline": "2026-11-29",
-   "application_start": "2026-11-09",
-   "link": "https://www.ilan.gov.tr/ilan/2276025/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
-   "source_url": "https://www.ilan.gov.tr/ilan/2276025/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Memur",
-   "description": "table { border:1px solid #B96F00; margin-top:10px; margin-bottom:10px; background-color:white; } td { border:1px solid #B96F00; font-size: 12pt; padding:1 3 1 5; } Kocaeli Su Ve Kanalizasyon İdaresi Genel Müdürlüğü (İSU Genel Müdürlüğü) Müfettiş Yardımcılığı Giriş Sınavı İlanı Kocaeli İSU Genel Müdürlüğü Rehberlik ve Teftiş Kurulu Başkanlığı'ndan: MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI Kocaeli İSU Genel Müdürlüğü Rehberlik ve Teftiş Kurulu Başkanlığı bünyesinde istihdam edilmek üzere GİH sınıfından 6 ncı dereceli 6 (altı) Müfettiş Yardımcısı alınacaktır. Giriş sınavı yazılı ve sözlü olmak üzere iki aşamada yapılacaktır. Başvuru şartlarını taşıyan adaylar arasında, başvuruda esas alınan geçerli KPSS puanına göre en yüksek puandan başlanarak sıralama yapılacak ve ilk 120 aday yazılı sınava çağrılacaktır. 120 nci sıradaki adayla aynı puana sahip birden fazla aday bulunması halinde, bu adayların tamamı yazılı sınava çağrılacaktır. Başlıca başvuru şartları: 657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinde belirtilen genel şartları taşımak, Hukuk, İktisat, Siyasal Bilgiler, İşletme, İktisadi ve İdari Bilimler fakültelerinden ve bunlara denkliği yetkili makamlarca kabul edilen, en az dört yıllık eğitim veren yurt içi ve yurt dışındaki fakültelerin/yükseköğretim kurumlarının bölümlerinden mezun olmak, Kamu Görevlerine İlk Defa Atanacaklar İçin Yapılacak Sınavlar Hakkında Genel Yönetmelik uyarınca, ÖSYM tarafından 2025 veya 2026 yıllarında yapılan Kamu Personeli Seçme Sınavında KPSSP8, KPSSP9, KPSSP14, KPSSP15, KPSSP16, KPSSP17, KPSSP18, KPSSP22, KPSSP23, KPSSP28, KPSSP33, KPSSP36, KPSSP38, KPSSP46 veya KPSSP48 puan türlerinin birinden en az yetmiş (70) ve daha yüksek puana sahip olmak, Giriş sınavı ilan tarihi itibarıyla 35 yaşını doldurmamış olmak, Askerlik görevini yapmış ya da erteletmiş veya askerlikle ilgisi olmamak. Başvuru: Başvurular, Kocaeli İSU Genel Müdürlüğünün www.isu.gov.tr web adresinden erişilebilen https://basvuru.isu.gov.tr adresindeki Personel Başvuru Sistemi üzerinden, e-Devlet Kapısı aracılığıyla kimlik doğrulaması yapılarak 09.11.2026 tarihinde saat 08.30 itibarıyla başlayacak, 29.11.2026 tarihinde saat 23.59 itibarıyla sona erecektir. Yazılı Sınav: 14.12.2026 saat 14.00’da Kocaeli Büyükşehir Belediyesi Necip Fazıl Kısakürek Akademi Lisesi Ömerağa Mahallesi, Latif Bey Sokak, No: 8 İzmit / KOCAELİ adresinde yapılacaktır. Sözlü Sınav: Yazılı sınavı kazanan adayların listesi ile sözlü sınavın tarihi ve yeri Kocaeli İSU Genel Müdürlüğü",
-   "checked_at": "2026-11-19T09:19:32+00:00",
-   "akademik": false,
-   "puanlar": {}
   },
   {
    "id": 955485599,
@@ -6900,27 +6879,6 @@
    "checked_at": "2026-12-11T11:37:38+00:00",
    "puanlar": {},
    "akademik": true
-  },
-  {
-   "id": 2261605001,
-   "institution": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "İstanbul Beykent Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "city": "İSTANBUL",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-11-29",
-   "application_start": "2026-11-15",
-   "link": "https://www.ilan.gov.tr/ilan/2295532/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2295532/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Diğer",
-   "description": "İstanbul Beykent Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 Sayılı Yükseköğretim Kanunu ve \"Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği” ile “İstanbul Beykent Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Yönergesi” (https://www.beykent.edu.tr/yonetmelikler-yonergeler/yonergeler) hükümlerinde aranan koşulları yerine getirmiş olmak kaydı ile aylık ve özlük hakları yönünden 4857 sayılı İş Kanunu hükümlerine tabi Güzel Sanatlar Fakültesi bünyesinde çeşitli alanlarda; 1 Öğretim Üyesi alınacaktır. İlana konu olan kadrolar tam zamanlıdır. Doktor Öğretim Üyesi Kadrosuna Başvuracaklar; “Islak imzalı Öğretim Üyesi Başvuru Formu”, YÖK formatlı özgeçmiş, Öğrenim durumunu gösteren belgeler (onaylı suret ve yurt dışından alınan diplomalar için denklik belgesi) ile doçentlik belgesi (e- Devlet üzerinden alınan belge), Bilimsel yayın ve çalışmalarını kapsayan dosya (4 takım halinde cd yada flash bellek olacak şekilde) 5.6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metnini vermeleri gerekmektedir. Başvurular bu ilanın Resmi Gazete’de yayım tarihinden itibaren 15 gün içinde İstanbul Beykent Üniversitesi Yazı İşleri Müdürlüğü’ne şahsen veya posta aracılığı ile yapılabilir. Postadaki gecikmeler ve eksik belge ile yapılan başvurular dikkate alınmaz. İnternet üzerinden başvurular kabul edilmez. Başvuru için gerekli belgeler ve diğer tamamlayıcı bilgiler ilgili birimlerden öğrenilecektir. Adayların aşağıda belirtilen genel koşullara ek olarak tabloda yer alan özel koşulları da sağlamaları gerekmektedir. Belirtilen şartları taşımayan ve alan dışı olan başvurular dikkate alınmayacaktır. Fakülte / Yüksekokul / Enstitü/Birim Bölüm / Program / Anabilim Dalı Kadro Sayısı Kadro Ünvanı Özel Koşullar Güzel Sanatlar Fakültesi Gastronomi ve Mutfak Sanatları 1 Doktor Öğretim Üyesi Beslenme ve Diyetetik alanında lisans mezunu olup, Beslenme ve Diyetetik alanında doktora yapmış olmak. Yükseköğretim Kurumlarında en az 3 (üç) yıl ders vermiş olmak. BAŞVURU VE SINAV TAKVİMİ Duyuru Başlangıç Tarihi: 15.11.2026 Son Başvuru Tarihi: 29.11.2026 Aday Başvuruları: İstanbul Beykent Üniversitesi Beylikdüzü Yerleşkesi Rektörlük Binası Cumhuriyet Mahallesi, Lise Sokak No:5 Beykent, Büyükçekmece / İstanbul Not: 6698 sayılı Kişisel Verilerin Korunması Mevzuatı uyarınca hazırlanan Aydınlatma Metnine https://www.beykent.edu.tr/beykent- hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-aydi",
-   "checked_at": "2026-11-19T09:17:17+00:00",
-   "akademik": true,
-   "puanlar": {}
   },
   {
    "id": 2265866850,

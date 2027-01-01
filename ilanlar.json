@@ -1,28 +1,28 @@
 {
- "guncelleme": "2026-12-31T19:00:50+00:00",
- "son_kontrol": "2026-12-31T19:00:50+00:00",
+ "guncelleme": "2027-01-01T00:19:15+00:00",
+ "son_kontrol": "2027-01-01T00:19:15+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 51,
-   "son_basari": "2026-12-31T19:00:45+00:00",
-   "sayi": 739
+   "yeni": 5,
+   "son_basari": "2027-01-01T00:19:10+00:00",
+   "sayi": 737
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 1,
-   "son_basari": "2026-12-31T19:00:47+00:00",
+   "yeni": 0,
+   "son_basari": "2027-01-01T00:19:12+00:00",
    "sayi": 147
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
    "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "sayi": 37
+   "sayi": 36
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-31T19:00:50+00:00",
+   "son_basari": "2027-01-01T00:19:14+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 8
   }
@@ -2622,27 +2622,6 @@
    "checked_at": "2026-12-31T11:34:31+00:00",
    "puanlar": {},
    "akademik": true
-  },
-  {
-   "id": 553435538,
-   "institution": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ REKTÖRLÜĞÜ",
-   "title": "İzmir Yüksek Teknoloji Enstitüsü Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "city": "İZMİR",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-12-01",
-   "application_start": "2026-11-23",
-   "link": "https://www.ilan.gov.tr/ilan/2283151/kamu-akademik-personel-akademik-personel-alimlari-izmir-yuksek-teknoloji-enstitusu-rektorlugunden-ogretim-elemani-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2283151/kamu-akademik-personel-akademik-personel-alimlari-izmir-yuksek-teknoloji-enstitusu-rektorlugunden-ogretim-elemani-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Diğer",
-   "description": "İzmir Yüksek Teknoloji Enstitüsü Rektörlüğünden Enstitümüzün aşağıda belirtilen birimlerine 2547 sayılı Kanun’un ilgili maddeleri ve “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri doğrultusunda aynı Kanun'un 31. maddesi uyarınca öğretim görevlisi ve 50/d maddesinde belirtilen statüde araştırma görevlisi alınacaktır. İlan No Fakülte Bölüm Anabilim Dalı ALES Yab.Dil Puanı Adt. Ünvan Drc. İlan Özel Şartı 2026/19 MÜHENDİSLİK Bilgisayar Mühendisliği Bilgisayar Mühendisliği SAY/70 70 1 Ar.Gör. 5 Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar Bilimleri, Bilişim Sistemleri, Yazılım Yönetimi, Yazılım Mühendisliği ve Veri Bilimi bölümlerinden birinden lisans derecesi almış olmak. Bilgisayar Mühendisliği Anabilim Dalında tezli yüksek lisans veya doktora yapıyor olmak. 2026/20 Elektrik-Elektronik Mühendisliği Elektrik-Elektronik Mühendisliği 1 5 Elektrik ve Elektronik Mühendisliği, Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği Bölümü lisans mezunu olmak ve Elektronik ve Haberleşme Mühendisliği veya Elektrik-Elektronik Mühendisliği Anabilim Dalında tezli yüksek lisans veya doktora yapıyor olmak. 2026/21 Makine Mühendisliği Makine Mühendisliği 1 5 Makine Mühendisliği lisans mezunu olmak ve Makina Mühendisliği Anabilim Dalında tezli yüksek lisans veya doktora yapıyor olmak. 2026/22 MİMARLIK Endüstriyel Tasarım Endüstriyel Tasarım 1 6 Endüstriyel Tasarım, Endüstri Ürünleri Tasarımı ya da Ürün Tasarımı alanından lisans mezunu olmak. Tezli yüksek lisans veya doktora yapıyor olmak. 2026/23 YABANCI DİLLER YÜKSEKOKULU Yabancı Diller (İNGİLİZCE) SÖZ/70 90 2 Öğr.Gör. (Ders Verecek) 6 İngiliz Dili ve Edebiyatı Bölümünden Lisans mezunu olmak ve alanında tezli yüksek lisans yapmış olmak. Yükseköğretim kurumlarında alanında en az beş yıl ders ders verme deneyimine sahip olmak. Sınav Takvimi Başvuru Başlangıç 09.11.2026 Başvurular aşağıda belirtilen bağlantı adresinden elektronik olarak yapılacaktır. Başvurulara ilişkin ön değerlendirme ve nihai değerlendirme sonuçları ilgili birimin internet sayfasından ve kişisel başvuru ekranından ilan edilecek olup ilanların yayınlanacağı birim internet sayfaları aşağıda belirtilmiştir. Bu sitelerden ve sistem üzerinden yapılan duyuru ve bildirimler tebligat mahiyetindedir, adaylara ayrıca yazılı tebligat yapılmayacaktır. Son Başvuru 23.11.2026 Ön Değe",
-   "checked_at": "2026-11-19T09:18:43+00:00",
-   "akademik": true,
-   "puanlar": {}
   },
   {
    "id": 563295760,
@@ -14340,30 +14319,6 @@
    "akademik": false
   },
   {
-   "id": 3059431661,
-   "institution": "YILDIZ TEKNİK ÜNİVERSİTESİ",
-   "title": "YILDIZ TEKNİK ÜNİVERSİTESİ 2 BİLİŞİM PERSONELİ ALACAK 2 Kasım - 1 Aralık",
-   "city": "",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-12-01",
-   "application_start": "2026-11-02",
-   "link": "https://kamuilan.sbb.gov.tr/#0bad378e4e",
-   "source_url": "https://kamuilan.sbb.gov.tr/",
-   "source_name": "Kamu İlan (SBB)",
-   "employment_type": "Diğer",
-   "description": "YILDIZ TEKNİK ÜNİVERSİTESİ 2 BİLİŞİM PERSONELİ ALACAK 2 Kasım - 1 Aralık",
-   "checked_at": "2026-11-19T09:20:38+00:00",
-   "kontrol_gerekli": true,
-   "akademik": false,
-   "orijinal_link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wIwY%2bSxMi7W7QOOB5VWQ9cpgWGnbOROq4tZyyIgJfrbfJisNUvAG8Yj770m4vXhN2FNk38u%2bdaYpI%2f31zRIREDaTkSzhx9y2ufDfC%2fffHiWUEOrsxpWWed6nRmiiYZb8",
-   "belge_deneme": 2,
-   "puanlar": {}
-  },
-  {
    "id": 3062184412,
    "institution": "İÇİŞLERİ BAKANLIĞI",
    "title": "2026 YILI MERKEZ VE TAŞRA TEŞKİLATINDA ÇALIŞTIRILMAK ÜZERE 4/B SÖZLEŞMELİ PERSONEL ALIMINA İLİŞKİN SÖZLÜ SINAV DUYURUSU",
@@ -17024,27 +16979,6 @@
    "description": "TİCARET BAKANLIĞI - PERSONEL ALIM İLANI (B Grubu Memur,Sözleşmeli Personel İlanları)",
    "checked_at": "2026-12-30T09:55:00+00:00",
    "akademik": false,
-   "puanlar": {}
-  },
-  {
-   "id": 3676503148,
-   "institution": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Sağlık Bilimleri Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "city": "İSTANBUL",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": "2026-12-01",
-   "application_start": "2026-11-10",
-   "link": "https://www.ilan.gov.tr/ilan/2284939/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "source_url": "https://www.ilan.gov.tr/ilan/2284939/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "source_name": "ilan.gov.tr",
-   "employment_type": "Memur",
-   "description": "Sağlık Bilimleri Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıdaki tabloda bilgileri bulunan birimlerine 09 Kasım 2018 tarihli ve 30590 sayılı Resmî Gazete'de yayımlanan \"Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik\" hükümleri uyarınca Öğretim Görevlisi ve Araştırma görevlisi alınacaktır. GENEL VE ÖZEL ŞARTLAR 1- 657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları taşımak. 2- ALES'ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3- Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliliğinin belirlenmesinde Yükseköğretim Kurulunun eşdeğerlik tablosu esas alınır. 4- Öğretim görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır. 5- Araştırma görevlisi kadrolarına yapılacak başvurularda tezli yüksek lisans, doktora veya sanatta yeterlilik eğitimi öğrencisi olmak şartı aranır. Adayların lisansüstü azami eğitim süresini aşmamış olması gerekmektedir. 6- Araştırma görevlisi kadrolarına 2547 sayılı Kanun'un 50. maddesinin (d) fıkrası uyarınca atama yapılacaktır. 7- Meslek yüksekokullarında ilan edilen kadrolar yabancı dil şartından muaftır. 8- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğretim kuramlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda ALES şartı aranmaz. SINAV TAKVİMİ İlan Yayım Tarihi 10.11.2026 Ön Değerlendirme Sonucu Açıklanma Tarihi 27.11.2026 Başvuru Başlangıç Tarihî 10.11.2026 Giriş Sınavı Tarihi 01.12.2026 Son Başvuru Tarihi 24.11.2026 Nihai Değerlendirme Sonucu Açıklama Tarihi 04.12.2026 Sonuçların İlan Edileceği İnternet Sitesi https://www.sbu.edu.tr/ İLAN EDİLEN KADROLARA AİT BİLGİLER SIRA NO BİRİM BÖLÜM ANABİLİM D",
-   "checked_at": "2026-11-19T09:18:30+00:00",
-   "akademik": true,
    "puanlar": {}
   },
   {
